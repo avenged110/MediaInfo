@@ -1,0 +1,726 @@
+═══ Text ═══
+files: 1
+General
+Complete name                            : pcm_44100_16_stereo.wav
+Format                                   : Wave
+Format settings                          : PcmWaveformat
+File size                                : 172 KiB
+Duration                                 : 1 s 0 ms
+Overall bit rate mode                    : Constant
+Overall bit rate                         : 1 412 kb/s
+
+Audio
+Format                                   : PCM
+Format settings                          : Little / Signed
+Codec ID                                 : 1
+Duration                                 : 1 s 0 ms
+Bit rate mode                            : Constant
+Bit rate                                 : 1 411.2 kb/s
+Channel(s)                               : 2 channels
+Sampling rate                            : 44.1 kHz
+Bit depth                                : 16 bits
+Stream size                              : 172 KiB (100%)
+
+═══ Text complete ═══
+files: 1
+General
+Count                                    : 360
+Count of stream of this kind             : 1
+Kind of stream                           : General
+Kind of stream                           : General
+Stream identifier                        : 0
+Count of audio streams                   : 1
+Audio formats                            : PCM
+Audio formats (with hints)               : PCM
+Audio codecs                             : PCM
+Total audio channels                     : 2
+Complete name                            : pcm_44100_16_stereo.wav
+File name extension                      : pcm_44100_16_stereo.wav
+File name                                : pcm_44100_16_stereo
+File extension                           : wav
+Format                                   : Wave
+Format                                   : Wave
+Format/Extensions usually used           : act at9 bw64 wav
+Commercial name                          : Wave
+Format settings                          : PcmWaveformat
+Internet media type                      : audio/vnd.wave
+File size                                : 176444
+File size                                : 172 KiB
+File size                                : 172 KiB
+File size                                : 172 KiB
+File size                                : 172 KiB
+File size                                : 172.3 KiB
+Duration                                 : 1000
+Duration                                 : 1 s 0 ms
+Duration                                 : 1 s 0 ms
+Duration                                 : 1 s 0 ms
+Duration                                 : 00:00:01.000
+Duration                                 : 00:00:01.000
+Overall bit rate mode                    : CBR
+Overall bit rate mode                    : Constant
+Overall bit rate                         : 1411552
+Overall bit rate                         : 1 412 kb/s
+Stream size                              : 44
+Stream size                              : 44.0 Bytes (0%)
+Stream size                              : 44 Bytes
+Stream size                              : 44 Bytes
+Stream size                              : 44.0 Bytes
+Stream size                              : 44.00 Bytes
+Stream size                              : 44.0 Bytes (0%)
+Proportion of this stream                : 0.00025
+File creation date                       : 2026-01-02 03:04:05 UTC
+File creation date (local)               : 2026-01-02 03:04:05
+File last modification date              : 2026-01-02 03:04:05 UTC
+File last modification date (local)      : 2026-01-02 03:04:05
+
+Audio
+Count                                    : 285
+Count of stream of this kind             : 1
+Kind of stream                           : Audio
+Kind of stream                           : Audio
+Stream identifier                        : 0
+Format                                   : PCM
+Format                                   : PCM
+Commercial name                          : PCM
+Format settings                          : Little / Signed
+Format settings, Endianness              : Little
+Format settings, Sign                    : Signed
+Codec ID                                 : 1
+Codec ID/Url                             : http://www.microsoft.com/windows/
+Duration                                 : 1000
+Duration                                 : 1 s 0 ms
+Duration                                 : 1 s 0 ms
+Duration                                 : 1 s 0 ms
+Duration                                 : 00:00:01.000
+Duration                                 : 00:00:01.000
+Bit rate mode                            : CBR
+Bit rate mode                            : Constant
+Bit rate                                 : 1411200
+Bit rate                                 : 1 411.2 kb/s
+Channel(s)                               : 2
+Channel(s)                               : 2 channels
+Sampling rate                            : 44100
+Sampling rate                            : 44.1 kHz
+Samples count                            : 44100
+Bit depth                                : 16
+Bit depth                                : 16 bits
+Stream size                              : 176400
+Stream size                              : 172 KiB (100%)
+Stream size                              : 172 KiB
+Stream size                              : 172 KiB
+Stream size                              : 172 KiB
+Stream size                              : 172.3 KiB
+Stream size                              : 172 KiB (100%)
+Proportion of this stream                : 0.99975
+
+═══ HTML ═══
+files: 1
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediaInfo</title>
+    <style>
+      :root { color-scheme: var(--color-scheme, light); }
+      @media (prefers-color-scheme: dark) {
+        :root { --color-scheme: dark; --border-color: blue; }
+      }
+      table { width: 100%; padding: 2px; border-spacing: 2px; border:1px solid var(--border-color, navy); margin-bottom: 18px; }
+      td.Prefix { width: 25vw; min-width: 150px; max-width: 500px; font-style: italic; }
+      h2 { margin-top: 0px; }
+      .cover-image {
+        height: 100px;
+        width: auto;
+        cursor: pointer;
+      }
+      .overlay-sheet {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+        cursor: pointer;
+      }
+      .overlay-image {
+        max-width: 90vw;
+        max-height: 90vh;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <td colspan="2"><h2>General</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Complete name :</td>
+        <td>pcm_44100_16_stereo.wav</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>Wave</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format settings :</td>
+        <td>PcmWaveformat</td>
+      </tr>
+      <tr>
+        <td class="Prefix">File size :</td>
+        <td>172 KiB</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>1 s 0 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate mode :</td>
+        <td>Constant</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate :</td>
+        <td>1 412 kb/s</td>
+      </tr>
+    </table>
+    <table>
+      <tr>
+        <td colspan="2"><h2>Audio</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>PCM</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format settings :</td>
+        <td>Little / Signed</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>1 s 0 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit rate mode :</td>
+        <td>Constant</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit rate :</td>
+        <td>1 411.2 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Channel(s) :</td>
+        <td>2 channels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Sampling rate :</td>
+        <td>44.1 kHz</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit depth :</td>
+        <td>16 bits</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Stream size :</td>
+        <td>172 KiB (100%)</td>
+      </tr>
+    </table>
+    <div id="overlaySheet" class="overlay-sheet">
+      <img id="overlayImg" class="overlay-image" alt="Cover image" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+    </div>
+    <script>
+      document.addEventListener('click', function(event) {
+        const target = event.target;
+        const overlaySheet = document.getElementById('overlaySheet');
+        const overlayImg = document.getElementById('overlayImg');
+        if (target.classList.contains('cover-image')) {
+          overlayImg.src = target.src;
+          overlaySheet.style.display = 'flex';
+        }
+        else {
+          overlaySheet.style.display = 'none';
+        }
+      });
+    </script>
+  </body>
+</html>
+
+═══ Summary ═══
+files: 1
+Wave: 172 KiB, 1 s 0 ms1 411.2 kb/s, 44.1 kHz, 16 bits, 2 channels, PCM (Little / Signed)
+
+═══ XML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="pcm_44100_16_stereo.wav">
+<track type="General">
+<AudioCount>1</AudioCount>
+<FileExtension>wav</FileExtension>
+<Format>Wave</Format>
+<Format_Settings>PcmWaveformat</Format_Settings>
+<FileSize>176444</FileSize>
+<Duration>1.000</Duration>
+<OverallBitRate_Mode>CBR</OverallBitRate_Mode>
+<OverallBitRate>1411552</OverallBitRate>
+<StreamSize>44</StreamSize>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Audio">
+<Format>PCM</Format>
+<Format_Settings_Endianness>Little</Format_Settings_Endianness>
+<Format_Settings_Sign>Signed</Format_Settings_Sign>
+<CodecID>1</CodecID>
+<Duration>1.000</Duration>
+<BitRate_Mode>CBR</BitRate_Mode>
+<BitRate>1411200</BitRate>
+<Channels>2</Channels>
+<SamplingRate>44100</SamplingRate>
+<SamplingCount>44100</SamplingCount>
+<BitDepth>16</BitDepth>
+<StreamSize>176400</StreamSize>
+</track>
+</media>
+</MediaInfo>
+
+═══ MIXML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="pcm_44100_16_stereo.wav">
+<track type="General">
+<AudioCount>1</AudioCount>
+<FileExtension>wav</FileExtension>
+<Format>Wave</Format>
+<Format_Settings>PcmWaveformat</Format_Settings>
+<FileSize>176444</FileSize>
+<Duration>1.000</Duration>
+<OverallBitRate_Mode>CBR</OverallBitRate_Mode>
+<OverallBitRate>1411552</OverallBitRate>
+<StreamSize>44</StreamSize>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Audio">
+<Format>PCM</Format>
+<Format_Settings_Endianness>Little</Format_Settings_Endianness>
+<Format_Settings_Sign>Signed</Format_Settings_Sign>
+<CodecID>1</CodecID>
+<Duration>1.000</Duration>
+<BitRate_Mode>CBR</BitRate_Mode>
+<BitRate>1411200</BitRate>
+<Channels>2</Channels>
+<SamplingRate>44100</SamplingRate>
+<SamplingCount>44100</SamplingCount>
+<BitDepth>16</BitDepth>
+<StreamSize>176400</StreamSize>
+</track>
+</media>
+</MediaInfo>
+
+═══ JSON ═══
+files: 1
+{
+"creatingLibrary":{"name":"MediaInfoLib","version":"@VERSION","url":"https://mediaarea.net/MediaInfo"},
+"media":{"@ref":"pcm_44100_16_stereo.wav","track":[{"@type":"General","AudioCount":"1",
+"FileExtension":"wav",
+"Format":"Wave",
+"Format_Settings":"PcmWaveformat",
+"FileSize":"176444",
+"Duration":"1.000",
+"OverallBitRate_Mode":"CBR",
+"OverallBitRate":"1411552",
+"StreamSize":"44",
+"File_Created_Date":"2026-01-02 03:04:05 UTC",
+"File_Created_Date_Local":"2026-01-02 03:04:05",
+"File_Modified_Date":"2026-01-02 03:04:05 UTC",
+"File_Modified_Date_Local":"2026-01-02 03:04:05"},{"@type":"Audio","Format":"PCM",
+"Format_Settings_Endianness":"Little",
+"Format_Settings_Sign":"Signed",
+"CodecID":"1",
+"Duration":"1.000",
+"BitRate_Mode":"CBR",
+"BitRate":"1411200",
+"Channels":"2",
+"SamplingRate":"44100",
+"SamplingCount":"44100",
+"BitDepth":"16",
+"StreamSize":"176400"}]}
+}
+
+═══ CSV ═══
+files: 1
+General
+Complete name,pcm_44100_16_stereo.wav
+Format,Wave
+Format settings,PcmWaveformat
+File size,172 KiB
+Duration,1 s 0 ms
+Overall bit rate mode,Constant
+Overall bit rate,1 412 kb/s
+
+Audio
+Format,PCM
+Format settings,Little / Signed
+Codec ID,1
+Duration,1 s 0 ms
+Bit rate mode,Constant
+Bit rate,1 411.2 kb/s
+Channel(s),2 channels
+Sampling rate,44.1 kHz
+Bit depth,16 bits
+Stream size,172 KiB (100%)
+
+═══ EBUCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<ebucore:ebuCoreMain xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ebucore="urn:ebu:metadata-schema:ebucore" xmlns:xalan="http://xml.apache.org/xalan" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:ebu:metadata-schema:ebucore https://www.ebu.ch/metadata/schemas/EBUCore/20171009/ebucore.xsd" version="1.8" writingLibraryName="MediaInfoLib" writingLibraryVersion="@VERSION" dateLastModified="@TIME" timeLastModified="@TIME">
+	<ebucore:coreMetadata>
+		<ebucore:format>
+			<ebucore:audioFormat audioFormatName="PCM">
+				<ebucore:audioEncoding typeLabel="PCM" typeLink="http://www.ebu.ch/metadata/cs/ebu_AudioCompressionCodeCS.xml#11" />
+				<ebucore:codec>
+					<ebucore:codecIdentifier>
+						<dc:identifier>1</dc:identifier>
+					</ebucore:codecIdentifier>
+				</ebucore:codec>
+				<ebucore:samplingRate>44100</ebucore:samplingRate>
+				<ebucore:sampleSize>16</ebucore:sampleSize>
+				<ebucore:bitRate>1411200</ebucore:bitRate>
+				<ebucore:bitRateMode>constant</ebucore:bitRateMode>
+				<ebucore:channels>2</ebucore:channels>
+				<ebucore:technicalAttributeString typeLabel="Endianness">Little</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeInteger typeLabel="StreamSize" unit="byte">176400</ebucore:technicalAttributeInteger>
+			</ebucore:audioFormat>
+			<ebucore:containerFormat containerFormatName="Wave">
+				<ebucore:containerEncoding formatLabel="Wave" />
+				<ebucore:technicalAttributeString typeLabel="FormatSettings">PcmWaveformat</ebucore:technicalAttributeString>
+			</ebucore:containerFormat>
+			<ebucore:duration>
+				<ebucore:normalPlayTime>PT1.000S</ebucore:normalPlayTime>
+			</ebucore:duration>
+			<ebucore:fileSize>176444</ebucore:fileSize>
+			<ebucore:fileName>pcm_44100_16_stereo.wav</ebucore:fileName>
+			<ebucore:locator>pcm_44100_16_stereo.wav</ebucore:locator>
+			<ebucore:technicalAttributeInteger typeLabel="OverallBitRate" unit="bps">1411552</ebucore:technicalAttributeInteger>
+		</ebucore:format>
+	</ebucore:coreMetadata>
+</ebucore:ebuCoreMain>
+
+═══ EBUCore JSON ═══
+files: 1
+{
+	"ebucore:ebuCoreMain": {
+		"@version": "1.8",
+		"@writingLibraryName": "MediaInfoLib",
+		"@writingLibraryVersion": "@VERSION",
+		"@dateLastModified": "@TIME",
+		"@timeLastModified": "@TIME",
+		"ebucore:coreMetadata": [
+			{
+				"ebucore:format": [
+					{
+						"ebucore:audioFormat": [
+							{
+								"@audioFormatName": "PCM",
+								"ebucore:audioEncoding": [
+									{
+										"@typeLabel": "PCM",
+										"@typeLink": "http://www.ebu.ch/metadata/cs/ebu_AudioCompressionCodeCS.xml#11"
+									}
+								],
+								"ebucore:codec": [
+									{
+										"ebucore:codecIdentifier": [
+											{
+												"dc:identifier": [
+													{
+														"#value": "1"
+													}
+												]
+											}
+										]
+									}
+								],
+								"ebucore:samplingRate": [
+									{
+										"#value": "44100"
+									}
+								],
+								"ebucore:sampleSize": [
+									{
+										"#value": "16"
+									}
+								],
+								"ebucore:bitRate": [
+									{
+										"#value": "1411200"
+									}
+								],
+								"ebucore:bitRateMode": [
+									{
+										"#value": "constant"
+									}
+								],
+								"ebucore:channels": [
+									{
+										"#value": "2"
+									}
+								],
+								"ebucore:technicalAttributeString": [
+									{
+										"@typeLabel": "Endianness",
+										"#value": "Little"
+									}
+								],
+								"ebucore:technicalAttributeInteger": [
+									{
+										"@typeLabel": "StreamSize",
+										"@unit": "byte",
+										"#value": "176400"
+									}
+								]
+							}
+						],
+						"ebucore:containerFormat": [
+							{
+								"@containerFormatName": "Wave",
+								"ebucore:containerEncoding": [
+									{
+										"@formatLabel": "Wave"
+									}
+								],
+								"ebucore:technicalAttributeString": [
+									{
+										"@typeLabel": "FormatSettings",
+										"#value": "PcmWaveformat"
+									}
+								]
+							}
+						],
+						"ebucore:duration": [
+							{
+								"ebucore:normalPlayTime": [
+									{
+										"#value": "PT1.000S"
+									}
+								]
+							}
+						],
+						"ebucore:fileSize": [
+							{
+								"#value": "176444"
+							}
+						],
+						"ebucore:fileName": [
+							{
+								"#value": "pcm_44100_16_stereo.wav"
+							}
+						],
+						"ebucore:locator": [
+							{
+								"#value": "pcm_44100_16_stereo.wav"
+							}
+						],
+						"ebucore:technicalAttributeInteger": [
+							{
+								"@typeLabel": "OverallBitRate",
+								"@unit": "bps",
+								"#value": "1411552"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}
+
+═══ FIMS ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated by MediaInfoLib - v@VERSION -->
+<!-- Based on EBUCore -->
+<!-- Preliminary version (not for production) -->
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<bms:bmContent xmlns:desc="http://description.fims.tv" xmlns:tim="http://baseTime.fims.tv"
+    xmlns:bms="http://base.fims.tv" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://base.fims.tv https://mediaarea.net/temp/baseMediaService-V1_3_0.xsd">
+	<bms:resourceID/>
+	<bms:bmContentFormats>
+		<bms:bmContentFormat>
+			<bms:resourceID/>
+			<bms:resourceCreationDate>Z</bms:resourceCreationDate>
+			<bms:bmEssenceLocators>
+				<bms:bmEssenceLocator xsi:type="bms:EssencePlaceholderLocatorType">
+					<bms:resourceID/>
+					<bms:locatorInfo>pcm_44100_16_stereo.wav</bms:locatorInfo>
+				</bms:bmEssenceLocator>
+			</bms:bmEssenceLocators>
+			<bms:formatCollection>
+				<bms:audioFormat>
+					<bms:resourceID/>
+					<bms:technicalAttribute formatLabel="string" typeLabel="Endianness">Little</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="integer" typeLabel="StreamSize" unit="byte">176400</bms:technicalAttribute>
+					<bms:samplingRate>44100</bms:samplingRate>
+					<bms:audioEncoding typeLabel="PCM">
+						<bms:family>PCM</bms:family>
+						<!-- <dc:identifier>1</dc:identifier> -->
+					</bms:audioEncoding>
+					<bms:channels>2</bms:channels>
+					<bms:bitRate>1411200</bms:bitRate>
+					<bms:bitRateMode>constant</bms:bitRateMode>
+					<bms:sampleSize>16</bms:sampleSize>
+				</bms:audioFormat>
+				<bms:containerFormat>
+					<bms:resourceID/>
+					<bms:containerFormat formatLabel="Wave"/>
+				</bms:containerFormat>
+			</bms:formatCollection>
+			<bms:duration>
+				<tim:normalPlayTime>PT1.000S</tim:normalPlayTime>
+			</bms:duration>
+			<bms:packageSize>176444</bms:packageSize>
+		</bms:bmContentFormat>
+	</bms:bmContentFormats>
+	<bms:descriptions>
+		<bms:description>
+			<bms:resourceID/>
+			<desc:bmContentDescription>
+			</desc:bmContentDescription>
+		</bms:description>
+	</bms:descriptions>
+</bms:bmContent>
+
+═══ MPEG-7 ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mpeg7:Mpeg7 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mpeg:mpeg7:schema:2004" xmlns:mpeg7="urn:mpeg:mpeg7:schema:2004" xsi:schemaLocation="urn:mpeg:mpeg7:schema:2004 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-7_schema_files/mpeg7-v2.xsd">
+	<mpeg7:DescriptionMetadata>
+		<mpeg7:PrivateIdentifier>pcm_44100_16_stereo.wav</mpeg7:PrivateIdentifier>
+		<mpeg7:CreationTime>@TIME</mpeg7:CreationTime>
+		<mpeg7:Instrument>
+			<mpeg7:Tool>
+				<mpeg7:Name>MediaInfoLib - v@VERSION</mpeg7:Name>
+			</mpeg7:Tool>
+		</mpeg7:Instrument>
+	</mpeg7:DescriptionMetadata>
+	<mpeg7:Description xsi:type="ContentEntityType">
+		<mpeg7:MultimediaContent xsi:type="AudioType">
+			<mpeg7:Audio>
+				<mpeg7:MediaInformation>
+					<mpeg7:MediaProfile>
+						<mpeg7:MediaFormat>
+							<mpeg7:Content href="urn:mpeg:mpeg7:cs:ContentCS:2001:1">
+								<mpeg7:Name xml:lang="en">Audio</mpeg7:Name>
+							</mpeg7:Content>
+							<mpeg7:FileFormat href="urn:mpeg:mpeg7:cs:FileFormatCS:2001:9">
+								<mpeg7:Name xml:lang="en">wav</mpeg7:Name>
+								<mpeg7:Term termID="9.0">
+									<mpeg7:Name xml:lang="en">wav</mpeg7:Name>
+									<mpeg7:Term termID="9.0.2">
+										<mpeg7:Name xml:lang="en">wav PCMWAVEFORMAT</mpeg7:Name>
+									</mpeg7:Term>
+								</mpeg7:Term>
+							</mpeg7:FileFormat>
+							<mpeg7:FileSize>176444</mpeg7:FileSize>
+							<mpeg7:BitRate variable="false">1411552</mpeg7:BitRate>
+							<mpeg7:AudioCoding>
+								<mpeg7:Format href="urn:mpeg:mpeg7:cs:AudioCodingFormatCS:2001:8">
+									<mpeg7:Name xml:lang="en">Linear PCM</mpeg7:Name>
+								</mpeg7:Format>
+								<mpeg7:AudioChannels>2</mpeg7:AudioChannels>
+								<mpeg7:Sample rate="44100" bitsPer="16" />
+								<mpeg7:Presentation href="urn:mpeg:mpeg7:cs:AudioPresentationCS:2001:3">
+									<mpeg7:Name xml:lang="en">stereo</mpeg7:Name>
+								</mpeg7:Presentation>
+							</mpeg7:AudioCoding>
+						</mpeg7:MediaFormat>
+					</mpeg7:MediaProfile>
+				</mpeg7:MediaInformation>
+				<mpeg7:MediaTime>
+					<mpeg7:MediaTimePoint>T00:00:00</mpeg7:MediaTimePoint>
+					<mpeg7:MediaDuration>PT0H0M1S0N44100F</mpeg7:MediaDuration>
+				</mpeg7:MediaTime>
+			</mpeg7:Audio>
+		</mpeg7:MultimediaContent>
+	</mpeg7:Description>
+</mpeg7:Mpeg7>
+
+═══ PBCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<pbcoreInstantiationDocument xsi:schemaLocation="http://www.pbcore.org/PBCore/PBCoreNamespace.html https://raw.githubusercontent.com/WGBH/PBCore_2.1/master/pbcore-2.1.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.pbcore.org/PBCore/PBCoreNamespace.html">
+	<instantiationIdentifier source="File Name">pcm_44100_16_stereo.wav</instantiationIdentifier>
+	<instantiationDate dateType="file modification">2026-01-02T03:04:05Z</instantiationDate>
+	<instantiationDigital>audio/vnd.wave</instantiationDigital>
+	<instantiationStandard>Wave</instantiationStandard>
+	<instantiationLocation>pcm_44100_16_stereo.wav</instantiationLocation>
+	<instantiationMediaType>Sound</instantiationMediaType>
+	<instantiationFileSize unitsOfMeasure="byte">176444</instantiationFileSize>
+	<instantiationDuration>00:00:01.000</instantiationDuration>
+	<instantiationDataRate unitsOfMeasure="bit/second" annotation="CBR">1411552</instantiationDataRate>
+	<instantiationTracks>1</instantiationTracks>
+	<instantiationChannelConfiguration>Track : 2 channels</instantiationChannelConfiguration>
+	<instantiationEssenceTrack>
+		<essenceTrackType>Audio</essenceTrackType>
+		<essenceTrackIdentifier source="StreamKindID (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackEncoding source="codecid" ref="1" annotation="endianness:Little signedness:Signed">PCM</essenceTrackEncoding>
+		<essenceTrackDataRate unitsOfMeasure="bit/second" annotation="CBR">1411200</essenceTrackDataRate>
+		<essenceTrackSamplingRate unitsOfMeasure="Hz">44100</essenceTrackSamplingRate>
+		<essenceTrackBitDepth>16</essenceTrackBitDepth>
+		<essenceTrackDuration>00:00:01.000</essenceTrackDuration>
+		<essenceTrackAnnotation annotationType="StreamSize">176400</essenceTrackAnnotation>
+	</instantiationEssenceTrack>
+	<instantiationAnnotation annotationType="Audio_Channels_Total">2</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Format_Settings">PcmWaveformat</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date">2026-01-02 03:04:05 UTC</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date_Local">2026-01-02 03:04:05</instantiationAnnotation>
+</pbcoreInstantiationDocument>
+
+═══ NISO ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mix:mix xmlns:mix="http://www.loc.gov/mix/v20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/mix/v20 http://www.loc.gov/standards/mix/mix20/mix20.xsd" />
+
+═══ revtmd ═══
+files: 1
+reVTMD is disabled due to its non-free licensing.
+
+═══ Graph ═══
+files: 1
+graph {
+    color="#1565c0"
+    fontcolor="#1565c0"
+    labelloc=t
+    label=<<b>pcm_44100_16_stereo.wav</b>>
+    message [shape=plaintext, fontcolor="#1565c0", label=<<b>Graphs are currently available for AC-4, MPEG-H, Dolby ED2, IAB and ADM formats.</b>>]
+}
+

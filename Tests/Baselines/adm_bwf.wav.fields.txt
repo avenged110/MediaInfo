@@ -1,0 +1,163 @@
+files: 1
+0.0.0.0	Count		N NI	Count				363
+0.0.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.0.0.3	StreamKind		N NT	Kind of stream				General
+0.0.0.4	StreamKind/String		N NT	Kind of stream				General
+0.0.0.5	StreamKindID		N NI	Stream identifier				0
+0.0.0.20	AudioCount		N NIY	Count of audio streams				1
+0.0.0.29	Audio_Format_List		N NT	Audio formats				PCM
+0.0.0.30	Audio_Format_WithHint_List		N NT	Audio formats (with hints)				PCM
+0.0.0.31	Audio_Codec_List		N NT	Audio codecs		Deprecated		PCM
+0.0.0.33	Audio_Channels_Total		N NI	Total audio channels				3
+0.0.0.50	CompleteName		Y YT	Complete name				adm_bwf.wav
+0.0.0.52	FileNameExtension		N NT	File name extension				adm_bwf.wav
+0.0.0.53	FileName		N NT	File name				adm_bwf
+0.0.0.54	FileExtension		N NTY	File extension				wav
+0.0.0.60	Format		N YTY	Format				Wave
+0.0.0.61	Format/String		Y NT	Format				Wave
+0.0.0.64	Format/Extensions		N NT	Format/Extensions usually used				act at9 bw64 wav
+0.0.0.65	Format_Commercial		N NT	Commercial name				Wave
+0.0.0.71	Format_Settings		Y YTY	Format settings				PcmWaveformat
+0.0.0.74	InternetMediaType		N YT	Internet media type				audio/vnd.wave
+0.0.0.91	FileSize	 byte	N YTY	File size	 byte			218356
+0.0.0.92	FileSize/String		Y NT	File size				213 KiB
+0.0.0.93	FileSize/String1		N NT	File size				213 KiB
+0.0.0.94	FileSize/String2		N NT	File size				213 KiB
+0.0.0.95	FileSize/String3		N NT	File size				213 KiB
+0.0.0.96	FileSize/String4		N NT	File size				213.2 KiB
+0.0.0.97	Duration	 ms	N YFY	Duration	 ms			500
+0.0.0.98	Duration/String		Y NT	Duration				500 ms
+0.0.0.99	Duration/String1		N NT	Duration				500 ms
+0.0.0.100	Duration/String2		N NT	Duration				500 ms
+0.0.0.101	Duration/String3		N NT	Duration				00:00:00.500
+0.0.0.103	Duration/String5		N NT	Duration				00:00:00.500
+0.0.0.118	OverallBitRate_Mode		N YTY	Overall bit rate mode				CBR
+0.0.0.119	OverallBitRate_Mode/String		Y NT	Overall bit rate mode				Constant
+0.0.0.120	OverallBitRate	 bps	N YFY	Overall bit rate	 b/s			3493696
+0.0.0.121	OverallBitRate/String		Y NT	Overall bit rate				3 494 kb/s
+0.0.0.144	StreamSize	 byte	N YIY	Stream size	 byte			2356
+0.0.0.145	StreamSize/String		N NT	Stream size				2.30 KiB (1%)
+0.0.0.146	StreamSize/String1		N NT	Stream size				2 KiB
+0.0.0.147	StreamSize/String2		N NT	Stream size				2.3 KiB
+0.0.0.148	StreamSize/String3		N NT	Stream size				2.30 KiB
+0.0.0.149	StreamSize/String4		N NT	Stream size				2.301 KiB
+0.0.0.150	StreamSize/String5		N NT	Stream size				2.30 KiB (1%)
+0.0.0.151	StreamSize_Proportion		N NT	Proportion of this stream				0.01079
+0.0.0.246	Producer		Y YTY	Producer				MediaInfo tests
+0.0.0.265	Description		Y YTY	Description				Test tone
+0.0.0.276	Encoded_Date		Y YTY	Encoded date				2026-01-02 03:04:05
+0.0.0.280	File_Created_Date		N YTY	File creation date				2026-01-02 03:04:05 UTC
+0.0.0.281	File_Created_Date_Local		N YTY	File creation date (local)				2026-01-02 03:04:05
+0.0.0.282	File_Modified_Date		N NTY	File last modification date				2026-01-02 03:04:05 UTC
+0.0.0.283	File_Modified_Date_Local		N NTY	File last modification date (local)				2026-01-02 03:04:05
+0.0.0.360	bext_Present		N NT	bext_Present				Yes
+0.0.0.361	bext_Version		N NIY	bext_Version				1
+0.0.0.362	Producer_Reference		Y NT	Producer_Reference				REF1
+0.2.0.0	Count		N NI	Count				347
+0.2.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.2.0.3	StreamKind		N NT	Kind of stream				Audio
+0.2.0.4	StreamKind/String		N NT	Kind of stream				Audio
+0.2.0.5	StreamKindID		N NI	Stream identifier				0
+0.2.0.18	Format		N YTY	Format				PCM
+0.2.0.19	Format/String		Y NT	Format				PCM
+0.2.0.22	Format_Commercial		N NT	Commercial name				PCM
+0.2.0.28	Format_Settings		Y NT	Format settings				Little / Signed
+0.2.0.38	Format_Settings_Endianness		N YTY	Format settings, Endianness				Little
+0.2.0.39	Format_Settings_Sign		N YTY	Format settings, Sign				Signed
+0.2.0.48	CodecID		Y YTY	Codec ID				1
+0.2.0.52	CodecID/Url		N NT	Codec ID/Url				http://www.microsoft.com/windows/
+0.2.0.70	Duration	 ms	N YFY	Duration	 ms			500
+0.2.0.71	Duration/String		Y NT	Duration				500 ms
+0.2.0.72	Duration/String1		N NT	Duration				500 ms
+0.2.0.73	Duration/String2		N NT	Duration				500 ms
+0.2.0.74	Duration/String3		N NT	Duration				00:00:00.500
+0.2.0.76	Duration/String5		N NT	Duration				00:00:00.500
+0.2.0.112	BitRate_Mode		N YTY	Bit rate mode				CBR
+0.2.0.113	BitRate_Mode/String		Y NT	Bit rate mode				Constant
+0.2.0.114	BitRate	 bps	N YFY	Bit rate	 b/s			3456000
+0.2.0.115	BitRate/String		Y NT	Bit rate				3 456 kb/s
+0.2.0.124	Channel(s)	 channel	N YIY	Channel(s)	 channel			3
+0.2.0.125	Channel(s)/String		Y NT	Channel(s)				3 channels
+0.2.0.140	SamplingRate	 Hz	N YFY	Sampling rate	 Hz			48000
+0.2.0.141	SamplingRate/String		Y NT	Sampling rate				48.0 kHz
+0.2.0.142	SamplingCount		N YIY	Samples count				24000
+0.2.0.152	BitDepth	 bit	N YIY	Bit depth	 bit			24
+0.2.0.153	BitDepth/String		Y NT	Bit depth				24 bits
+0.2.0.161	Delay	 ms	N YFY	Delay	 ms			3600000.000000
+0.2.0.162	Delay/String		N NT	Delay				1 h 0 min
+0.2.0.163	Delay/String1		N NT	Delay				1 h 0 min 0 s 0 ms
+0.2.0.164	Delay/String2		N NT	Delay				1 h 0 min
+0.2.0.165	Delay/String3		N NT	Delay				01:00:00.000
+0.2.0.167	Delay/String5		N NT	Delay				01:00:00.000
+0.2.0.170	Delay_Source		N NTY	Delay, origin				Container (bext)
+0.2.0.171	Delay_Source/String		N NT	Delay, origin				Container (bext)
+0.2.0.204	StreamSize	 byte	N YIY	Stream size	 byte			216000
+0.2.0.205	StreamSize/String		Y NT	Stream size				211 KiB (99%)
+0.2.0.206	StreamSize/String1		N NT	Stream size				211 KiB
+0.2.0.207	StreamSize/String2		N NT	Stream size				211 KiB
+0.2.0.208	StreamSize/String3		N NT	Stream size				211 KiB
+0.2.0.209	StreamSize/String4		N NT	Stream size				210.9 KiB
+0.2.0.210	StreamSize/String5		N NT	Stream size				211 KiB (99%)
+0.2.0.211	StreamSize_Proportion		N NT	Proportion of this stream				0.98921
+0.2.0.285	Metadata_Format		Y NT	Metadata format				ADM, Version 2
+0.2.0.286	Metadata_MuxingMode		Y NT	Metadata muxing mode				axml
+0.2.0.287	NumberOfProgrammes		Y NT	Number of programs				1
+0.2.0.288	NumberOfContents		Y NT	Number of contents				1
+0.2.0.289	NumberOfObjects		Y NT	Number of objects				2
+0.2.0.290	NumberOfTrackUIDs		Y NT	Number of track UIDs				3
+0.2.0.291	Programme0		Y NT	Program #1				Main
+0.2.0.292	Programme0 Pos		N NIY	 Pos				0
+0.2.0.293	Programme0 ID		Y NT	 ID				APR_1001
+0.2.0.294	Programme0 Title		Y NT	 Title				Main
+0.2.0.295	Programme0 Language		Y NT	 Language				en
+0.2.0.296	Programme0 LinkedTo_Content_Pos		N NIY	 Content #s				0
+0.2.0.297	Programme0 LinkedTo_Content_Pos/String		Y NIN	 Content #s				1
+0.2.0.298	Content0		Y NT	Content #1				Mix
+0.2.0.299	Content0 Pos		N NIY	 Pos				0
+0.2.0.300	Content0 ID		Y NT	 ID				ACO_1001
+0.2.0.301	Content0 Title		Y NT	 Title				Mix
+0.2.0.302	Content0 LinkedTo_Object_Pos		N NIY	 Object #s				0 + 1
+0.2.0.303	Content0 LinkedTo_Object_Pos/String		Y NIN	 Object #s				1 + 2
+0.2.0.304	Object0		Y NT	Object #1				Bed
+0.2.0.305	Object0 Pos		N NIY	 Pos				0
+0.2.0.306	Object0 ID		Y NT	 ID				AO_1001
+0.2.0.307	Object0 Title		Y NT	 Title				Bed
+0.2.0.308	Object0 LinkedTo_TrackUID_Pos		N NIY	 Track UID #s				0 + 1
+0.2.0.309	Object0 LinkedTo_TrackUID_Pos/String		Y NIN	 Track UID #s				1 + 2
+0.2.0.310	Object1		Y NT	Object #2				Dialog
+0.2.0.311	Object1 Pos		N NIY	 Pos				1
+0.2.0.312	Object1 ID		Y NT	 ID				AO_1002
+0.2.0.313	Object1 Title		Y NT	 Title				Dialog
+0.2.0.314	Object1 LinkedTo_TrackUID_Pos		N NIY	 Track UID #s				2
+0.2.0.315	Object1 LinkedTo_TrackUID_Pos/String		Y NIN	 Track UID #s				3
+0.2.0.316	TrackUID0		Y NT	Track UID #1				ATU_00000001
+0.2.0.317	TrackUID0 Pos		N NIY	 Pos				0
+0.2.0.318	TrackUID0 ID		Y NT	 ID				ATU_00000001
+0.2.0.319	TrackUID0 BitDepth		Y NT	 Bit depth				24
+0.2.0.320	TrackUID0 SamplingRate		Y NT	 Sampling rate				48000
+0.2.0.321	TrackUID0 TrackIndex/String		Y NIN	 Track index				1
+0.2.0.322	TrackUID1		Y NT	Track UID #2				ATU_00000002
+0.2.0.323	TrackUID1 Pos		N NIY	 Pos				1
+0.2.0.324	TrackUID1 ID		Y NT	 ID				ATU_00000002
+0.2.0.325	TrackUID1 BitDepth		Y NT	 Bit depth				24
+0.2.0.326	TrackUID1 SamplingRate		Y NT	 Sampling rate				48000
+0.2.0.327	TrackUID1 TrackIndex/String		Y NIN	 Track index				2
+0.2.0.328	TrackUID2		Y NT	Track UID #3				ATU_00000003
+0.2.0.329	TrackUID2 Pos		N NIY	 Pos				2
+0.2.0.330	TrackUID2 ID		Y NT	 ID				ATU_00000003
+0.2.0.331	TrackUID2 BitDepth		Y NT	 Bit depth				24
+0.2.0.332	TrackUID2 SamplingRate		Y NT	 Sampling rate				48000
+0.2.0.333	TrackUID2 TrackIndex/String		Y NIN	 Track index				3
+0.2.0.334	Transport0		Y NT	Transport #1				Yes
+0.2.0.335	Transport0 TrackIndex0		Y NT	 Track index #1				ATU_00000001
+0.2.0.336	Transport0 TrackIndex0 Pos		N NIY	  Pos				0
+0.2.0.337	Transport0 TrackIndex0 LinkedTo_TrackUID_Pos		N NIY	  Track UID #s				0
+0.2.0.338	Transport0 TrackIndex0 LinkedTo_TrackUID_Pos/String		Y NIN	  Track UID #s				1
+0.2.0.339	Transport0 TrackIndex1		Y NT	 Track index #2				ATU_00000002
+0.2.0.340	Transport0 TrackIndex1 Pos		N NIY	  Pos				1
+0.2.0.341	Transport0 TrackIndex1 LinkedTo_TrackUID_Pos		N NIY	  Track UID #s				1
+0.2.0.342	Transport0 TrackIndex1 LinkedTo_TrackUID_Pos/String		Y NIN	  Track UID #s				2
+0.2.0.343	Transport0 TrackIndex2		Y NT	 Track index #3				ATU_00000003
+0.2.0.344	Transport0 TrackIndex2 Pos		N NIY	  Pos				2
+0.2.0.345	Transport0 TrackIndex2 LinkedTo_TrackUID_Pos		N NIY	  Track UID #s				2
+0.2.0.346	Transport0 TrackIndex2 LinkedTo_TrackUID_Pos/String		Y NIN	  Track UID #s				3

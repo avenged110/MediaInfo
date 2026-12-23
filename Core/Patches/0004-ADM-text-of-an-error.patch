@@ -1,0 +1,28 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: avenged110 <patches@localhost>
+Date: Mon, 21 Dec 2026 16:57:46 -0800
+Subject: [PATCH 4/5] ADM: the text of an error could be read as a compact path
+
+Errors about the presence of an attribute or element have a compact path, which starts with a zero byte. The
+text of a message was added to the path before this test, and it can also start with a zero byte when it begins
+with a damaged name from the file. Its characters were then used as positions in the tables of ADM items, out of
+their bounds. Only errors without a message identifier are now read as a compact path.
+
+Samples: none
+---
+ MediaInfoLib/Source/MediaInfo/Audio/File_Adm.cpp | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/MediaInfoLib/Source/MediaInfo/Audio/File_Adm.cpp b/MediaInfoLib/Source/MediaInfo/Audio/File_Adm.cpp
+index 39bcaf9..33a1b3c 100644
+--- a/MediaInfoLib/Source/MediaInfo/Audio/File_Adm.cpp
++++ b/MediaInfoLib/Source/MediaInfo/Audio/File_Adm.cpp
+@@ -6630,7 +6630,7 @@ static void FillErrors(file_adm_private* File_Adm_Private, const item item_Type,
+                 if (Error_Count_Per_Type[ErrorType] < 256)
+                 {
+ 
+-                    if (!Value.empty() && !Value[0]) {
++                    if (!Item_Error.Id && Value.size() >= (size_t)e::Max && !Value[0]) { // Compact path. The text of a message can also start with a zero, from the file
+                         const auto ErrorType = Value[(size_t)e::ErrorType];
+                         const auto Opt0 = Value[(size_t)e::Opt0];
+                         const auto Element_Pos = Value[(size_t)e::AttEle] & 0x7F;

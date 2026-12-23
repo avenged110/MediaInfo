@@ -1,0 +1,26 @@
+files: 1
+0.0.0.0	Count		N NI	Count				360
+0.0.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.0.0.3	StreamKind		N NT	Kind of stream				General
+0.0.0.4	StreamKind/String		N NT	Kind of stream				General
+0.0.0.5	StreamKindID		N NI	Stream identifier				0
+0.0.0.50	CompleteName		Y YT	Complete name				empty.mp4
+0.0.0.52	FileNameExtension		N NT	File name extension				empty.mp4
+0.0.0.53	FileName		N NT	File name				empty
+0.0.0.54	FileExtension		N NTY	File extension				mp4
+0.0.0.91	FileSize	 byte	N YTY	File size	 byte			0
+0.0.0.92	FileSize/String		Y NT	File size				0.00 Bytes
+0.0.0.93	FileSize/String1		N NT	File size				0 Bytes
+0.0.0.94	FileSize/String2		N NT	File size				0.0 Bytes
+0.0.0.95	FileSize/String3		N NT	File size				0.00 Bytes
+0.0.0.96	FileSize/String4		N NT	File size				0.000 Bytes
+0.0.0.144	StreamSize	 byte	N YIY	Stream size	 byte			0
+0.0.0.145	StreamSize/String		N NT	Stream size				0.00 Bytes
+0.0.0.146	StreamSize/String1		N NT	Stream size				0 Bytes
+0.0.0.147	StreamSize/String2		N NT	Stream size				0.0 Bytes
+0.0.0.148	StreamSize/String3		N NT	Stream size				0.00 Bytes
+0.0.0.149	StreamSize/String4		N NT	Stream size				0.000 Bytes
+0.0.0.280	File_Created_Date		N YTY	File creation date				2026-01-02 03:04:05 UTC
+0.0.0.281	File_Created_Date_Local		N YTY	File creation date (local)				2026-01-02 03:04:05
+0.0.0.282	File_Modified_Date		N NTY	File last modification date				2026-01-02 03:04:05 UTC
+0.0.0.283	File_Modified_Date_Local		N NTY	File last modification date (local)				2026-01-02 03:04:05

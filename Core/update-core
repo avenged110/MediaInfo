@@ -1,0 +1,792 @@
+#!/usr/bin/python3 -I
+# MARK: - update-core
+# Copyright © 2026 avenged110.
+# SPDX-License-Identifier: GPL-3.0-only
+"""Import a MediaInfo core release, stripped to macOS and American English.
+
+  Core/update-core                 import the newest MediaInfoLib release, with the ZenLib it asks for
+  Core/update-core 26.12           import that MediaInfoLib release, with the ZenLib it asks for
+  Core/update-core 26.12 0.4.42    import exactly these (ZenLib may also be a full commit id)
+  Core/update-core --from PATH ... import from source code that is already here: folders or archives (.zip, .tar.xz, .7z …)
+                                   of MediaInfoLib, ZenLib and MediaInfo. What is missing is fetched from GitHub
+  Core/update-core --locked        import again what core.lock records (with --from if it came from files)
+  Core/update-core --undo          go back to the release before the last update; again: forward
+  Core/update-core --check         only say whether a newer release exists
+  Core/update-core --out DIR ...   write to DIR instead of this folder (core.lock is written there too)
+  Core/update-core --no-patches    leave out our own improvements (only together with --out)
+  Core/update-core --patch-work DIR ...
+                                   import nothing: make a git repository of the release and our patches in DIR
+  Core/update-core --patch-save DIR
+                                   write the commits of that repository back to Core/Patches
+
+What it does:
+  1. Clones the release tags from MediaArea's GitHub, or copies the given source code, into a temporary folder.
+  2. Keeps the source files upstream's own CMake build lists, plus the headers those really include
+     when compiled for macOS. New files in a new release are therefore picked up automatically.
+  3. Removes Windows, Linux, Android, etc. branches with unifdef.
+  4. Proves nothing else changed: every source file is preprocessed for arm64 and x86_64, before and
+     after stripping, and both results must be identical. Any difference aborts the import.
+  5. Puts the files of Core/Replacements in place: our own versions of upstream files without a license.
+  6. Applies our own improvements, Core/Patches. One that no longer fits aborts the import.
+  7. Only then replaces Core/Source and Core/Resources and writes core.lock.
+  8. For another release: keeps the one before in Core/.previous (see --undo), and writes what changed
+     upstream, and what needs a look, to Core/LAST-UPDATE.md.
+
+Core/UPDATING.md has the whole procedure, from new source code to a finished update.
+"""
+import argparse, concurrent.futures as cf, difflib, hashlib, json, os, re, shutil, subprocess, sys, tempfile
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+GITHUB = "https://github.com/MediaArea/"
+ARCHS = ("arm64", "x86_64")
+
+# Macros no Apple compiler defines and nothing in the core defines on macOS. unifdef drops the code
+# that needs them. Step 4 would catch a wrong entry, so extending this list is safe.
+NEVER_ON_MACOS = """
+_WIN32 WIN32 __WIN32__ _WIN64 WIN64 __WIN64__ WINDOWS _WINDOWS __WINDOWS__ __NT__ WINDOWS_UWP WINDOWS_GAMES WINDOWSNT WINAPI_FAMILY
+__BORLANDC__ _MSC_VER __MINGW32__ __MINGW64__ __CYGWIN__ __CYGWIN32__ _MSC_FULL_VER __TURBOC__ __WATCOMC__ _M_X64 _M_IX86 _M_ARM64
+__ANDROID__ ANDROID __ANDROID_API__ __linux__ __linux linux __LINUX__ _LINUX LINUX
+__FreeBSD__ __NetBSD__ __OpenBSD__ __DragonFly__ __sun __sun__ __SUN__ sun __hpux _AIX __sgi __BEOS__ __HAIKU__ __EMX__ __VMS ____SVR4____
+__EMSCRIPTEN__ __wasm__ macintosh MACOS _MACOS __MACOS__ ZENLIB_USEWX __MONTAVISTA__
+USE_VIA_ACE_IF_PRESENT ASSUME_VIA_ACE_PRESENT
+""".split()
+
+# Never compiled for this app: other languages' bindings and Windows resources.
+NOT_WANTED = ("MediaInfoJNI.cpp",)
+
+
+def fail(message):
+    sys.exit(f"update-core: {message}")
+
+
+def run(*args, ok=(0,), **kw):
+    r = subprocess.run([str(a) for a in args], stdout=subprocess.PIPE, stderr=subprocess.PIPE, **kw)
+    if r.returncode not in ok:
+        fail(f"{' '.join(map(str, args))[:300]}\n{r.stderr.decode(errors='replace')[-3000:]}")
+    return r
+
+
+def config():
+    """The NAME = value pairs of Core.xcconfig."""
+    pairs = {}
+    for line in (HERE / "Core.xcconfig").read_text().splitlines():
+        m = re.match(r"(\w+)\s*=\s*(.*)", line)
+        if m:
+            pairs[m[1]] = m[2].strip()
+    return pairs
+
+
+def version_key(v):
+    return tuple(int(n) for n in v.split("."))
+
+
+def newest(repo):
+    out = run("git", "ls-remote", "--tags", "--refs", GITHUB + repo + ".git").stdout.decode()
+    tags = [m[1] for m in re.finditer(r"refs/tags/v(\d+(?:\.\d+)+)$", out, re.M)]
+    if not tags:
+        fail(f"no release tags found for {repo}")
+    return max(tags, key=version_key)
+
+
+def wanted_zenlib(root):
+    """The ZenLib release this MediaInfoLib was made for. A newer or older one may not even compile."""
+    m = re.search(r"libzen-dev \(>= ([\d.]+)\)", (root / "debian/control").read_text())
+    return m[1] if m else newest("ZenLib")
+
+
+def clone(repo, version, to):
+    """Fetch one release (or, given a full commit id, one snapshot) without history."""
+    ref = version if re.fullmatch(r"[0-9a-f]{40}", version) else f"refs/tags/v{version}"
+    to.mkdir()
+    git = lambda *a: run("git", "-C", to, "-c", "core.autocrlf=false", "-c", "advice.detachedHead=false", *a).stdout.decode().strip()
+    git("init", "--quiet")
+    git("fetch", "--quiet", "--depth", "1", GITHUB + repo + ".git", ref)
+    git("checkout", "--quiet", "FETCH_HEAD")
+    return git("rev-parse", "HEAD")
+
+
+# A file that only the repository of this name has.
+MARKS = {"MediaInfoLib": "Source/MediaInfo/MediaInfo_Config.cpp", "ZenLib": "Source/ZenLib/Ztring.cpp",
+         "MediaInfo": "Source/Resource/Plugin/Language/en.csv"}
+ARCHIVES = (".zip", ".7z", ".tar", ".tgz", ".txz", ".tar.gz", ".tar.xz", ".tar.bz2", ".tar.zst")
+
+
+def dropped(paths, tmp, up):
+    """Copies the repositories found in folders and archives to `up`. Returns {repository: where it was}."""
+    found, count = {}, 0
+
+    def look(folder, name, depth=0):
+        nonlocal count
+        for repo, mark in MARKS.items():
+            if (folder / mark).is_file():
+                if repo in found:
+                    fail(f"{repo} is there twice: {found[repo][1]} and {name}")
+                found[repo] = (folder, name)
+                return
+        for inside in sorted(folder.iterdir()) if depth < 4 else ():
+            if inside.is_symlink() or inside.name.startswith((".", "__MACOSX")):
+                continue
+            if inside.is_dir():
+                look(inside, name if depth else f"{name}/{inside.name}", depth + 1)
+            elif depth < 2 and inside.name.lower().endswith(ARCHIVES):
+                unpack(inside)
+
+    def unpack(archive):
+        nonlocal count
+        count += 1
+        to = tmp / f"dropped-{count}"
+        to.mkdir()
+        run("tar", "-xf", archive.resolve(), "-C", to)
+        look(to, archive.name, 1)
+
+    for path in paths:
+        if not path.exists():
+            fail(f"{path} does not exist")
+        look(path.resolve(), path.name) if path.is_dir() else unpack(path)
+    if "MediaInfoLib" not in found:
+        fail(f"no source code of MediaInfoLib there (found: {', '.join(found) or 'nothing'})")
+    for repo, (folder, _) in found.items():
+        shutil.copytree(folder, up / repo, symlinks=True, ignore=shutil.ignore_patterns(".git", ".DS_Store"))
+        for link in (f for f in (up / repo / "Source").rglob("*") if f.is_symlink()):
+            if up / repo not in link.resolve().parents:
+                fail(f"{repo}: {link.relative_to(up)} points to a place outside")
+    return {repo: name for repo, (_, name) in found.items()}
+
+
+def own_version(root):
+    """What the source code says about itself."""
+    f = root / "Project/version.txt"
+    version = f.read_text().strip() if f.is_file() else ""
+    if not re.fullmatch(r"\d+(\.\d+)+", version):
+        fail(f"{root.name}: no version in Project/version.txt")
+    return version
+
+
+def listed_sources(root, project):
+    """The source files upstream's CMakeLists.txt compiles."""
+    text = (root / "Project/CMake/CMakeLists.txt").read_text()
+    block = re.search(r"set\(\s*%s_SRCS\s(.*?)\)" % project, text, re.S)
+    if not block:
+        fail(f"{project}: CMakeLists.txt has no {project}_SRCS list any more; update-core needs adapting")
+    # Bundled third-party sources are appended when the system has no copy, which is always so here.
+    parts = [block[1]] + re.findall(r"list\(\s*APPEND\s+%s_SRCS\s(.*?)\)" % project, text, re.S)
+    found = re.findall(r"\$\{%s_SOURCES_PATH\}/(\S+\.(?:cpp|cc|c))\b" % project, " ".join(parts))
+    missing = [f for f in found if not (root / "Source" / f).is_file()]
+    if missing or len(found) < 10:
+        fail(f"{project}: unexpected source list ({len(found)} files, missing: {missing})")
+    return [Path("Source") / f for f in found if Path(f).name not in NOT_WANTED]
+
+
+def listed_includes(root):
+    """The include folders upstream's CMakeLists.txt uses, relative to Core/Source."""
+    text = (root / "Project/CMake/CMakeLists.txt").read_text()
+    found = re.findall(r"include_directories\(\$\{MediaInfoLib_SOURCES_PATH\}/?([^)\s]*)\)", text)
+    folders = ["ZenLib/Source"]
+    for f in found:
+        path = "/".join(["MediaInfoLib/Source"] + [p for p in f.split("/") if p])
+        if path not in folders and (root / "Source" / f).is_dir():
+            folders.append(path)
+    return folders
+
+
+def listed_defines(root):
+    """The feature switches upstream's CMakeLists.txt sets. Core.xcconfig decides which ones we use."""
+    text = (root / "Project/CMake/CMakeLists.txt").read_text()
+    found = re.findall(r"target_compile_definitions\(mediainfo \w+ ([^)]*)\)", text)
+    return sorted({d for group in found for d in group.split() if "$" not in d})
+
+
+def flags(cfg, base, arch, source):
+    cxx = Path(source).suffix != ".c"
+    return (["-arch", arch, "-mmacosx-version-min=15.0", "-x", "c++" if cxx else "c",
+             "-std=" + cfg["CORE_CXX_STANDARD" if cxx else "CORE_C_STANDARD"]]
+            + ["-D" + d for d in cfg["CORE_DEFINES"].split()]
+            + ["-I" + str(base / i) for i in cfg["CORE_INCLUDES"].split()] + ["-I" + str(HERE / "Adapters")])
+
+
+def preprocessed(job):
+    """Digest of what the compiler really sees, without line markers or blank space differences.
+    Also returns the files that were included."""
+    cfg, base, sdk, arch, src = job
+    # assert() expands __LINE__, which moves when lines above it are removed.
+    line = ["-w", "-U__LINE__", "-D__LINE__=0"]
+    with tempfile.NamedTemporaryFile(suffix=".d") as deps:
+        out = run("clang", "-isysroot", sdk, *flags(cfg, base, arch, src), *line, "-E", "-P",
+                  "-MMD", "-MT", "x", "-MF", deps.name, base / src, cwd=base).stdout
+        names = Path(deps.name).read_text().replace("\\\n", " ").split(":", 1)[1]
+    # __FILE__ expands to a path that depends on the folder.
+    out = out.replace(str(base).encode(), b"")
+    digest = hashlib.sha256(b"\n".join(l.strip() for l in out.splitlines() if l.strip())).hexdigest()
+    return digest, {Path(os.path.normpath(n.replace("\\ ", " "))) for n in re.findall(r"(?:\\ |\S)+", names)}
+
+
+def compiles(job):
+    """The first errors in a source file, or None."""
+    cfg, base, sdk, src = job
+    r = subprocess.run(["clang", "-isysroot", sdk, *flags(cfg, base, "arm64", src), "-w", "-fsyntax-only", str(src)], cwd=base,
+                       stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    return "  " + "\n  ".join(r.stderr.decode(errors="replace").splitlines()[:4]) if r.returncode else None
+
+
+def strip(src, dst):
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    data = src.read_bytes()
+    # Some upstream files have CRLF line ends, or a UTF-8 byte order mark.
+    dst.write_bytes(data.replace(b"\r\n", b"\n"))
+    r = subprocess.run(["unifdef", "-m", *("-U" + m for m in NEVER_ON_MACOS), str(dst)],
+                       stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    if r.returncode == 2:  # unifdef cannot parse the file: keep it whole rather than guess
+        dst.write_bytes(data)
+        return str(dst)
+
+
+AMERICAN = {"programme": "program", "colour": "color", "humour": "humor", "flavour": "flavor", "favourite": "favorite",
+            "theatre": "theater", "centre": "center", "grey": "gray", "licence": "license", "catalogue": "catalog",
+            "analogue": "analog", "digitised": "digitized", "organisation": "organization"}
+
+
+def american_labels(file):
+    """Only the labels: the names before the first semicolon belong to the core and to the file formats."""
+    def word(m):
+        new = AMERICAN[m[0].lower()]
+        return new.capitalize() if m[0][0].isupper() else new
+
+    lines = []
+    for line in file.read_text(encoding="utf-8").split("\n"):
+        name, separator, label = line.partition(";")
+        lines.append(name + separator + re.sub("|".join(AMERICAN), word, label, flags=re.I))
+    file.write_text("\n".join(lines), encoding="utf-8")
+
+
+def patches():
+    return sorted((HERE / "Patches").glob("*.patch"))
+
+
+def patch_digests():
+    return {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in patches()}
+
+
+def patch(folder, *files, reverse=False):
+    """Apply patches exactly, wherever their lines are now. Returns git's messages about all that do not fit."""
+    env = {**os.environ, "GIT_CEILING_DIRECTORIES": str(Path(folder).resolve().parent)}
+    git = lambda f, *more: subprocess.run(["git", "apply", "--whitespace=nowarn", *more, str(f)], cwd=folder, env=env,
+                                          stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    problems = []
+    for f in reversed(files) if reverse else files:
+        r = git(f, *(["-R"] if reverse else []))
+        if r.returncode:
+            problems.append(f"{f.name}:\n  " + r.stdout.decode(errors="replace").strip().replace("\n", "\n  "))
+            if not reverse and git(f, "-R", "--check").returncode == 0:
+                problems.append("  The release already contains exactly this change: delete the patch.")
+    return "\n".join(problems) or None
+
+
+def without_patches(source, to, lock):
+    """The imported release as it was before our patches. False if that can not be done exactly."""
+    if not source.is_dir() or lock.get("patches") != patch_digests():
+        return False
+    shutil.copytree(source, to)
+    (to / "MODIFIED.txt").unlink()
+    for repo in ("MediaInfoLib", "ZenLib"):  # added after the digest was taken
+        for name in license_files(to / repo):
+            (to / repo / name).unlink()
+    return not patch(to, *patches(), reverse=True) and tree_digest(to) == lock["release_digest"]
+
+
+def patch_work(folder, source, lock, tmp):
+    """A git repository of the release, with one commit per patch."""
+    me = ["-c", "user.name=avenged110", "-c", "user.email=patches@localhost", "-c", "commit.gpgsign=false", "-c", "core.autocrlf=false", "-c", "core.hooksPath=/dev/null"]
+    git = lambda *a, **kw: run("git", "-C", folder, *me, *a, **kw)
+    def commit(files, message):
+        for f in folder.iterdir():
+            if f.name != ".git":
+                shutil.rmtree(f) if f.is_dir() else f.unlink()
+        shutil.copytree(files, folder, dirs_exist_ok=True)
+        git("add", "--all", "--force")
+        git("commit", "--quiet", "--allow-empty", "-m", message)
+
+    folder.mkdir(parents=True)
+    git("init", "--quiet")
+    # The release that the patches were made for, so that git can merge them into the new one.
+    old = tmp / "old"
+    if not without_patches(HERE / "Source", old, lock):
+        shutil.rmtree(old, ignore_errors=True)
+        print("NOTE: Core/Patches is not what was imported: conflicts can not be merged, only marked in .rej files.")
+    else:
+        commit(old, "The release before")
+        git("tag", "before")
+        git("am", "--quiet", *patches())
+        git("checkout", "--quiet", "--orphan", "work")
+    commit(source, "The release as imported")
+    git("tag", "release")
+    for f in patches():
+        r = git("am", "--quiet", "--3way", f, ok=(0, 1, 128))
+        if r.returncode == 0:
+            continue
+        conflicts = git("diff", "--name-only", "--diff-filter=U").stdout.decode().split("\n")[:-1]
+        if conflicts:
+            print(f"{f.name} conflicts with the new release. Both versions are marked (<<<<<<<) in:\n  " + "\n  ".join(conflicts))
+        else:
+            git("apply", "--reject", f, ok=(0, 1, 128))
+            left = [str(p.relative_to(folder)) for p in folder.rglob("*.rej")]
+            print(f"{f.name} does not fit. What fits is applied, the rest is in: {', '.join(left) or '(nothing fits)'}")
+        print(f"In {folder}, finish it by hand (delete .rej files), then: git add --all && git am --continue\n"
+              "If the release has the same fix already: git am --skip, and delete the patch.")
+        return
+    print(f"{folder}: the release and {len(patches())} patches. See Core/Patches/README.md")
+
+
+def subject(patch_file):
+    """The first line of a commit message, which can be folded in the file."""
+    m = re.search(r"^Subject: (?:\[PATCH[^\]]*\] )?(.*(?:\n[ \t].*)*)", patch_file.read_text(encoding="utf-8"), re.M)
+    return " ".join(m[1].split())
+
+
+def patch_save(folder):
+    """The opposite of patch_work. Patches keep their file names. One whose commit is gone is deleted."""
+    git = lambda *a: run("git", "-C", folder, *a).stdout.decode()
+    if not (folder / ".git").is_dir():
+        fail(f"{folder} was not made by --patch-work")
+    if (folder / ".git/rebase-apply").exists() or git("status", "--porcelain").strip():
+        fail(f"{folder} is not finished: commit the changes, or git am --continue")
+    if not git("tag", "--list", "release").strip():
+        fail(f"{folder} was not made by --patch-work")
+    with tempfile.TemporaryDirectory(prefix="update-core-") as tmp:
+        git("format-patch", "--quiet", "--zero-commit", "--no-signature", "--no-numbered", "-o", tmp, "release")
+        names, new = {subject(p): p.name for p in patches()}, {}
+        number = max([int(n[:4]) for n in names.values()], default=0)
+        for f in sorted(Path(tmp).glob("*.patch")):
+            title = subject(f)
+            if title in new:
+                fail(f"two commits are called '{title}'")
+            if title not in names:
+                number += 1
+                names[title] = f"{number:04}-{f.name[5:]}"
+            new[title] = (names[title], f.read_text(encoding="utf-8"))
+        order = [name for name, _ in new.values()]
+        if order != sorted(order):
+            fail("the commits are in another order than the numbers of the patches: " + ", ".join(order))
+        gone = [p for p in patches() if p.name not in order]
+        for name, text in new.values():
+            f = HERE / "Patches" / name
+            # git numbers and folds the first line in several ways, which changes nothing.
+            plain = lambda t: re.sub(r"^Subject: (?:\[PATCH[^\]]*\] )?(.*(?:\n[ \t].*)*)", lambda m: " ".join(m[1].split()), t, count=1, flags=re.M)
+            state = "new" if not f.exists() else "changed" if plain(f.read_text(encoding="utf-8")) != plain(text) else "the same"
+            if state != "the same":
+                f.write_text(text, encoding="utf-8")
+            print(f"  {name}: {state}")
+        for p in gone:
+            p.unlink()
+            print(f"  {p.name}: deleted, it has no commit any more")
+    print("Now import again. The table in Core/Patches/README.md is yours to update.")
+
+
+# Everything that belongs to one release. Paths from the folder of the project.
+RELEASE = ("Core/Source", "Core/Resources", "Core/Includes.xcconfig", "Core/core.lock", "Core/Patches", "Core/Replacements",
+           "Core/LAST-UPDATE.md", "Tests/Baselines")
+KEPT = HERE / ".previous"
+
+
+def move(src, dst):
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    src.rename(dst)
+
+
+def keep_release(lock, new_digest):
+    """Before another release comes in, keeps this one. Called as soon as the other one is known, because its
+    import can stop at a patch, and the patches are changed before the next attempt."""
+    if not lock or lock.get("release_digest") == new_digest:
+        return
+    kept = json.loads((KEPT / "Core/core.lock").read_text()) if (KEPT / "Core/core.lock").exists() else {}
+    if lock.get("patches") != patch_digests() or tree_digest(HERE / "Source") != lock["source_digest"]:
+        if kept.get("source_digest") != lock["source_digest"]:
+            fail("Core/Patches or Core/Source is not what was imported, so this release can not be kept for --undo.\n"
+                 "Finish or take back that change first (Core/update-core --locked applies changed patches).")
+        return  # kept by the attempt before
+    staged = HERE / ".previous.new"
+    shutil.rmtree(staged, ignore_errors=True)
+    for name in RELEASE:
+        src, dst = HERE.parent / name, staged / name
+        if src.exists():
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copytree(src, dst) if src.is_dir() else shutil.copy2(src, dst)
+    shutil.rmtree(KEPT, ignore_errors=True)
+    staged.rename(KEPT)
+    print(f"  kept MediaInfoLib {lock['upstream']['MediaInfoLib']['version']} in Core/.previous (Core/update-core --undo)")
+
+
+def undo():
+    """Changes places with the kept release."""
+    if not (KEPT / "Core/core.lock").exists():
+        fail("no earlier release is kept")
+    there = HERE / ".undo"
+    if there.exists():
+        fail(f"the last --undo was interrupted: {there} holds files of the release it was leaving. Put them back in place by hand")
+    for name in RELEASE:
+        if (HERE.parent / name).exists():
+            move(HERE.parent / name, there / name)
+        if (KEPT / name).exists():
+            move(KEPT / name, HERE.parent / name)
+    shutil.rmtree(KEPT)
+    there.rename(KEPT)
+    version = json.loads((HERE / "core.lock").read_text())["upstream"]["MediaInfoLib"]["version"]
+    link_notices(version)
+    print(f"Now MediaInfoLib {version} again, with its patches and baselines. Run Tests/run-tests to check it.")
+
+
+def link_notices(version):
+    """The notices link to the folders of the release that is in the app."""
+    for f in [HERE.parent / "MediaInfo/Credits.html", *sorted((HERE.parent / "NOTICES").glob("*.txt"))]:
+        text = f.read_text(encoding="utf-8")
+        new = re.sub(r"(MediaArea/MediaInfoLib/tree/v)\d+(?:\.\d+)+", r"\g<1>" + version, text)
+        if new != text:
+            f.write_text(new, encoding="utf-8")
+
+
+def lines(file):
+    return file.read_text(encoding="utf-8", errors="replace").splitlines() if file.is_file() else []
+
+
+def history(root, old):
+    """MediaArea's own list of changes since a version."""
+    out = []
+    for name in ("History_DLL.txt", "History.txt"):
+        for line in lines(root / name):
+            m = re.match(r"Version (\d+(?:\.\d+)+)", line)
+            if m and version_key(m[1]) <= version_key(old):
+                break
+            if m or out:
+                out.append(line)
+        if out:
+            break
+    return "\n".join(out).strip()
+
+
+def interface_digests(root):
+    """MediaArea's own Mac interface, which ours is modeled on."""
+    folder = root / "Source/GUI/Cocoa"
+    return {str(f.relative_to(folder)): hashlib.sha256(f.read_bytes()).hexdigest()
+            for f in sorted(folder.rglob("*")) if f.is_file() and f.suffix in (".m", ".mm", ".h", ".strings", ".xib")}
+
+
+# Whole words only: colour_primaries and audioProgramme are names from standards, which stay (see patch 0009).
+BRITISH = re.compile(r"(?<![\w:<{])(?:" + "|".join([*AMERICAN, "behaviour", "metre", "defence", "neighbour", "artefact", "cancelled", "labelled"])
+                     + r"|\w*(?:palett|recogn|normal|synchron|optim|initial|character|organ|digit)is(?:e|ed|es|ing|ation))s?(?![\w>}])", re.I)
+
+
+def write_report(old, new_source, new_resources, lock, up, notes):
+    """Core/LAST-UPDATE.md: what is different from the release before, with our patches on both sides."""
+    before, was, now = KEPT / "Core", old["upstream"], lock["upstream"]
+    names = lambda root: {str(f.relative_to(root)): f for f in root.rglob("*") if f.is_file() and f.name not in (".DS_Store", "MODIFIED.txt")}
+    a, b = names(before / "Source"), names(new_source)
+    changed, british = [], []
+    ours = {m for p in (HERE / "Patches").glob("*.patch") for m in re.findall(r"^\+\+\+ b/(\S+)", p.read_text(encoding="utf-8"), re.M)}
+    for name in sorted(set(a) | set(b)):
+        x, y = lines(a[name]) if name in a else [], lines(b[name]) if name in b else []
+        if x == y and name in a and name in b:
+            continue
+        diff = [l for l in difflib.unified_diff(x, y, n=0, lineterm="") if not l.startswith(("+++", "---", "@@"))]
+        plus = [l[1:] for l in diff if l[0] == "+"]
+        changed.append((name, len(plus), len(diff) - len(plus), name not in a, name not in b))
+        if "/ThirdParty/" not in name and not name.endswith(".html"):
+            for l in plus:
+                for text in re.findall(r'"((?:[^"\\]|\\.)*)"', l):
+                    if " " in text.strip():  # a text for people
+                        british += [f"{name}: {m[0]} in \"{text[:80]}\"" for m in BRITISH.finditer(text)]
+    size = lambda t: f"+{t[1]} −{t[2]}" + (", new" if t[3] else ", removed" if t[4] else "")
+    listing = lambda some, empty="None.": "\n".join(some) or empty
+    legal = [t for t in changed if "/ThirdParty/" in t[0] or Path(t[0]).name in ("LICENSE", "License.html", "License.txt", "COPYING")]
+    labels = [l for l in difflib.unified_diff(lines(before / "Resources/Language.csv"), lines(new_resources / "Language.csv"), n=0, lineterm="")
+              if not l.startswith(("+++", "---", "@@"))]
+    i, j = old.get("interface", {}), lock["interface"]
+    gui = [f"- {n} ({'new' if n not in i else 'removed' if n not in j else 'changed'})" for n in sorted(set(i) | set(j)) if i.get(n) != j.get(n)]
+    v, w = was["MediaInfoLib"]["version"], now["MediaInfoLib"]["version"]
+    compare = lambda r, x, y: f"https://github.com/MediaArea/{r}/compare/v{x}...v{y}"
+    list_of = history(up / "MediaInfoLib", v)
+    (HERE / "LAST-UPDATE.md").write_text(f"""# Last update of the core: MediaInfoLib {v} → {w}
+
+Written by `Core/update-core`. The next update writes it again. The procedure is in `Core/UPDATING.md`.
+
+| | Before | Now | From |
+|---|---|---|---|
+""" + "".join(f"| {r} | {was[r]['version']} | {now[r]['version']} | {now[r].get('commit') or now[r]['from']} |\n" for r in ("MediaInfoLib", "ZenLib", "MediaInfo")) + f"""
+All changes: {compare('MediaInfoLib', v, w)}
+
+## Needs a look
+
+{listing([f"- {n}" for n in notes], "Nothing special.")}
+
+### Licenses and third-party code
+
+Read the notice at the top of each file named here. If it changed, change `NOTICES`, `MediaInfo/Credits.html` and `_Shared/Licensing` too.
+
+{listing([f"- {t[0]} ({size(t)})" for t in legal])}
+
+### Files that our patches change, and that MediaArea changed too
+
+The patches fit, but read these changes: the same mistake may be corrected in another way now.
+
+{listing([f"- {t[0]} ({size(t)})" for t in changed if t[0] in ours])}
+
+### British spellings in new texts
+
+Texts for people get an addition to patch 0009 (see its text). Names from standards stay.
+
+{listing(sorted({'- ' + l for l in british}))}
+
+### Labels
+
+```diff
+{listing(labels, "(no changes)")}
+```
+
+### MediaArea's own Mac interface
+
+Ours is modeled on it. Look at what changed only if it is a new feature: {compare('MediaInfo', was['MediaInfo']['version'], now['MediaInfo']['version'])}
+
+{listing(gui) if i else "Not known: the release before was imported without this list."}
+
+## What MediaArea says
+
+```text
+{list_of or "(no newer entries in History_DLL.txt)"}
+```
+
+## All {len(changed)} changed files
+
+{listing([f"- {t[0]} ({size(t)})" for t in changed])}
+""", encoding="utf-8")
+    print(f"  what changed, and what needs a look: Core/LAST-UPDATE.md ({len(changed)} files, {len(notes)} notes)")
+
+
+def license_files(root):
+    return [n for n in ("LICENSE", "License.html", "License.txt", "COPYING") if (root / n).is_file()]
+
+
+def tree_digest(folder):
+    h = hashlib.sha256()
+    for f in sorted(p for p in folder.rglob("*") if p.is_file() and p.name != ".DS_Store"):
+        h.update(f"{f.relative_to(folder)}\0{hashlib.sha256(f.read_bytes()).hexdigest()}\n".encode())
+    return h.hexdigest()
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("mediainfo", nargs="?")
+    p.add_argument("zenlib", nargs="?")
+    p.add_argument("--locked", action="store_true")
+    p.add_argument("--check", action="store_true")
+    p.add_argument("--from", dest="files", nargs="+", type=Path, default=[], metavar="PATH")
+    p.add_argument("--undo", action="store_true")
+    p.add_argument("--out", type=Path, default=HERE)
+    p.add_argument("--no-patches", action="store_true")
+    p.add_argument("--patch-work", type=Path)
+    p.add_argument("--patch-save", type=Path)
+    a = p.parse_args()
+    if a.no_patches and a.out == HERE:
+        p.error("--no-patches needs --out")
+    if a.patch_work and a.patch_work.exists():
+        p.error(f"{a.patch_work} exists already")
+    if a.files and a.mediainfo:
+        p.error("--from takes the versions from the source code itself")
+    if a.undo:
+        return undo()
+    if a.patch_save:
+        return patch_save(a.patch_save.resolve())
+
+    lock_file = HERE / "core.lock"
+    lock = json.loads(lock_file.read_text()) if lock_file.exists() else {}
+    have = {k: v["version"] for k, v in lock.get("upstream", {}).items()}
+
+    if a.check:
+        new = newest("MediaInfoLib")
+        state = "up to date" if have.get("MediaInfoLib") == new else f"newer release available: {new}"
+        print(f"MediaInfoLib {have.get('MediaInfoLib', '(none)')}: {state}")
+        return
+    if a.locked:
+        if not lock:
+            fail("no core.lock yet")
+        mil, zen = have["MediaInfoLib"], have["ZenLib"]
+        if not a.files and not all(u.get("commit") for u in lock["upstream"].values()):
+            fail("this release came from files: " + ", ".join(sorted({u["from"] for u in lock["upstream"].values() if not u.get("commit")}))
+                 + "\nGive them again: Core/update-core --locked --from …")
+    elif a.files:
+        mil = zen = None
+    else:
+        mil = (a.mediainfo or newest("MediaInfoLib")).lstrip("v")
+        zen = a.zenlib and a.zenlib.lstrip("v")
+
+    cfg = config()
+    sdk = run("xcrun", "--sdk", "macosx", "--show-sdk-path").stdout.decode().strip()
+    out = a.out.resolve()
+    out.mkdir(parents=True, exist_ok=True)
+
+    with tempfile.TemporaryDirectory(prefix="update-core-") as tmp, \
+            cf.ThreadPoolExecutor(os.cpu_count()) as pool:
+        tmp = Path(tmp).resolve()
+        up, new = tmp / "upstream", tmp / "stripped"
+        up.mkdir()
+
+        notes = []
+        def note(message):
+            notes.append(message)
+            print("NOTE: " + message)
+
+        origin = dropped(a.files, tmp, up) if a.files else {}
+        if origin:
+            print("Found " + ", ".join(f"{r} {own_version(up / r)} ({f})" for r, f in origin.items()), flush=True)
+            mil = own_version(up / "MediaInfoLib")
+        # The MediaInfo repository (GUI and CLI) holds the English labels. It is tagged like the library.
+        commits = {}
+        missing = [r for r in ("MediaInfoLib", "MediaInfo") if r not in origin]
+        if missing:
+            print(f"Fetching {' and '.join(missing)} {mil} …", flush=True)
+            jobs = {r: pool.submit(clone, r, mil, up / r) for r in missing}
+            commits = {r: j.result() for r, j in jobs.items()}
+        if "ZenLib" in origin:
+            zen = own_version(up / "ZenLib")
+            wanted = wanted_zenlib(up / "MediaInfoLib")
+            if version_key(zen) < version_key(wanted):
+                fail(f"MediaInfoLib {mil} needs ZenLib {wanted} or newer, but {origin['ZenLib']} is {zen}. Leave it out to fetch the right one")
+        else:
+            zen = zen or wanted_zenlib(up / "MediaInfoLib")
+            print(f"Fetching ZenLib {zen} …", flush=True)
+            commits["ZenLib"] = clone("ZenLib", zen, up / "ZenLib")
+        if "MediaInfo" in origin and own_version(up / "MediaInfo") != mil:
+            note(f"the labels are from MediaInfo {own_version(up / 'MediaInfo')}, not {mil}")
+        contents = {r: tree_digest(up / r / "Source") for r in MARKS}
+        if a.locked:
+            for r, was in lock["upstream"].items():
+                if r in commits and was.get("commit") not in (None, commits[r]):
+                    fail(f"{r}: tag now points to {commits[r]}, core.lock has {was['commit']}")
+                if was.get("contents", contents[r]) != contents[r]:
+                    fail(f"{r}: this is not the source code that core.lock records")
+                if r in origin and was.get("commit"):  # the same as the release from GitHub
+                    commits[r] = was["commit"]
+
+        sources = [Path(r) / f for r in ("ZenLib", "MediaInfoLib") for f in listed_sources(up / r, r)]
+        cfg["CORE_INCLUDES"] = " ".join(listed_includes(up / "MediaInfoLib"))
+        defines = listed_defines(up / "MediaInfoLib")
+        if lock.get("upstream_defines", defines) != defines:
+            note("upstream changed its build switches, review CORE_DEFINES in Core.xcconfig: "
+                 f"added {sorted(set(defines) - set(lock['upstream_defines'])) or 'none'}, removed {sorted(set(lock['upstream_defines']) - set(defines)) or 'none'}")
+
+        print(f"{len(sources)} source files. Finding what they use on macOS …", flush=True)
+        keep = set(sources)
+        jobs = [(arch, s) for arch in ARCHS for s in sources]
+        before, used = zip(*pool.map(preprocessed, [(cfg, up, sdk, *j) for j in jobs]))
+        for found in used:
+            keep |= {f.relative_to(up) for f in found if up in f.parents}
+        # Public C interface, used by the app.
+        keep |= {Path("MediaInfoLib/Source/MediaInfoDLL") / h for h in ("MediaInfoDLL.h", "MediaInfoDLL_Static.h")}
+
+        print(f"Stripping {len(keep)} files …", flush=True)
+        whole = [w for w in pool.map(lambda f: strip(up / f, new / f), sorted(keep)) if w]
+        for w in whole:
+            print("  kept whole (unifdef cannot parse it):", Path(w).relative_to(new))
+
+        print("Comparing what the compiler sees before and after …", flush=True)
+        after = [digest for digest, _ in pool.map(preprocessed, [(cfg, new, sdk, *j) for j in jobs])]
+        changed = [f"{s} ({arch})" for (arch, s), b, c in zip(jobs, before, after) if b != c]
+        if changed:
+            fail("stripping changed the code, nothing was imported:\n  " + "\n  ".join(changed))
+        print(f"  identical: {len(jobs)} of {len(jobs)}")
+
+        # Our own files, in place of the few that upstream publishes without a license.
+        ours, replaced = HERE / "Replacements", {}
+        for f in sorted(p for p in ours.rglob("*") if p.is_file() and p.name != ".DS_Store"):
+            name = f.relative_to(ours)
+            if not (new / name).is_file():
+                fail(f"upstream no longer uses {name}: delete it from Core/Replacements")
+            replaced[str(name)] = hashlib.sha256((up / name).read_bytes()).hexdigest()
+            if lock.get("replaced", replaced).get(str(name)) != replaced[str(name)]:
+                note(f"upstream changed {name}. Check that Core/Replacements still does the same, and its license.")
+            shutil.copy(f, new / name)
+            print("  replaced with our own:", name)
+
+        # The digest before our patches lets run-tests prove it can take them out again.
+        release_digest = tree_digest(new)
+        if out == HERE:
+            keep_release(lock, release_digest)
+        if a.patch_work:
+            return patch_work(a.patch_work.resolve(), new, lock, tmp)
+
+        # Our own improvements.
+        applied = {} if a.no_patches else patch_digests()
+        if applied:
+            problem = patch(new, *patches())
+            if problem:
+                fail(f"nothing was imported, patches no longer fit this release (see Core/Patches/README.md)\n{problem}")
+            # Lines can fit where the names they use do not exist. So compile what the patches have to do with.
+            touched = {new / m for f in patches() for m in re.findall(r"^\+\+\+ b/(\S+)", f.read_text(encoding="utf-8"), re.M)}
+            affected = [s for s, found in zip(sources, used) if touched & {new / f.relative_to(up) for f in found if up in f.parents}]
+            errors = [e for e in pool.map(compiles, [(cfg, new, sdk, s) for s in affected]) if e]
+            if errors:
+                fail("nothing was imported, the patches fit this release but do not compile (see Core/Patches/README.md)\n" + "\n".join(errors))
+            print(f"  applied our patches, and compiled the {len(affected)} files they affect:", ", ".join(applied))
+
+        # Resources: the labels, with the few British spellings in them made American.
+        res = tmp / "resources"
+        res.mkdir()
+        plugin = up / "MediaInfo/Source/Resource/Plugin"
+        (res / "Language.csv").write_bytes((plugin / "Language/en.csv").read_bytes().replace(b"\r", b""))
+        american_labels(res / "Language.csv")
+
+        for repo in ("MediaInfoLib", "ZenLib"):
+            for name in license_files(up / repo):
+                shutil.copy(up / repo / name, new / repo / name)
+        (new / "MODIFIED.txt").write_text(
+            f"MediaInfoLib {mil} and ZenLib {zen} by MediaArea.net SARL, https://mediaarea.net\n\n"
+            "This is not the original distribution. Core/update-core removed the files and the preprocessor\n"
+            "branches macOS does not use. The code that remains is unchanged, except for these files, which are\n"
+            f"our own: {', '.join(replaced) or 'none'}.\n"
+            f"Changed by avenged110, 2026, with the patches in Core/Patches: {', '.join(applied) or 'none'}.\nDo not edit anything here: the next import\n"
+            "replaces this folder. See LICENSE and License.txt in each folder, and the notice in each file.\n")
+
+        third = "MediaInfoLib/Source/ThirdParty"
+        known = {p.name for p in (HERE / "Source" / third).glob("*")}
+        for name in sorted(p.name for p in (new / third).glob("*") if known and p.name not in known):
+            note(f"new third-party code in {third}/{name}. Check its license and add its notice.")
+
+        # Everything is ready and proven: swap it in.
+        for src, name in ((new, "Source"), (res, "Resources")):
+            staged, final = out / f".{name}.new", out / name
+            if staged.exists():
+                shutil.rmtree(staged)
+            shutil.copytree(src, staged)
+            if final.exists():
+                shutil.rmtree(final)
+            staged.rename(final)
+        (out / "Includes.xcconfig").write_text(
+            "// Written by Core/update-core from upstream's own build file. Do not edit.\n"
+            f"CORE_INCLUDES = {cfg['CORE_INCLUDES']}\n"
+            "HEADER_SEARCH_PATHS = " + " ".join(f'"$(SRCROOT)/Core/Source/{i}"' for i in cfg["CORE_INCLUDES"].split()) + "\n")
+        old, lock = lock, {
+            "upstream_defines": defines,
+            # From GitHub: the tag and the commit. From files: their name. In both cases the digest of the Source folder.
+            "upstream": {r: {"version": own_version(up / r) if r in origin else zen if r == "ZenLib" else mil, **({"commit": commits[r]} if r in commits else {"from": origin[r]}),
+                             "contents": contents[r], "url": GITHUB + r} for r in ("MediaInfoLib", "ZenLib", "MediaInfo")},
+            "interface": interface_digests(up / "MediaInfo"),
+            "replaced": replaced,
+            "patches": applied,
+            "release_digest": release_digest,
+            "source_files": len(sources),
+            "files": len(keep),
+            "source_digest": tree_digest(out / "Source"),
+            "resources_digest": tree_digest(out / "Resources"),
+        }
+        (out / "core.lock").write_text(json.dumps(lock, indent=2) + "\n")
+
+        size = lambda d: sum(f.stat().st_size for f in d.rglob("*") if f.is_file() and ".git" not in f.parts)
+        full = size(up / "MediaInfoLib") + size(up / "ZenLib")
+        print(f"Imported: {full / 1e6:.1f} MB upstream, {size(new) / 1e6:.1f} MB kept.")
+        if out == HERE:
+            link_notices(mil)
+            if old and old["release_digest"] != release_digest:
+                write_report(old, out / "Source", out / "Resources", lock, up, notes)
+            print("Now run Tests/run-tests to check the new core. Next steps: Core/UPDATING.md")
+
+
+if __name__ == "__main__":
+    main()

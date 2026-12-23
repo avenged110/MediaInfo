@@ -1,0 +1,73 @@
+files: 1
+0.0.0.0	Count		N NI	Count				360
+0.0.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.0.0.3	StreamKind		N NT	Kind of stream				General
+0.0.0.4	StreamKind/String		N NT	Kind of stream				General
+0.0.0.5	StreamKindID		N NI	Stream identifier				0
+0.0.0.23	ImageCount		N NIY	Count of image streams				1
+0.0.0.42	Image_Format_List		N NT	Image_Format_List				PNG
+0.0.0.43	Image_Format_WithHint_List		N NT	Image_Format_WithHint_List				PNG
+0.0.0.44	Image_Codec_List		N NT	Codecs Image		Deprecated		PNG
+0.0.0.50	CompleteName		Y YT	Complete name				image.png
+0.0.0.52	FileNameExtension		N NT	File name extension				image.png
+0.0.0.53	FileName		N NT	File name				image
+0.0.0.54	FileExtension		N NTY	File extension				png
+0.0.0.60	Format		N YTY	Format				PNG
+0.0.0.61	Format/String		Y NT	Format				PNG
+0.0.0.62	Format/Info		Y NT	Format/Info				Portable Network Graphic
+0.0.0.63	Format/Url		N NT	Format/Url				http://www.w3.org/TR/png/
+0.0.0.64	Format/Extensions		N NT	Format/Extensions usually used				png pns
+0.0.0.65	Format_Commercial		N NT	Commercial name				PNG
+0.0.0.74	InternetMediaType		N YT	Internet media type				image/png
+0.0.0.91	FileSize	 byte	N YTY	File size	 byte			19545
+0.0.0.92	FileSize/String		Y NT	File size				19.1 KiB
+0.0.0.93	FileSize/String1		N NT	File size				19 KiB
+0.0.0.94	FileSize/String2		N NT	File size				19 KiB
+0.0.0.95	FileSize/String3		N NT	File size				19.1 KiB
+0.0.0.96	FileSize/String4		N NT	File size				19.09 KiB
+0.0.0.144	StreamSize	 byte	N YIY	Stream size	 byte			0
+0.0.0.145	StreamSize/String		N NT	Stream size				0.00 Bytes (0%)
+0.0.0.146	StreamSize/String1		N NT	Stream size				0 Bytes
+0.0.0.147	StreamSize/String2		N NT	Stream size				0.0 Bytes
+0.0.0.148	StreamSize/String3		N NT	Stream size				0.00 Bytes
+0.0.0.149	StreamSize/String4		N NT	Stream size				0.000 Bytes
+0.0.0.150	StreamSize/String5		N NT	Stream size				0.00 Bytes (0%)
+0.0.0.151	StreamSize_Proportion		N NT	Proportion of this stream				0.00000
+0.0.0.280	File_Created_Date		N YTY	File creation date				2026-01-02 03:04:05 UTC
+0.0.0.281	File_Created_Date_Local		N YTY	File creation date (local)				2026-01-02 03:04:05
+0.0.0.282	File_Modified_Date		N NTY	File last modification date				2026-01-02 03:04:05 UTC
+0.0.0.283	File_Modified_Date_Local		N NTY	File last modification date (local)				2026-01-02 03:04:05
+0.5.0.0	Count		N NI	Count				182
+0.5.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.5.0.3	StreamKind		N NT	Kind of stream				Image
+0.5.0.4	StreamKind/String		N NT	Kind of stream				Image
+0.5.0.5	StreamKindID		N NI	Stream identifier				0
+0.5.0.21	Format		N YTY	Format				PNG
+0.5.0.22	Format/String		Y NT	Format				PNG
+0.5.0.23	Format/Info		Y NT	Format/Info				Portable Network Graphic
+0.5.0.24	Format/Url		N NT	Format/Url				http://www.w3.org/TR/png/
+0.5.0.25	Format_Commercial		N NT	Commercial name				PNG
+0.5.0.29	Format_Compression		Y YTY	Compression				Deflate
+0.5.0.39	Format_Settings		Y NT	Format settings				Linear
+0.5.0.41	Format_Settings_Packing		N YTY	Format_Settings_Packing				Linear
+0.5.0.46	InternetMediaType		N YT	Internet media type				image/png
+0.5.0.58	Width	 pixel	N YIY	Width	 pixel			120
+0.5.0.59	Width/String		Y NT	Width				120 pixels
+0.5.0.64	Height	 pixel	N YIY	Height	 pixel			80
+0.5.0.65	Height/String		Y NT	Height				80 pixels
+0.5.0.70	PixelAspectRatio		N YFY	Pixel aspect ratio				1.000
+0.5.0.74	DisplayAspectRatio		N YFY	Display aspect ratio				1.500
+0.5.0.75	DisplayAspectRatio/String		Y NT	Display aspect ratio				3:2
+0.5.0.87	ColorSpace		Y YTY	Color space				RGB
+0.5.0.91	BitDepth	 bit	N YIY	Bit depth	 bit			8
+0.5.0.92	BitDepth/String		Y NT	Bit depth				8 bits
+0.5.0.93	Compression_Mode		N YTY	Compression mode				Lossless
+0.5.0.94	Compression_Mode/String		Y NT	Compression mode				Lossless
+0.5.0.96	StreamSize	 byte	N YIY	Stream size	 byte			19545
+0.5.0.97	StreamSize/String		Y NT	Stream size				19.1 KiB (100%)
+0.5.0.98	StreamSize/String1		N NT	Stream size				19 KiB
+0.5.0.99	StreamSize/String2		N NT	Stream size				19 KiB
+0.5.0.100	StreamSize/String3		N NT	Stream size				19.1 KiB
+0.5.0.101	StreamSize/String4		N NT	Stream size				19.09 KiB
+0.5.0.102	StreamSize/String5		N NT	Stream size				19.1 KiB (100%)
+0.5.0.103	StreamSize_Proportion		N NT	Proportion of this stream				1.00000

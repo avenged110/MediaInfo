@@ -1,0 +1,60 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: avenged110 <patches@localhost>
+Date: Mon, 21 Dec 2026 16:57:46 -0800
+Subject: [PATCH 5/5] Headers: memory before the list of elements was
+ overwritten
+
+A header parser can stop the parsing, for example PSD when the signature of an image resource is damaged. All
+elements are then closed and the level is 0. When the header was also marked as not trusted, the code of the
+"Problem" element was still filled, in the element before the first one, which is not in the list. There is
+now nothing to fill at level 0.
+
+Samples: none
+---
+ MediaInfoLib/Source/MediaInfo/File__Analyze.cpp | 12 ++++++++++++
+ 1 file changed, 12 insertions(+)
+
+diff --git a/MediaInfoLib/Source/MediaInfo/File__Analyze.cpp b/MediaInfoLib/Source/MediaInfo/File__Analyze.cpp
+index f111fbf..9d885d6 100644
+--- a/MediaInfoLib/Source/MediaInfo/File__Analyze.cpp
++++ b/MediaInfoLib/Source/MediaInfo/File__Analyze.cpp
+@@ -3279,6 +3279,9 @@ void File__Analyze::Header_Parse()
+ #if MEDIAINFO_TRACE
+ void File__Analyze::Header_Fill_Code(int64u Code, const Ztring &Name)
+ {
++    if (!Element_Level)
++        return; //The header parser stopped the parsing, there is no element anymore
++
+     //Filling
+     Element[Element_Level-1].Code=Code;
+ 
+@@ -3292,6 +3295,9 @@ void File__Analyze::Header_Fill_Code(int64u Code, const Ztring &Name)
+ }
+ void File__Analyze::Header_Fill_Code(int64u Code, const char* Name)
+ {
++    if (!Element_Level)
++        return; //The header parser stopped the parsing, there is no element anymore
++
+     //Filling
+     Element[Element_Level-1].Code=Code;
+ 
+@@ -3307,6 +3313,9 @@ void File__Analyze::Header_Fill_Code(int64u Code, const char* Name)
+ 
+ void File__Analyze::Header_Fill_Code(int64u Code)
+ {
++    if (!Element_Level)
++        return; //The header parser stopped the parsing, there is no element anymore
++
+     //Filling
+     Element[Element_Level-1].Code=Code;
+ }
+@@ -3314,6 +3323,9 @@ void File__Analyze::Header_Fill_Code(int64u Code)
+ //---------------------------------------------------------------------------
+ void File__Analyze::Header_Fill_Size(int64u Size)
+ {
++    if (!Element_Level)
++        return; //The header parser stopped the parsing, there is no element anymore
++
+     auto& Elem = Element[Element_Level];
+     auto& Elem1 = Element[Element_Level - 1];
+     if (Size==0)

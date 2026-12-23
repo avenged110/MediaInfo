@@ -1,0 +1,850 @@
+/*  Copyright (c) MediaArea.net SARL. All Rights Reserved.
+ *
+ *  Use of this source code is governed by a BSD-style license that can
+ *  be found in the License.html file in the root of the source tree.
+ */
+
+//---------------------------------------------------------------------------
+// For user: you can disable or enable it
+//#define MEDIAINFO_DEBUG
+//---------------------------------------------------------------------------
+
+//---------------------------------------------------------------------------
+// Pre-compilation
+#include "MediaInfo/PreComp.h"
+//---------------------------------------------------------------------------
+
+//---------------------------------------------------------------------------
+#include "MediaInfo/Setup.h"
+//---------------------------------------------------------------------------
+
+//---------------------------------------------------------------------------
+#if defined(MEDIAINFO_FILE_YES)
+#include "MediaInfo/Reader/Reader_File.h"
+#include "MediaInfo/File__Analyze.h"
+#include "ZenLib/FileName.h"
+#include "ZenLib/OS_Utils.h"
+#include <chrono>
+#include <thread>
+using namespace ZenLib;
+using namespace std;
+//---------------------------------------------------------------------------
+// Debug stuff
+#ifdef MEDIAINFO_DEBUG
+    int64u Reader_File_Offset=0;
+    int64u Reader_File_BytesRead_Total=0;
+    int64u Reader_File_BytesRead=0;
+    int64u Reader_File_Count=1;
+    #include <iostream>
+#endif // MEDIAINFO_DEBUG
+//---------------------------------------------------------------------------
+
+namespace MediaInfoLib
+{
+
+#if MEDIAINFO_READTHREAD
+void Reader_File_Thread::Entry()
+{
+    ReadSize_Max=Base->Buffer_Max>>3;
+
+    for (;;)
+    {
+        size_t ToRead;
+        size_t Buffer_ToReadOffset;
+        {
+        CriticalSectionLocker CSL(Base->CS);
+        if (Base->Buffer_Begin==Base->Buffer_Max)
+        {
+            Base->IsLooping=false;
+            Base->Buffer_End=Base->Buffer_End2;
+            Base->Buffer_End2=0;
+            Base->Buffer_Begin=0;
+        }
+
+        if (Base->IsLooping)
+        {
+            ToRead=Base->Buffer_Begin-Base->Buffer_End2;
+            Buffer_ToReadOffset=Base->Buffer_End2;
+        }
+        else
+        {
+            ToRead=Base->Buffer_Max-Base->Buffer_End;
+            Buffer_ToReadOffset=Base->Buffer_End;
+        }
+        }
+        if (ToRead)
+        {
+            if (ToRead>ReadSize_Max)
+                ToRead=ReadSize_Max;
+            size_t BytesRead=Base->F.Read(Base->Buffer+Buffer_ToReadOffset, ToRead);
+            if (!BytesRead)
+                break;
+
+            {
+            CriticalSectionLocker CSL(Base->CS);
+            if (Base->IsLooping)
+            {
+                Base->Buffer_End2+=BytesRead;
+            }
+            else
+            {
+                Base->Buffer_End+=BytesRead;
+                if (Base->Buffer_End==Base->Buffer_Max)
+                {
+                    Base->IsLooping=true;
+                }
+            }
+            }
+        }
+
+        if (IsTerminating())
+            break;
+        Yield();
+    }
+
+}
+#endif //MEDIAINFO_READTHREAD
+
+const size_t Buffer_NoJump=128*1024;
+
+//---------------------------------------------------------------------------
+Reader_File::~Reader_File()
+{
+    #if MEDIAINFO_READTHREAD
+        Destroy_Thread(MI_Internal);
+    #endif //MEDIAINFO_READTHREAD
+}
+
+//---------------------------------------------------------------------------
+#if MEDIAINFO_READTHREAD
+void Reader_File::Destroy_Thread(MediaInfo_Internal* MI)
+{
+    if (ThreadInstance)
+    {
+        ThreadInstance->RequestTerminate();
+        SetEvent(Condition_WaitingForMorePlace);
+        while (!ThreadInstance->IsExited())
+            Sleep(0);
+        delete ThreadInstance; ThreadInstance = NULL;
+
+        MI->Config.File_Buffer = NULL;
+        MI->Config.File_Buffer_Size = 0;
+        MI->Config.File_Buffer_Size_Max = 0;
+        Buffer_Max = 0;
+        delete[] Buffer; Buffer = NULL;
+        Buffer_Begin = 0;
+        Buffer_End = 0;
+        Buffer_End2 = 0;
+        IsLooping = false;
+    }
+}
+#endif //MEDIAINFO_READTHREAD
+
+//---------------------------------------------------------------------------
+size_t Reader_File::Format_Test(MediaInfo_Internal* MI, String File_Name)
+{
+    //std::cout<<Ztring(File_Name).To_Local().c_str()<<std::endl;
+
+    //File which can not be opened (e.g. without read permission), not tried again by each parser, and without start
+    //event as its parsing does not begin (each start event has an end event)
+    if (!File().Open(File_Name))
+    {
+        MediaInfoLib::Config.Log_Send(0xC0, 0xFF, 0, __T("File can not be opened: ")+File_Name);
+        return 0;
+    }
+
+    #if MEDIAINFO_EVENTS
+        {
+            string File_Name_Local=FileName_To_Native(File_Name);
+            wstring File_Name_Unicode=Ztring(File_Name).To_Unicode();
+            struct MediaInfo_Event_General_Start_0 Event;
+            memset(&Event, 0xFF, sizeof(struct MediaInfo_Event_Generic));
+            Event.EventCode=MediaInfo_EventCode_Create(MediaInfo_Parser_None, MediaInfo_Event_General_Start, 0);
+            Event.EventSize=sizeof(struct MediaInfo_Event_General_Start_0);
+            Event.StreamIDs_Size=0;
+            Event.Stream_Size=File::Size_Get(File_Name);
+            Event.FileName=File_Name_Local.c_str();
+            Event.FileName_Unicode=File_Name_Unicode.c_str();
+            MI->Config.Event_Send(NULL, (const int8u*)&Event, sizeof(MediaInfo_Event_General_Start_0));
+        }
+    #endif //MEDIAINFO_EVENTS
+
+    //With Parser MultipleParsing
+    /*
+    MI->Open_Buffer_Init((int64u)-1, File_Name);
+    if (Format_Test_PerParser(MI, File_Name))
+         return 1;
+    return 0; //There is a problem
+    */
+
+    //Get the Extension
+    Ztring Extension=FileName::Extension_Get(File_Name);
+    Extension.MakeLowerCase();
+
+    //Search the theorical format from extension
+    InfoMap &FormatList=MediaInfoLib::Config.Format_Get();
+    InfoMap::iterator Format=FormatList.end();
+    if (!MI->Config.File_ForceParser_Get().empty())
+    {
+        const Ztring ForceParser=MI->Config.File_ForceParser_Get();
+        Format=FormatList.find(ForceParser==__T("MPEG-4")?Ztring(__T("MP4")):ForceParser); //MPEG-4 is the former name of the format, kept for compatibility
+    }
+    if (Format==FormatList.end())
+    {
+        Format=FormatList.begin();
+        while (Format!=FormatList.end())
+        {
+            ZtringList Extensions;
+            Extensions.Separator_Set(0, __T(" "));
+            Extensions.Write(FormatList.Get(Format->first, InfoFormat_Extensions));
+            if (Extensions.Find(Extension)!=ZenLib::Error)
+                break;
+            ++Format;
+        }
+    }
+    if (Format!=FormatList.end())
+    {
+        const Ztring &Parser=Format->second(InfoFormat_Parser);
+        if (MI->SelectFromExtension(Parser))
+        {
+            //Test the theorical format
+            if (Format_Test_PerParser(MI, File_Name)>0)
+                 return 1;
+        }
+    }
+
+    size_t ToReturn=MI->ListFormats(File_Name);
+    return ToReturn;
+}
+
+//---------------------------------------------------------------------------
+size_t Reader_File::Format_Test_PerParser(MediaInfo_Internal* MI, const String &File_Name)
+{
+    //Init
+    MI_Internal=MI;
+    #if MEDIAINFO_READTHREAD
+        ThreadInstance=NULL;
+        Buffer_End2=0; //Is also used for counting bytes before activating the thread
+    #endif //MEDIAINFO_READTHREAD
+
+    //Opening the file
+    F.Open(File_Name);
+    if (!F.Opened_Get())
+        return 0;
+
+    //Info
+    Status=0;
+    MI->Config.File_Size=F.Size_Get();
+    MI->Config.File_Current_Offset=0;
+    MI->Config.File_Current_Size=MI->Config.File_Size;
+    MI->Config.File_Sizes.clear();
+    MI->Config.File_Sizes.push_back(MI->Config.File_Size);
+    MI->Config.File_Names_Pos=1;
+    if (MI->Config.File_Names.size()>1)
+    {
+        //Sizes and files not opened got once for all the parsers tested with the same list, the list given to Open() only growing at its end (sequence of files)
+        const vector<Ztring>& Names=MI->Config.File_Names;
+        if (FileMissing_Others.size()+1!=Names.size())
+        {
+            FileSizes_Others.clear();
+            FileMissing_Others.assign(Names.size()-1, false);
+        }
+        #if MEDIAINFO_ADVANCED
+            if (MI->Config.File_IgnoreSequenceFileSize_Get())
+            {
+                MI->Config.File_Size=(int64u)-1;
+            }
+            else
+        #endif //MEDIAINFO_ADVANCED
+            {
+                if (FileSizes_Others.empty())
+                {
+                    vector<bool> NotFound;
+                    FileSizes_Others=File::Sizes_Get(vector<Ztring>(Names.begin()+1, Names.end()), &NotFound); //Quicker than one by one, without the first file which may be elsewhere (e.g. an initialization segment) and would change the directory listed
+                    for (size_t Pos=0; Pos<NotFound.size() && Pos<FileMissing_Others.size(); Pos++)
+                        if (NotFound[Pos])
+                            FileMissing_Others[Pos]=true; //Not opened, as a file not opened by a previous parser
+                }
+                for (size_t Pos=0; Pos<FileSizes_Others.size(); Pos++)
+                {
+                    MI->Config.File_Sizes.push_back(FileSizes_Others[Pos]);
+                    MI->Config.File_Size+=FileSizes_Others[Pos];
+                }
+            }
+    }
+
+    //Partial file handling
+    Ztring Config_Partial_Begin=MI->Config.File_Partial_Begin_Get();
+    if (!Config_Partial_Begin.empty() && Config_Partial_Begin[0]>=__T('0') && Config_Partial_Begin[0]<=__T('9'))
+    {
+        if (Config_Partial_Begin.find(__T('%'))==Config_Partial_Begin.size()-1)
+            Partial_Begin=float64_int64s(MI->Config.File_Size*Config_Partial_Begin.To_float64()/100);
+        else
+            Partial_Begin=Config_Partial_Begin.To_int64u();
+    }
+    else
+        Partial_Begin=0;
+    Ztring Config_Partial_End=MI->Config.File_Partial_End_Get();
+    if (!Config_Partial_End.empty() && Config_Partial_End[0]>=__T('0') && Config_Partial_End[0]<=__T('9'))
+    {
+        if (Config_Partial_End.find(__T('%'))==Config_Partial_End.size()-1)
+            Partial_End=float64_int64s(MI->Config.File_Size*Config_Partial_End.To_float64()/100);
+        else
+            Partial_End=Config_Partial_End.To_int64u();
+    }
+    else
+        Partial_End=(int64u)-1;
+    if (Partial_Begin>MI->Config.File_Size)
+        Partial_Begin=0; //Wrong value
+    if (Partial_Begin>Partial_End)
+        Partial_Begin=0; //Wrong value
+    if (Partial_Begin)
+        F.GoTo(Partial_Begin);
+    CountOfSeconds=0;
+
+    //Parser
+    MI->Open_Buffer_Init(Partial_Size(MI->Config.File_Size), File_Name);
+
+    //Buffer
+    MI->Option(__T("File_Buffer_Size_Hint_Pointer"), Ztring::ToZtring((size_t)(&MI->Config.File_Buffer_Size_ToRead)));
+    MI->Config.File_Buffer_Repeat_IsSupported=true;
+
+    //Test the format with buffer
+    return Format_Test_PerParser_Continue(MI);
+}
+
+//---------------------------------------------------------------------------
+int64u Reader_File::Partial_Size(int64u FileSize) const
+{
+    if (FileSize>Partial_End)
+        FileSize=Partial_End;
+    return FileSize>Partial_Begin?(FileSize-Partial_Begin):0;
+}
+
+//---------------------------------------------------------------------------
+size_t Reader_File::Format_Test_PerParser_Continue (MediaInfo_Internal* MI)
+{
+    if (MI == NULL)
+        return 0;
+
+    bool StopAfterFilled=MI->Config.File_StopAfterFilled_Get();
+    bool ShouldContinue=true;
+    if (MI->Info)
+        Status=MI->Info->Status;
+
+    //Previous data
+    if (MI->Config.File_Buffer_Repeat)
+    {
+        MI->Config.File_Buffer_Repeat=false;
+        #if MEDIAINFO_DEMUX
+            MI->Config.Demux_EventWasSent=false;
+        #endif //MEDIAINFO_DEMUX
+
+        Status=MI->Open_Buffer_Continue(MI->Config.File_Buffer, MI->Config.File_Buffer_Size);
+
+        #if MEDIAINFO_READTHREAD
+            if (ThreadInstance && !MI->Config.File_Buffer_Repeat)
+            {
+                CS.Enter();
+                Buffer_Begin+=MI->Config.File_Buffer_Size;
+                        CS.Leave();
+            }
+        #endif //MEDIAINFO_READTHREAD
+
+        #if MEDIAINFO_DEMUX
+            //Demux
+            if (MI->Config.Demux_EventWasSent)
+                return 2; //Must return immediately
+        #endif //MEDIAINFO_DEMUX
+
+        //Threading
+        if (MI->IsTerminating() || MI->Config.RequestTerminate)
+            return 1; //Termination is requested
+
+        if (Status[File__Analyze::IsFinished] || (StopAfterFilled && Status[File__Analyze::IsFilled]))
+            ShouldContinue=false;
+    }
+
+    #if MEDIAINFO_DEMUX
+    //PerPacket
+    if (ShouldContinue && MI->Config.Demux_EventWasSent)
+    {
+        MI->Config.Demux_EventWasSent=false;
+
+        Status=MI->Open_Buffer_Continue(NULL, 0);
+
+        //Demux
+        if (MI->Config.Demux_EventWasSent)
+            return 2; //Must return immediately
+
+        //Threading
+        if (MI->IsTerminating() || MI->Config.RequestTerminate)
+            return 1; //Termination is requested
+
+        if (Status[File__Analyze::IsFinished] || MI->Config.IsFinishing || (StopAfterFilled && Status[File__Analyze::IsFilled]))
+            ShouldContinue=false;
+    }
+    #endif //MEDIAINFO_DEMUX
+
+    if (ShouldContinue)
+    {
+        //Test the format with buffer
+        while (!(Status[File__Analyze::IsFinished] || (StopAfterFilled && Status[File__Analyze::IsFilled])))
+        {
+            //Seek (if needed)
+            if (MI->Open_Buffer_Continue_GoTo_Get()!=(int64u)-1)
+            {
+                #ifdef MEDIAINFO_DEBUG
+                    std::cout<<std::hex<<Reader_File_Offset<<" - "<<Reader_File_Offset+Reader_File_BytesRead<<" : "<<std::dec<<Reader_File_BytesRead<<" bytes"<<std::endl;
+                    Reader_File_Offset=MI->Open_Buffer_Continue_GoTo_Get();
+                    Reader_File_BytesRead=0;
+                    Reader_File_Count++;
+                #endif //MEDIAINFO_DEBUG
+
+                #if MEDIAINFO_READTHREAD
+                    Destroy_Thread(MI);
+                    if (Buffer_End2!=(size_t)-1)
+                        Buffer_End2=0;
+                #endif //MEDIAINFO_READTHREAD
+
+                int64u GoTo=Partial_Begin+MI->Open_Buffer_Continue_GoTo_Get();
+                MI->Config.File_Current_Offset=0;
+                int64u Buffer_NoJump_Temp=Buffer_NoJump;
+                if (MI->Config.File_Names.size()>1)
+                {
+                    size_t Pos;
+                    #if MEDIAINFO_SEEK
+                        if (MI->Config.File_GoTo_IsFrameOffset)
+                        {
+                            Pos=(size_t)MI->Open_Buffer_Continue_GoTo_Get(); //File_GoTo is the frame offset in that case
+                            MI->Info->File_GoTo=(int64u)-1;
+                            MI->Config.File_GoTo_IsFrameOffset=false;
+                            GoTo=0;
+                        }
+                        else
+                    #endif //MEDIAINFO_SEEK
+                    {
+                        for (Pos=0; Pos<MI->Config.File_Names.size(); Pos++)
+                        {
+                            if (Pos==MI->Config.File_Sizes.size())
+                                MI->Config.File_Sizes.push_back(F.Size_Get());
+                            else if (MI->Config.File_Sizes[Pos]==(int64u)-1)
+                                MI->Config.File_Sizes[Pos]=F.Size_Get();
+
+                            if (Pos>=MI->Config.File_Sizes.size() || MI->Config.File_Sizes[Pos]==(int64u)-1)
+                                break;
+
+                            if (GoTo<MI->Config.File_Sizes[Pos])
+                                break;
+
+                            GoTo-=MI->Config.File_Sizes[Pos];
+                            MI->Config.File_Current_Offset+=MI->Config.File_Sizes[Pos];
+                        }
+                        if (Pos>=MI->Config.File_Sizes.size())
+                            break;
+                    }
+                    if (Pos!=MI->Config.File_Names_Pos-1)
+                    {
+                        F.Close();
+                        F.Open(MI->Config.File_Names[Pos]);
+                        if (Pos>=MI->Config.File_Sizes.size())
+                        {
+                            MI->Config.File_Sizes.resize(Pos, (int64u)-1);
+                            MI->Config.File_Sizes.push_back(F.Size_Get());
+                        }
+                        MI->Config.File_Names_Pos=Pos+1;
+                        MI->Config.File_Current_Size=MI->Config.File_Current_Offset+F.Size_Get();
+                        Buffer_NoJump_Temp=0;
+                    }
+                }
+
+                if (GoTo>=F.Size_Get())
+                    break; //Seek requested, but on a file bigger in theory than what is in the real file, we can't do this
+                if (!(GoTo>F.Position_Get() && GoTo<F.Position_Get()+Buffer_NoJump_Temp)) //No smal jumps
+                {
+                     if (!F.GoTo(GoTo))
+                        break; //File is not seekable
+
+                    MI->Open_Buffer_Init((int64u)-1, MI->Config.File_Current_Offset+F.Position_Get()-Partial_Begin);
+                }
+            }
+
+            #if MEDIAINFO_READTHREAD
+                if (ThreadInstance==NULL && Buffer_End2!=(size_t)-1 && Buffer_End2>=16*1024*1024)
+                {
+                    if (!MI->Config.File_IsGrowing && MI->Config.File_Names.size()==1)
+                    {
+                        delete[] MI->Config.File_Buffer; MI->Config.File_Buffer=NULL;
+                        MI->Config.File_Buffer_Size_Max=0;
+                        Buffer_Max=MI->Config.File_Buffer_Read_Size_Get();
+                        Buffer=new int8u[Buffer_Max];
+                        Buffer_Begin=0;
+                        Buffer_End=0;
+                        Buffer_End2=0;
+                        IsLooping=false;
+                        ThreadInstance=new Reader_File_Thread();
+                        ThreadInstance->Base=this;
+                        ThreadInstance->Run();
+                    }
+                    else
+                        Buffer_End2=(size_t)-1;
+                }
+            #endif //MEDIAINFO_READTHREAD
+
+            //Handling of hints
+            if (MI->Config.File_Buffer_Size_ToRead==0)
+                break; //Problem while config
+            if (
+                #if MEDIAINFO_READTHREAD
+                    ThreadInstance==NULL &&
+                #endif //MEDIAINFO_READTHREAD
+                MI->Config.File_Buffer_Size_ToRead>MI->Config.File_Buffer_Size_Max)
+            {
+                delete[] MI->Config.File_Buffer;
+                if (MI->Config.File_Buffer_Size_ToRead>64*1024*1024)
+                    MI->Config.File_Buffer_Size_ToRead=64*1024*1024; //limitation of the buffer in order to avoid to big memory usage
+                if (MI->Config.File_Buffer_Size_Max==0)
+                    MI->Config.File_Buffer_Size_Max=1;
+                while (MI->Config.File_Buffer_Size_ToRead>MI->Config.File_Buffer_Size_Max)
+                    MI->Config.File_Buffer_Size_Max*=2;
+                if (MI->Config.File_Buffer_Size_Max>=64*1024*1024)
+                {
+                    MI->Config.File_Buffer_Size_Max=64*1024*1024; //limitation of the buffer in order to avoid to big memory usage
+                    MI->Config.File_Buffer_Size_ToRead=MI->Config.File_Buffer_Size_Max;
+                }
+                MI->Config.File_Buffer=new int8u[MI->Config.File_Buffer_Size_Max];
+            }
+
+            //Testing multiple file per stream
+            if (
+                #if MEDIAINFO_READTHREAD
+                    ThreadInstance==NULL &&
+                #endif //MEDIAINFO_READTHREAD
+                F.Position_Get()>=F.Size_Get())
+            {
+                #if MEDIAINFO_ADVANCED2
+                MI->Open_Buffer_SegmentChange();
+                #endif //MEDIAINFO_ADVANCED2
+                while (MI->Config.File_Names_Pos && MI->Config.File_Names_Pos<MI->Config.File_Names.size() && F.Position_Get()>=F.Size_Get()) //Next file, again if it is empty
+                {
+                    MI->Config.File_Current_Offset+=MI->Config.File_Names_Pos<=MI->Config.File_Sizes.size()?MI->Config.File_Sizes[MI->Config.File_Names_Pos-1]:F.Size_Get();
+                    F.Close();
+                    #if MEDIAINFO_EVENTS
+                        MI->Config.Event_SubFile_Start(MI->Config.File_Names[MI->Config.File_Names_Pos]);
+                    #endif //MEDIAINFO_EVENTS
+                    bool IsMissingKnown=FileMissing_Others.size()+1==MI->Config.File_Names.size(); //Not if the list changed after the parsing started (e.g. image sequence)
+                    if (!IsMissingKnown || !FileMissing_Others[MI->Config.File_Names_Pos-1])
+                        F.Open(MI->Config.File_Names[MI->Config.File_Names_Pos]);
+                    while (!F.Opened_Get())
+                    {
+                        if (IsMissingKnown)
+                            FileMissing_Others[MI->Config.File_Names_Pos-1]=true;
+                        #if MEDIAINFO_EVENTS
+                            if (MI->Config.Event_CallBackFunction_IsSet()) //Else the event is built for nothing, for each file and each parser tested
+                                MI->Config.Event_SubFile_Missing_Absolute(MI->Config.File_Names[MI->Config.File_Names_Pos]);
+                        #endif //MEDIAINFO_EVENTS
+                        if (MI->Config.File_Names_Pos+1<MI->Config.File_Names.size())
+                        {
+                            MI->Config.File_Names_Pos++;
+                            if (!IsMissingKnown || !FileMissing_Others[MI->Config.File_Names_Pos-1])
+                                F.Open(MI->Config.File_Names[MI->Config.File_Names_Pos]);
+                        }
+                        else //break the otherwise infinite loop
+                        {
+                            break;
+                        }
+                    }
+                    if (MI->Config.File_Names_Pos>=MI->Config.File_Sizes.size())
+                    {
+                        MI->Config.File_Sizes.resize(MI->Config.File_Names_Pos, 0);
+                        MI->Config.File_Sizes.push_back(F.Size_Get());
+                    }
+                    MI->Config.File_Names_Pos++;
+                    MI->Config.File_Current_Size+=F.Size_Get();
+                }
+            }
+
+            #if MEDIAINFO_READTHREAD
+                if (ThreadInstance)
+                {
+                    CS.Enter();
+
+                    for (;;)
+                    {
+                        MI->Config.File_Buffer_Size=Buffer_End-Buffer_Begin;
+
+                        if (MI->Config.File_Buffer_Size)
+                            break;
+
+                        if (!ThreadInstance->IsExited())
+                        {
+                            CS.Leave();
+                                Sleep(0);
+                            CS.Enter();
+                        }
+                        else
+                        {
+                            if (IsLooping)
+                            {
+                                IsLooping=false;
+                                Buffer_End=Buffer_End2;
+                                Buffer_End2=0;
+                                Buffer_Begin=0;
+                            }
+
+                            MI->Config.File_Buffer_Size=Buffer_End-Buffer_Begin;
+                            break;
+                        }
+                    }
+                    MI->Config.File_Buffer=Buffer+Buffer_Begin;
+                    CS.Leave();
+                    if (MI->Config.File_Buffer_Size>MI->Config.File_Buffer_Size_ToRead)
+                        MI->Config.File_Buffer_Size=MI->Config.File_Buffer_Size_ToRead;
+                }
+                else
+            #endif //MEDIAINFO_READTHREAD
+            {
+                int64u End=MI->Config.File_Size==(int64u)-1?(int64u)-1:(Partial_Begin+MI->Config.File_Size); //File_Size is the size of the partial window
+                if (End>Partial_End)
+                    End=Partial_End;
+                int64u Position=F.Position_Get();
+                size_t SizeToRead=Position>=End?0:(End-Position<MI->Config.File_Buffer_Size_ToRead?(size_t)(End-Position):MI->Config.File_Buffer_Size_ToRead);
+                if (MI->Config.File_Buffer_Size_Max>MI->Info->Buffer_Size
+                 #if MEDIAINFO_HASH
+                    && MI->Info->Hash_Only_Offset==(int64u)-1 //Else the content read is not added to the buffer of the parser
+                 #endif //MEDIAINFO_HASH
+                    )
+                {
+                    size_t SizeToRead_Max=MI->Config.File_Buffer_Size_Max-MI->Info->Buffer_Size;
+                    if (SizeToRead>SizeToRead_Max)
+                        SizeToRead=SizeToRead_Max;
+                }
+                MI->Config.File_Buffer_Size=F.Read(MI->Config.File_Buffer, SizeToRead);
+                #if MEDIAINFO_READTHREAD
+                    if (ThreadInstance==NULL && Buffer_End2!=(size_t)-1)
+                        Buffer_End2+=MI->Config.File_Buffer_Size;
+                #endif //MEDIAINFO_READTHREAD
+            }
+
+            /* High CPU usage
+            #if MEDIAINFO_EVENTS
+                if (MI->Config.File_Buffer_Size)
+                {
+                    struct MediaInfo_Event_Global_BytesRead_0 Event;
+                    memset(&Event, 0xFF, sizeof(struct MediaInfo_Event_Generic));
+                    Event.EventCode=MediaInfo_EventCode_Create(MediaInfo_Parser_None, MediaInfo_Event_Global_BytesRead, 0);
+                    Event.EventSize=sizeof(struct MediaInfo_Event_Global_BytesRead_0);
+                    Event.StreamIDs_Size=0;
+                    Event.StreamOffset=F.Position_Get()-MI->Config.File_Buffer_Size;
+                    Event.Content_Size=MI->Config.File_Buffer_Size;
+                    Event.Content=MI->Config.File_Buffer;
+                    MI->Config.Event_Send(NULL, (const int8u*)&Event, sizeof(MediaInfo_Event_Global_BytesRead_0));
+                }
+            #endif //MEDIAINFO_EVENTS
+            */
+
+            //Testing growing files
+            if (MI->Config.ParseSpeed>=1.0 && !MI->Config.File_IsGrowing && MI->Config.File_Current_Offset+F.Position_Get()-Partial_Begin>=MI->Config.File_Size)
+            {
+                if (MI->Config.File_TestContinuousFileNames_Get())
+                {
+                    //int64u Growing_Temp=MI->Config.File_Names.size();
+                    if (MI->Config.File_Names.size()>=24) // only if already a sequence of files
+                        MI->TestContinuousFileNames();
+                    /* TODO: fix about sequences of files
+                    if (MI->Config.File_Names.size()!=Growing_Temp)
+                        MI->Config.File_IsGrowing=true;
+                    */
+                }
+                if (MI->Config.File_Names.size()==1)
+                {
+                    int64u Growing_Temp=Partial_Size(F.Size_Get());
+                    if (MI->Config.File_Size!=Growing_Temp)
+                        MI->Config.File_IsGrowing=true;
+                }
+            }
+            if (MI->Config.File_IsNotGrowingAnymore)
+            {
+                MI->Config.File_Current_Size=MI->Config.File_Size=Partial_Size(F.Size_Get());
+                MI->Open_Buffer_Init(MI->Config.File_Size, F.Position_Get()-Partial_Begin-MI->Config.File_Buffer_Size);
+                MI->Config.File_IsGrowing=false;
+            }
+            if ((MI->Config.File_IsGrowing                                                                          //Was previously detected as growing
+              || (!MI->Config.File_IsNotGrowingAnymore && MI->Config.File_GrowingFile_Force_Get()))                 //Forced test and container did not indicate it is not growing anymore
+                #if MEDIAINFO_READTHREAD
+                    && (!ThreadInstance || (!IsLooping && Buffer_Begin+MI->Config.File_Buffer_Size>=Buffer_End))    //File buffer hit the end of buffer
+                #endif //MEDIAINFO_READTHREAD
+             && F.Opened_Get()                                                                                      //File must be still open
+             && MI->Config.File_Current_Offset+F.Position_Get()-Partial_Begin>=MI->Config.File_Size                 //File read hit the end of file
+             && MI->Config.File_Names.size()==1) //TODO: fix about sequences of files
+            {
+                #if MEDIAINFO_EVENTS
+                    {
+                        struct MediaInfo_Event_General_WaitForMoreData_Start_0 Event;
+                        memset(&Event, 0xFF, sizeof(struct MediaInfo_Event_Generic));
+                        Event.EventCode=MediaInfo_EventCode_Create(MediaInfo_Parser_None, MediaInfo_Event_General_WaitForMoreData_Start, 0);
+                        Event.EventSize=sizeof(struct MediaInfo_Event_General_WaitForMoreData_Start_0);
+                        Event.StreamIDs_Size=0;
+                        Event.Duration_Max=(double)MI->Config.File_GrowingFile_Delay_Get();
+                        MI->Config.Event_Send(NULL, (const int8u*)&Event, sizeof(MediaInfo_Event_General_WaitForMoreData_Start_0));
+                    }
+                #endif //MEDIAINFO_EVENTS
+
+                for (; CountOfSeconds<(size_t)MI->Config.File_GrowingFile_Delay_Get(); CountOfSeconds++)
+                {
+                    int64u LastFile_Size_Old=MI->Config.File_Sizes[MI->Config.File_Sizes.size()-1];
+                    size_t Files_Count_Old=MI->Config.File_Names.size();
+                    //MI->TestContinuousFileNames(); //TODO: fix about sequences of files, "MI->Config.File_Names.size()==1 && " was added "else if (MI->Config.File_TestContinuousFileNames_Get())" commented
+                    int64u LastFile_Size_New=Partial_Size(F.Size_Get());
+                    size_t Files_Count_New=MI->Config.File_Names.size();
+                    MI->Open_Buffer_CheckFileModifications();
+
+                    if (LastFile_Size_New != LastFile_Size_Old || Files_Count_New != Files_Count_Old || MI->Config.File_IsNotGrowingAnymore)
+                    {
+                        #if MEDIAINFO_EVENTS
+                            {
+                                struct MediaInfo_Event_General_WaitForMoreData_End_0 Event;
+                                memset(&Event, 0xFF, sizeof(struct MediaInfo_Event_Generic));
+                                Event.EventCode=MediaInfo_EventCode_Create(MediaInfo_Parser_None, MediaInfo_Event_General_WaitForMoreData_End, 0);
+                                Event.EventSize=sizeof(struct MediaInfo_Event_General_WaitForMoreData_End_0);
+                                Event.StreamIDs_Size=0;
+                                Event.Duration_Max=(double)MI->Config.File_GrowingFile_Delay_Get();
+                                Event.Duration_Actual=(double)CountOfSeconds;
+                                Event.Flags=0; //Countinuing
+                                MI->Config.Event_Send(NULL, (const int8u*)&Event, sizeof(MediaInfo_Event_General_WaitForMoreData_End_0));
+                            }
+                        #endif //MEDIAINFO_EVENTS
+                        CountOfSeconds=0;
+                        MI->Config.File_Current_Size=MI->Config.File_Size=LastFile_Size_New; //TODO: check if it is not doable in Open_Buffer_Init() also when MI->Config.File_Names.size() > 1
+                        if (!MI->Config.File_Sizes.empty())
+                            MI->Config.File_Sizes[MI->Config.File_Sizes.size()-1]=LastFile_Size_New;
+                        if (MI->Config.File_Names.size()==1) //if more than 1 file, file size config is already done in TestContinuousFileNames()
+                            MI->Open_Buffer_Init(MI->Config.File_Size, MI->Config.File_Current_Offset+F.Position_Get()-Partial_Begin-MI->Config.File_Buffer_Size);
+                        #if MEDIAINFO_READTHREAD
+                            if (ThreadInstance)
+                                ThreadInstance->RunAgain();
+                        #endif //MEDIAINFO_READTHREAD
+                        break;
+                    }
+
+                    std::this_thread::sleep_for(std::chrono::seconds(1));
+                }
+
+                if (CountOfSeconds>=(size_t)MI->Config.File_GrowingFile_Delay_Get())
+                {
+                    #if MEDIAINFO_EVENTS
+                        {
+                            struct MediaInfo_Event_General_WaitForMoreData_End_0 Event;
+                            memset(&Event, 0xFF, sizeof(struct MediaInfo_Event_Generic));
+                            Event.EventCode=MediaInfo_EventCode_Create(MediaInfo_Parser_None, MediaInfo_Event_General_WaitForMoreData_End, 0);
+                            Event.EventSize=sizeof(struct MediaInfo_Event_General_WaitForMoreData_End_0);
+                            Event.StreamIDs_Size=0;
+                            Event.Duration_Max=(double)MI->Config.File_GrowingFile_Delay_Get();
+                            Event.Duration_Actual=(double)CountOfSeconds;
+                            Event.Flags=1; //Giving up
+                            MI->Config.Event_Send(NULL, (const int8u*)&Event, sizeof(MediaInfo_Event_General_WaitForMoreData_End_0));
+                        }
+                    #endif //MEDIAINFO_EVENTS
+
+                    MI->Config.File_IsGrowing=false;
+                }
+            }
+
+            if (!MI->Config.File_Buffer_Size
+             && (MI->Config.File_Current_Offset + F.Position_Get()-Partial_Begin>=MI->Config.File_Size
+              || ((MI->Config.File_Size==(int64u)-1 || MI->Config.File_Names.size()>1) && MI->Config.File_Names_Pos>=MI->Config.File_Names.size() && F.Position_Get()>=F.Size_Get()))) //With a list of files, File_Current_Offset may count less than the file sizes (e.g. without the AES padding of the previous files)
+                break; //Finished, and no other data
+
+            #ifdef MEDIAINFO_DEBUG
+                Reader_File_BytesRead_Total+=MI->Config.File_Buffer_Size;
+                Reader_File_BytesRead+=MI->Config.File_Buffer_Size;
+            #endif //MEDIAINFO_DEBUG
+
+            //Parser
+            Status=MI->Open_Buffer_Continue(MI->Config.File_Buffer, MI->Config.File_Buffer_Size);
+
+            #if MEDIAINFO_READTHREAD
+                if (ThreadInstance && !MI->Config.File_Buffer_Repeat)
+                {
+                    CS.Enter();
+                    Buffer_Begin+=MI->Config.File_Buffer_Size;
+                           CS.Leave();
+                }
+            #endif //MEDIAINFO_READTHREAD
+
+            if (!MI->Config.File_IsGrowing && MI->Config.File_Buffer_Size==0)
+            {
+                #if MEDIAINFO_EVENTS
+                    MediaInfoLib::Config.Log_Send(0xC0, 0xFF, 0xF0F00101, "File read error");
+                #endif //MEDIAINFO_EVENTS
+                break;
+            }
+
+            #if MEDIAINFO_DEMUX
+                if (MI->Config.Demux_EventWasSent)
+                    return 2; //Must return immediately
+            #endif //MEDIAINFO_DEMUX
+
+            //Threading
+            if (MI->IsTerminating() || MI->Config.RequestTerminate)
+                break; //Termination is requested
+        }
+    }
+
+    //Deleting buffer
+    #if MEDIAINFO_READTHREAD
+        if (ThreadInstance)
+        {
+            Destroy_Thread(MI);
+        }
+        else
+    #endif //MEDIAINFO_READTHREAD
+    {
+        delete[] MI->Config.File_Buffer; MI->Config.File_Buffer=NULL;
+        MI->Config.File_Buffer_Size_Max=0;
+    }
+
+    #ifdef MEDIAINFO_DEBUG
+        std::cout<<std::hex<<Reader_File_Offset<<" - "<<Reader_File_Offset+Reader_File_BytesRead<<" : "<<std::dec<<Reader_File_BytesRead<<" bytes"<<std::endl;
+        std::cout<<"Total: "<<std::dec<<Reader_File_BytesRead_Total<<" bytes in "<<Reader_File_Count<<" blocks"<<std::endl;
+    #endif //MEDIAINFO_DEBUG
+
+    if (!MI->Config.File_KeepInfo_Get())
+    {
+        //File
+        F.Close();
+    }
+
+    //Is this file detected?
+    if (!Status[File__Analyze::IsAccepted])
+        return 0;
+
+    MI->Open_Buffer_Finalize();
+
+    #if MEDIAINFO_DEMUX
+        if (MI->Config.Demux_EventWasSent)
+            return 2; //Must return immediately
+    #endif //MEDIAINFO_DEMUX
+
+    return 1;
+}
+
+//---------------------------------------------------------------------------
+#if MEDIAINFO_SEEK
+size_t Reader_File::Format_Test_PerParser_Seek (MediaInfo_Internal* MI, size_t Method, int64u Value, int64u ID)
+{
+    size_t ToReturn=MI->Open_Buffer_Seek(Method, Value, ID);
+
+    if (ToReturn==0 || ToReturn==1)
+    {
+        //Reset
+        Status=0;
+    }
+
+    return ToReturn;
+}
+#endif //MEDIAINFO_SEEK
+
+} //NameSpace
+
+#endif //MEDIAINFO_FILE_YES

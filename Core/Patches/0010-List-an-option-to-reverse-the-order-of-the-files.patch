@@ -1,0 +1,31 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: avenged110 <patches@localhost>
+Date: Tue, 22 Dec 2026 13:05:39 -0800
+Subject: [PATCH] List: an option to reverse the order of the files
+
+A report about all files has them in the order in which they were opened. The app shows the newest file first, and
+its exports have to be in the same order. The formats are single documents, whose parts can not be moved afterward.
+The option Files_Reverse turns the list around. Used a second time, it restores the order.
+
+Samples: none
+---
+ MediaInfoLib/Source/MediaInfo/MediaInfoList_Internal.cpp | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+diff --git a/MediaInfoLib/Source/MediaInfo/MediaInfoList_Internal.cpp b/MediaInfoLib/Source/MediaInfo/MediaInfoList_Internal.cpp
+index 7d79eec..b50ce61 100644
+--- a/MediaInfoLib/Source/MediaInfo/MediaInfoList_Internal.cpp
++++ b/MediaInfoLib/Source/MediaInfo/MediaInfoList_Internal.cpp
+@@ -511,6 +511,12 @@ String MediaInfoList_Internal::Option (const String &Option, const String &Value
+         Info[Info.size()-1]->Option(Option, Value);
+         return __T("");
+     }
++    else if (OptionLower==__T("files_reverse"))
++    {
++        //Reports about all files are in the order of the list
++        reverse(Info.begin(), Info.end());
++        return __T("");
++    }
+     else if (OptionLower==__T("thread"))
+     {
+         BlockMethod=1;

@@ -1,0 +1,793 @@
+═══ Text ═══
+files: 1
+General
+Complete name                            : captions.scc
+Format                                   : SCC
+File size                                : 121 Bytes
+Duration                                 : 2 s 69 ms
+Overall bit rate mode                    : Constant
+Overall bit rate                         : 468 b/s
+
+Text
+ID                                       : CC1
+Format                                   : EIA-608
+Duration                                 : 2 s 69 ms
+Duration of the visible content          : 1 s 635 ms
+Start time                               : 1 s 368 ms
+End time                                 : 3 s 3 ms
+Bit rate mode                            : Constant
+Frame rate                               : 29.970 (30000/1001) FPS
+Time code of first frame                 : 00:00:01:00
+Time code of last frame                  : 00:00:03:01
+Time code source                         : Container
+Stream size                              : 0.00 Bytes (0%)
+Count of events                          : 1
+Count of PopOn events                    : 1
+Count of lines                           : 1
+Maximum count of lines per event         : 1
+Maximum count of characters per line     : 5
+Count of frames before first event       : 11
+Type of the first event                  : PopOn
+
+═══ Text complete ═══
+files: 1
+General
+Count                                    : 360
+Count of stream of this kind             : 1
+Kind of stream                           : General
+Kind of stream                           : General
+Stream identifier                        : 0
+Count of text streams                    : 1
+Text formats                             : EIA-608
+Text formats (with hints)                : EIA-608
+Text codecs                              : EIA-608
+Complete name                            : captions.scc
+File name extension                      : captions.scc
+File name                                : captions
+File extension                           : scc
+Format                                   : SCC
+Format                                   : SCC
+Format/Extensions usually used           : scc sc2
+Commercial name                          : SCC
+File size                                : 121
+File size                                : 121 Bytes
+File size                                : 121 Bytes
+File size                                : 121 Bytes
+File size                                : 121 Bytes
+File size                                : 121.0 Bytes
+Duration                                 : 2069
+Duration                                 : 2 s 69 ms
+Duration                                 : 2 s 69 ms
+Duration                                 : 2 s 69 ms
+Duration                                 : 00:00:02.069
+Duration                                 : 00:00:02.069
+Overall bit rate mode                    : CBR
+Overall bit rate mode                    : Constant
+Overall bit rate                         : 468
+Overall bit rate                         : 468 b/s
+Stream size                              : 121
+Stream size                              : 121 Bytes (100%)
+Stream size                              : 121 Bytes
+Stream size                              : 121 Bytes
+Stream size                              : 121 Bytes
+Stream size                              : 121.0 Bytes
+Stream size                              : 121 Bytes (100%)
+Proportion of this stream                : 1.00000
+File creation date                       : 2026-01-02 03:04:05 UTC
+File creation date (local)               : 2026-01-02 03:04:05
+File last modification date              : 2026-01-02 03:04:05 UTC
+File last modification date (local)      : 2026-01-02 03:04:05
+
+Text
+Count                                    : 306
+Count of stream of this kind             : 1
+Kind of stream                           : Text
+Kind of stream                           : Text
+Stream identifier                        : 0
+ID                                       : CC1
+ID                                       : CC1
+Format                                   : EIA-608
+Format                                   : EIA-608
+Commercial name                          : EIA-608
+Duration                                 : 2069
+Duration                                 : 2 s 69 ms
+Duration                                 : 2 s 69 ms
+Duration                                 : 2 s 69 ms
+Duration                                 : 00:00:02.069
+Duration                                 : 00:00:02:02
+Duration                                 : 00:00:02.069 (00:00:02:02)
+Duration of the visible content          : 1634.967
+Duration of the visible content          : 1 s 635 ms
+Duration of the visible content          : 1 s 635 ms
+Duration of the visible content          : 1 s 635 ms
+Duration of the visible content          : 00:00:01.635
+Duration of the visible content          : 00:00:01:19
+Duration of the visible content          : 00:00:01.635 (00:00:01:19)
+Start time (commands)                    : 1001.000
+Start time (commands)                    : 1 s 1 ms
+Start time (commands)                    : 1 s 1 ms
+Start time (commands)                    : 1 s 1 ms
+Start time (commands)                    : 00:00:01.001
+Start time (commands)                    : 00:00:01:00
+Start time (commands)                    : 00:00:01.001 (00:00:01:00)
+Start time                               : 1368.033
+Start time                               : 1 s 368 ms
+Start time                               : 1 s 368 ms
+Start time                               : 1 s 368 ms
+Start time                               : 00:00:01.368
+Start time                               : 00:00:01:11
+Start time                               : 00:00:01.368 (00:00:01:11)
+End time                                 : 3003.000
+End time                                 : 3 s 3 ms
+End time                                 : 3 s 3 ms
+End time                                 : 3 s 3 ms
+End time                                 : 00:00:03.003
+End time                                 : 00:00:03:00
+End time                                 : 00:00:03.003 (00:00:03:00)
+End time (commands)                      : 3036.367
+End time (commands)                      : 3 s 36 ms
+End time (commands)                      : 3 s 36 ms
+End time (commands)                      : 3 s 36 ms
+End time (commands)                      : 00:00:03.036
+End time (commands)                      : 00:00:03:01
+End time (commands)                      : 00:00:03.036 (00:00:03:01)
+Bit rate mode                            : CBR
+Bit rate mode                            : Constant
+Frame rate                               : 29.970
+Frame rate                               : 29.970 (30000/1001) FPS
+Frame rate numerator                     : 30000
+Frame rate denominator                   : 1001
+Frame count                              : 62
+Delay                                    : 1001
+Delay                                    : 1 s 1 ms
+Delay                                    : 1 s 1 ms
+Delay                                    : 1 s 1 ms
+Delay                                    : 00:00:01.001
+Delay                                    : 00:00:01:00
+Delay                                    : 00:00:01.001 (00:00:01:00)
+Time code of first frame                 : 00:00:01:00
+Time code of last frame                  : 00:00:03:01
+TimeCode_DropFrame                       : No
+Time code source                         : Container
+Stream size                              : 0
+Stream size                              : 0.00 Bytes (0%)
+Stream size                              : 0 Bytes
+Stream size                              : 0.0 Bytes
+Stream size                              : 0.00 Bytes
+Stream size                              : 0.000 Bytes
+Stream size                              : 0.00 Bytes (0%)
+Proportion of this stream                : 0.00000
+Count of events                          : 1
+Count of PopOn events                    : 1
+Count of lines                           : 1
+Maximum count of lines per event         : 1
+Maximum count of characters per line     : 5
+Count of frames before first event       : 11
+Type of the first event                  : PopOn
+Caption service name                     : CC1
+
+═══ HTML ═══
+files: 1
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediaInfo</title>
+    <style>
+      :root { color-scheme: var(--color-scheme, light); }
+      @media (prefers-color-scheme: dark) {
+        :root { --color-scheme: dark; --border-color: blue; }
+      }
+      table { width: 100%; padding: 2px; border-spacing: 2px; border:1px solid var(--border-color, navy); margin-bottom: 18px; }
+      td.Prefix { width: 25vw; min-width: 150px; max-width: 500px; font-style: italic; }
+      h2 { margin-top: 0px; }
+      .cover-image {
+        height: 100px;
+        width: auto;
+        cursor: pointer;
+      }
+      .overlay-sheet {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+        cursor: pointer;
+      }
+      .overlay-image {
+        max-width: 90vw;
+        max-height: 90vh;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <td colspan="2"><h2>General</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Complete name :</td>
+        <td>captions.scc</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>SCC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">File size :</td>
+        <td>121 Bytes</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>2 s 69 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate mode :</td>
+        <td>Constant</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate :</td>
+        <td>468 b/s</td>
+      </tr>
+    </table>
+    <table>
+      <tr>
+        <td colspan="2"><h2>Text</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">ID :</td>
+        <td>CC1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>EIA-608</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>2 s 69 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration of the visible content :</td>
+        <td>1 s 635 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Start time :</td>
+        <td>1 s 368 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">End time :</td>
+        <td>3 s 3 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit rate mode :</td>
+        <td>Constant</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate :</td>
+        <td>29.970 (30000/1001) FPS</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Time code of first frame :</td>
+        <td>00:00:01:00</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Time code of last frame :</td>
+        <td>00:00:03:01</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Time code source :</td>
+        <td>Container</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Stream size :</td>
+        <td>0.00 Bytes (0%)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Count of events :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Count of PopOn events :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Count of lines :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Maximum count of lines per event :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Maximum count of characters per line :</td>
+        <td>5</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Count of frames before first event :</td>
+        <td>11</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Type of the first event :</td>
+        <td>PopOn</td>
+      </tr>
+    </table>
+    <div id="overlaySheet" class="overlay-sheet">
+      <img id="overlayImg" class="overlay-image" alt="Cover image" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+    </div>
+    <script>
+      document.addEventListener('click', function(event) {
+        const target = event.target;
+        const overlaySheet = document.getElementById('overlaySheet');
+        const overlayImg = document.getElementById('overlayImg');
+        if (target.classList.contains('cover-image')) {
+          overlayImg.src = target.src;
+          overlaySheet.style.display = 'flex';
+        }
+        else {
+          overlaySheet.style.display = 'none';
+        }
+      });
+    </script>
+  </body>
+</html>
+
+═══ Summary ═══
+files: 1
+SCC: 121 Bytes, 2 s 69 msEIA-608
+
+═══ XML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="captions.scc">
+<track type="General">
+<TextCount>1</TextCount>
+<FileExtension>scc</FileExtension>
+<Format>SCC</Format>
+<FileSize>121</FileSize>
+<Duration>2.069</Duration>
+<OverallBitRate_Mode>CBR</OverallBitRate_Mode>
+<OverallBitRate>468</OverallBitRate>
+<StreamSize>121</StreamSize>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Text">
+<ID>CC1</ID>
+<Format>EIA-608</Format>
+<Duration>2.069</Duration>
+<Duration_Start2End>1.634967</Duration_Start2End>
+<Duration_Start_Command>1.001000</Duration_Start_Command>
+<Duration_Start>1.368033</Duration_Start>
+<Duration_End>3.003000</Duration_End>
+<Duration_End_Command>3.036367</Duration_End_Command>
+<BitRate_Mode>CBR</BitRate_Mode>
+<FrameRate>29.970</FrameRate>
+<FrameRate_Num>30000</FrameRate_Num>
+<FrameRate_Den>1001</FrameRate_Den>
+<FrameCount>62</FrameCount>
+<Delay>1.001</Delay>
+<TimeCode_FirstFrame>00:00:01:00</TimeCode_FirstFrame>
+<TimeCode_LastFrame>00:00:03:01</TimeCode_LastFrame>
+<TimeCode_Source>Container</TimeCode_Source>
+<StreamSize>0</StreamSize>
+<Events_Total>1</Events_Total>
+<Events_PopOn>1</Events_PopOn>
+<Lines_Count>1</Lines_Count>
+<Lines_MaxCountPerEvent>1</Lines_MaxCountPerEvent>
+<Lines_MaxCharacterCount>5</Lines_MaxCharacterCount>
+<FirstDisplay_Delay_Frames>11</FirstDisplay_Delay_Frames>
+<FirstDisplay_Type>PopOn</FirstDisplay_Type>
+<extra>
+<CaptionServiceName>CC1</CaptionServiceName>
+</extra>
+</track>
+</media>
+</MediaInfo>
+
+═══ MIXML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="captions.scc">
+<track type="General">
+<TextCount>1</TextCount>
+<FileExtension>scc</FileExtension>
+<Format>SCC</Format>
+<FileSize>121</FileSize>
+<Duration>2.069</Duration>
+<OverallBitRate_Mode>CBR</OverallBitRate_Mode>
+<OverallBitRate>468</OverallBitRate>
+<StreamSize>121</StreamSize>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Text">
+<ID>CC1</ID>
+<Format>EIA-608</Format>
+<Duration>2.069</Duration>
+<Duration_Start2End>1.634967</Duration_Start2End>
+<Duration_Start_Command>1.001000</Duration_Start_Command>
+<Duration_Start>1.368033</Duration_Start>
+<Duration_End>3.003000</Duration_End>
+<Duration_End_Command>3.036367</Duration_End_Command>
+<BitRate_Mode>CBR</BitRate_Mode>
+<FrameRate>29.970</FrameRate>
+<FrameRate_Num>30000</FrameRate_Num>
+<FrameRate_Den>1001</FrameRate_Den>
+<FrameCount>62</FrameCount>
+<Delay>1.001</Delay>
+<TimeCode_FirstFrame>00:00:01:00</TimeCode_FirstFrame>
+<TimeCode_LastFrame>00:00:03:01</TimeCode_LastFrame>
+<TimeCode_Source>Container</TimeCode_Source>
+<StreamSize>0</StreamSize>
+<Events_Total>1</Events_Total>
+<Events_PopOn>1</Events_PopOn>
+<Lines_Count>1</Lines_Count>
+<Lines_MaxCountPerEvent>1</Lines_MaxCountPerEvent>
+<Lines_MaxCharacterCount>5</Lines_MaxCharacterCount>
+<FirstDisplay_Delay_Frames>11</FirstDisplay_Delay_Frames>
+<FirstDisplay_Type>PopOn</FirstDisplay_Type>
+<extra>
+<CaptionServiceName>CC1</CaptionServiceName>
+</extra>
+</track>
+</media>
+</MediaInfo>
+
+═══ JSON ═══
+files: 1
+{
+"creatingLibrary":{"name":"MediaInfoLib","version":"@VERSION","url":"https://mediaarea.net/MediaInfo"},
+"media":{"@ref":"captions.scc","track":[{"@type":"General","TextCount":"1",
+"FileExtension":"scc",
+"Format":"SCC",
+"FileSize":"121",
+"Duration":"2.069",
+"OverallBitRate_Mode":"CBR",
+"OverallBitRate":"468",
+"StreamSize":"121",
+"File_Created_Date":"2026-01-02 03:04:05 UTC",
+"File_Created_Date_Local":"2026-01-02 03:04:05",
+"File_Modified_Date":"2026-01-02 03:04:05 UTC",
+"File_Modified_Date_Local":"2026-01-02 03:04:05"},{"@type":"Text","ID":"CC1",
+"Format":"EIA-608",
+"Duration":"2.069",
+"Duration_Start2End":"1.634967",
+"Duration_Start_Command":"1.001000",
+"Duration_Start":"1.368033",
+"Duration_End":"3.003000",
+"Duration_End_Command":"3.036367",
+"BitRate_Mode":"CBR",
+"FrameRate":"29.970",
+"FrameRate_Num":"30000",
+"FrameRate_Den":"1001",
+"FrameCount":"62",
+"Delay":"1.001",
+"TimeCode_FirstFrame":"00:00:01:00",
+"TimeCode_LastFrame":"00:00:03:01",
+"TimeCode_Source":"Container",
+"StreamSize":"0",
+"Events_Total":"1",
+"Events_PopOn":"1",
+"Lines_Count":"1",
+"Lines_MaxCountPerEvent":"1",
+"Lines_MaxCharacterCount":"5",
+"FirstDisplay_Delay_Frames":"11",
+"FirstDisplay_Type":"PopOn",
+"extra":{"CaptionServiceName":"CC1"}}]}
+}
+
+═══ CSV ═══
+files: 1
+General
+Complete name,captions.scc
+Format,SCC
+File size,121 Bytes
+Duration,2 s 69 ms
+Overall bit rate mode,Constant
+Overall bit rate,468 b/s
+
+Text
+ID,CC1
+Format,EIA-608
+Duration,2 s 69 ms
+Duration of the visible content,1 s 635 ms
+Start time,1 s 368 ms
+End time,3 s 3 ms
+Bit rate mode,Constant
+Frame rate,29.970 (30000/1001) FPS
+Time code of first frame,00:00:01:00
+Time code of last frame,00:00:03:01
+Time code source,Container
+Stream size,0.00 Bytes (0%)
+Count of events,1
+Count of PopOn events,1
+Count of lines,1
+Maximum count of lines per event,1
+Maximum count of characters per line,5
+Count of frames before first event,11
+Type of the first event,PopOn
+
+═══ EBUCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<ebucore:ebuCoreMain xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ebucore="urn:ebu:metadata-schema:ebucore" xmlns:xalan="http://xml.apache.org/xalan" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:ebu:metadata-schema:ebucore https://www.ebu.ch/metadata/schemas/EBUCore/20171009/ebucore.xsd" version="1.8" writingLibraryName="MediaInfoLib" writingLibraryVersion="@VERSION" dateLastModified="@TIME" timeLastModified="@TIME">
+	<ebucore:coreMetadata>
+		<ebucore:format>
+			<ebucore:containerFormat containerFormatName="SCC">
+				<ebucore:containerEncoding formatLabel="SCC" />
+			</ebucore:containerFormat>
+			<ebucore:dataFormat dataFormatName="EIA-608" dataTrackId="CC1">
+				<ebucore:captioningFormat captioningFormatName="EIA-608" trackId="CC1" />
+			</ebucore:dataFormat>
+			<ebucore:duration>
+				<ebucore:normalPlayTime>PT2.069S</ebucore:normalPlayTime>
+			</ebucore:duration>
+			<ebucore:fileSize>121</ebucore:fileSize>
+			<ebucore:fileName>captions.scc</ebucore:fileName>
+			<ebucore:locator>captions.scc</ebucore:locator>
+			<ebucore:technicalAttributeInteger typeLabel="OverallBitRate" unit="bps">468</ebucore:technicalAttributeInteger>
+		</ebucore:format>
+	</ebucore:coreMetadata>
+</ebucore:ebuCoreMain>
+
+═══ EBUCore JSON ═══
+files: 1
+{
+	"ebucore:ebuCoreMain": {
+		"@version": "1.8",
+		"@writingLibraryName": "MediaInfoLib",
+		"@writingLibraryVersion": "@VERSION",
+		"@dateLastModified": "@TIME",
+		"@timeLastModified": "@TIME",
+		"ebucore:coreMetadata": [
+			{
+				"ebucore:format": [
+					{
+						"ebucore:containerFormat": [
+							{
+								"@containerFormatName": "SCC",
+								"ebucore:containerEncoding": [
+									{
+										"@formatLabel": "SCC"
+									}
+								]
+							}
+						],
+						"ebucore:dataFormat": [
+							{
+								"@dataFormatName": "EIA-608",
+								"@dataTrackId": "CC1",
+								"ebucore:captioningFormat": [
+									{
+										"@captioningFormatName": "EIA-608",
+										"@trackId": "CC1"
+									}
+								]
+							}
+						],
+						"ebucore:duration": [
+							{
+								"ebucore:normalPlayTime": [
+									{
+										"#value": "PT2.069S"
+									}
+								]
+							}
+						],
+						"ebucore:fileSize": [
+							{
+								"#value": "121"
+							}
+						],
+						"ebucore:fileName": [
+							{
+								"#value": "captions.scc"
+							}
+						],
+						"ebucore:locator": [
+							{
+								"#value": "captions.scc"
+							}
+						],
+						"ebucore:technicalAttributeInteger": [
+							{
+								"@typeLabel": "OverallBitRate",
+								"@unit": "bps",
+								"#value": "468"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}
+
+═══ FIMS ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated by MediaInfoLib - v@VERSION -->
+<!-- Based on EBUCore -->
+<!-- Preliminary version (not for production) -->
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<bms:bmContent xmlns:desc="http://description.fims.tv" xmlns:tim="http://baseTime.fims.tv"
+    xmlns:bms="http://base.fims.tv" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://base.fims.tv https://mediaarea.net/temp/baseMediaService-V1_3_0.xsd">
+	<bms:resourceID/>
+	<bms:bmContentFormats>
+		<bms:bmContentFormat>
+			<bms:resourceID/>
+			<bms:resourceCreationDate>Z</bms:resourceCreationDate>
+			<bms:bmEssenceLocators>
+				<bms:bmEssenceLocator xsi:type="bms:EssencePlaceholderLocatorType">
+					<bms:resourceID/>
+					<bms:locatorInfo>captions.scc</bms:locatorInfo>
+				</bms:bmEssenceLocator>
+			</bms:bmEssenceLocators>
+			<bms:formatCollection>
+				<!-- (Not implemented)
+				<ebucore:dataFormat dataFormatName="EIA-608" dataTrackId="CC1">
+					<ebucore:captioningFormat captioningFormatName="EIA-608" trackId="CC1"/>
+				</ebucore:dataFormat>
+				-->
+				<bms:containerFormat>
+					<bms:resourceID/>
+					<bms:containerFormat formatLabel="SCC"/>
+				</bms:containerFormat>
+			</bms:formatCollection>
+			<bms:duration>
+				<tim:normalPlayTime>PT2.069S</tim:normalPlayTime>
+			</bms:duration>
+			<bms:packageSize>121</bms:packageSize>
+		</bms:bmContentFormat>
+	</bms:bmContentFormats>
+	<bms:descriptions>
+		<bms:description>
+			<bms:resourceID/>
+			<desc:bmContentDescription>
+			</desc:bmContentDescription>
+		</bms:description>
+	</bms:descriptions>
+</bms:bmContent>
+
+═══ MPEG-7 ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mpeg7:Mpeg7 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mpeg:mpeg7:schema:2004" xmlns:mpeg7="urn:mpeg:mpeg7:schema:2004" xsi:schemaLocation="urn:mpeg:mpeg7:schema:2004 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-7_schema_files/mpeg7-v2.xsd">
+	<mpeg7:DescriptionMetadata>
+		<mpeg7:PrivateIdentifier>captions.scc</mpeg7:PrivateIdentifier>
+		<mpeg7:CreationTime>@TIME</mpeg7:CreationTime>
+		<mpeg7:Instrument>
+			<mpeg7:Tool>
+				<mpeg7:Name>MediaInfoLib - v@VERSION</mpeg7:Name>
+			</mpeg7:Tool>
+		</mpeg7:Instrument>
+	</mpeg7:DescriptionMetadata>
+	<mpeg7:Description xsi:type="ContentEntityType">
+		<mpeg7:MultimediaContent xsi:type="AudioVisualType">
+			<mpeg7:AudioVisual>
+				<mpeg7:MediaInformation>
+					<mpeg7:MediaProfile>
+						<mpeg7:MediaFormat>
+							<mpeg7:Content href="urn:x-mpeg7-mediainfo:cs:ContentCS:2009:50">
+								<mpeg7:Name xml:lang="en">Text</mpeg7:Name>
+							</mpeg7:Content>
+							<mpeg7:FileFormat href="urn:x-mpeg7-mediainfo:cs:FileFormatCS:2009:unknown">
+								<mpeg7:Name xml:lang="en">SCC</mpeg7:Name>
+							</mpeg7:FileFormat>
+							<mpeg7:FileSize>121</mpeg7:FileSize>
+							<mpeg7:BitRate variable="false">468</mpeg7:BitRate>
+							<!-- No Textual track in strict MPEG-7
+							<mpeg7:TextualCoding>
+								<mpeg7:MediaLocator>
+									<mpeg7:StreamID>CC1</mpeg7:StreamID>
+								</mpeg7:MediaLocator>
+								<mpeg7:Format href="urn:x-mpeg7-mediainfo:cs:TextualCodingFormatCS:2009:51">
+									<mpeg7:Name xml:lang="en">EIA-608</mpeg7:Name>
+								</mpeg7:Format>
+								<mpeg7:Frame rate="29.970" />
+								<mpeg7:TotalNumOfSamples>1</mpeg7:TotalNumOfSamples>
+							</mpeg7:TextualCoding>
+							-->
+						</mpeg7:MediaFormat>
+					</mpeg7:MediaProfile>
+				</mpeg7:MediaInformation>
+				<mpeg7:MediaTime>
+					<mpeg7:MediaTimePoint>T00:00:00</mpeg7:MediaTimePoint>
+					<mpeg7:MediaDuration>PT0H0M2S69N1000F</mpeg7:MediaDuration>
+				</mpeg7:MediaTime>
+			</mpeg7:AudioVisual>
+		</mpeg7:MultimediaContent>
+	</mpeg7:Description>
+</mpeg7:Mpeg7>
+
+═══ PBCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<pbcoreInstantiationDocument xsi:schemaLocation="http://www.pbcore.org/PBCore/PBCoreNamespace.html https://raw.githubusercontent.com/WGBH/PBCore_2.1/master/pbcore-2.1.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.pbcore.org/PBCore/PBCoreNamespace.html">
+	<instantiationIdentifier source="File Name">captions.scc</instantiationIdentifier>
+	<instantiationDate dateType="file modification">2026-01-02T03:04:05Z</instantiationDate>
+	<instantiationDigital>application/x-scc</instantiationDigital>
+	<instantiationStandard>SCC</instantiationStandard>
+	<instantiationLocation>captions.scc</instantiationLocation>
+	<instantiationMediaType>Text</instantiationMediaType>
+	<instantiationFileSize unitsOfMeasure="byte">121</instantiationFileSize>
+	<instantiationDuration>00:00:02.069</instantiationDuration>
+	<instantiationDataRate unitsOfMeasure="bit/second" annotation="CBR">468</instantiationDataRate>
+	<instantiationTracks>1</instantiationTracks>
+	<instantiationEssenceTrack>
+		<essenceTrackType>CC</essenceTrackType>
+		<essenceTrackIdentifier source="ID">CC1</essenceTrackIdentifier>
+		<essenceTrackIdentifier source="StreamKindID (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackEncoding>EIA-608</essenceTrackEncoding>
+		<essenceTrackDuration>00:00:02:02</essenceTrackDuration>
+		<essenceTrackAnnotation annotationType="Duration_Start2End">1634.967</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Duration_Start_Command">1001.000</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Duration_Start">1368.033</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Duration_End">3003.000</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Duration_End_Command">3036.367</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="FrameCount">62</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="TimeCode_FirstFrame">00:00:01:00</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="TimeCode_LastFrame">00:00:03:01</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="TimeCode_DropFrame">No</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="TimeCode_Source">Container</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="StreamSize">0</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Events_Total">1</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Events_PopOn">1</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Lines_Count">1</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Lines_MaxCountPerEvent">1</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Lines_MaxCharacterCount">5</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="FirstDisplay_Delay_Frames">11</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="FirstDisplay_Type">PopOn</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="CaptionServiceName">CC1</essenceTrackAnnotation>
+	</instantiationEssenceTrack>
+	<instantiationAnnotation annotationType="File_Created_Date">2026-01-02 03:04:05 UTC</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date_Local">2026-01-02 03:04:05</instantiationAnnotation>
+</pbcoreInstantiationDocument>
+
+═══ NISO ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mix:mix xmlns:mix="http://www.loc.gov/mix/v20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/mix/v20 http://www.loc.gov/standards/mix/mix20/mix20.xsd" />
+
+═══ revtmd ═══
+files: 1
+reVTMD is disabled due to its non-free licensing.
+
+═══ Graph ═══
+files: 1
+graph {
+    color="#1565c0"
+    fontcolor="#1565c0"
+    labelloc=t
+    label=<<b>captions.scc</b>>
+    message [shape=plaintext, fontcolor="#1565c0", label=<<b>Graphs are currently available for AC-4, MPEG-H, Dolby ED2, IAB and ADM formats.</b>>]
+}
+

@@ -1,0 +1,92 @@
+files: 1
+0.0.0.0	Count		N NI	Count				362
+0.0.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.0.0.3	StreamKind		N NT	Kind of stream				General
+0.0.0.4	StreamKind/String		N NT	Kind of stream				General
+0.0.0.5	StreamKindID		N NI	Stream identifier				0
+0.0.0.20	AudioCount		N NIY	Count of audio streams				1
+0.0.0.29	Audio_Format_List		N NT	Audio formats				opus
+0.0.0.30	Audio_Format_WithHint_List		N NT	Audio formats (with hints)				opus
+0.0.0.31	Audio_Codec_List		N NT	Audio codecs		Deprecated		opus
+0.0.0.33	Audio_Channels_Total		N NI	Total audio channels				2
+0.0.0.50	CompleteName		Y YT	Complete name				opus.caf
+0.0.0.52	FileNameExtension		N NT	File name extension				opus.caf
+0.0.0.53	FileName		N NT	File name				opus
+0.0.0.54	FileExtension		N NTY	File extension				caf
+0.0.0.60	Format		N YTY	Format				CAF
+0.0.0.61	Format/String		Y NT	Format				CAF
+0.0.0.62	Format/Info		Y NT	Format/Info				Core Audio Format
+0.0.0.63	Format/Url		N NT	Format/Url				https://developer.apple.com/library/content/documentation/MusicAudio/Reference/CAFSpec/CAF_overview/CAF_overview.html
+0.0.0.64	Format/Extensions		N NT	Format/Extensions usually used				caf
+0.0.0.65	Format_Commercial		N NT	Commercial name				CAF
+0.0.0.67	Format_Version		Y YTY	Format version				Version 1
+0.0.0.74	InternetMediaType		N YT	Internet media type				audio/x-caf
+0.0.0.91	FileSize	 byte	N YTY	File size	 byte			14605
+0.0.0.92	FileSize/String		Y NT	File size				14.3 KiB
+0.0.0.93	FileSize/String1		N NT	File size				14 KiB
+0.0.0.94	FileSize/String2		N NT	File size				14 KiB
+0.0.0.95	FileSize/String3		N NT	File size				14.3 KiB
+0.0.0.96	FileSize/String4		N NT	File size				14.26 KiB
+0.0.0.97	Duration	 ms	N YFY	Duration	 ms			1000
+0.0.0.98	Duration/String		Y NT	Duration				1 s 0 ms
+0.0.0.99	Duration/String1		N NT	Duration				1 s 0 ms
+0.0.0.100	Duration/String2		N NT	Duration				1 s 0 ms
+0.0.0.101	Duration/String3		N NT	Duration				00:00:01.000
+0.0.0.103	Duration/String5		N NT	Duration				00:00:01.000
+0.0.0.120	OverallBitRate	 bps	N YFY	Overall bit rate	 b/s			116840
+0.0.0.121	OverallBitRate/String		Y NT	Overall bit rate				117 kb/s
+0.0.0.144	StreamSize	 byte	N YIY	Stream size	 byte			4092
+0.0.0.145	StreamSize/String		N NT	Stream size				4.00 KiB (28%)
+0.0.0.146	StreamSize/String1		N NT	Stream size				4 KiB
+0.0.0.147	StreamSize/String2		N NT	Stream size				4.0 KiB
+0.0.0.148	StreamSize/String3		N NT	Stream size				4.00 KiB
+0.0.0.149	StreamSize/String4		N NT	Stream size				3.996 KiB
+0.0.0.150	StreamSize/String5		N NT	Stream size				4.00 KiB (28%)
+0.0.0.151	StreamSize_Proportion		N NT	Proportion of this stream				0.28018
+0.0.0.280	File_Created_Date		N YTY	File creation date				2026-01-02 03:04:05 UTC
+0.0.0.281	File_Created_Date_Local		N YTY	File creation date (local)				2026-01-02 03:04:05
+0.0.0.282	File_Modified_Date		N NTY	File last modification date				2026-01-02 03:04:05 UTC
+0.0.0.283	File_Modified_Date_Local		N NTY	File last modification date (local)				2026-01-02 03:04:05
+0.0.0.360	approximate duration in seconds		Y NT	approximate duration in seconds				0.92
+0.0.0.361	source bit depth		Y NT	source bit depth				I16
+0.2.0.0	Count		N NI	Count				285
+0.2.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.2.0.3	StreamKind		N NT	Kind of stream				Audio
+0.2.0.4	StreamKind/String		N NT	Kind of stream				Audio
+0.2.0.5	StreamKindID		N NI	Stream identifier				0
+0.2.0.18	Format		N YTY	Format				opus
+0.2.0.19	Format/String		Y NT	Format				opus
+0.2.0.22	Format_Commercial		N NT	Commercial name				opus
+0.2.0.48	CodecID		Y YTY	Codec ID				opus
+0.2.0.70	Duration	 ms	N YFY	Duration	 ms			1000
+0.2.0.71	Duration/String		Y NT	Duration				1 s 0 ms
+0.2.0.72	Duration/String1		N NT	Duration				1 s 0 ms
+0.2.0.73	Duration/String2		N NT	Duration				1 s 0 ms
+0.2.0.74	Duration/String3		N NT	Duration				00:00:01.000
+0.2.0.76	Duration/String5		N NT	Duration				00:00:01.000
+0.2.0.91	Source_Duration	 ms	N YFY	Source duration	 ms			1020
+0.2.0.92	Source_Duration/String		Y NT	Source duration				1 s 20 ms
+0.2.0.93	Source_Duration/String1		N NT	Source duration				1 s 20 ms
+0.2.0.94	Source_Duration/String2		N NT	Source duration				1 s 20 ms
+0.2.0.95	Source_Duration/String3		N NT	Source duration				00:00:01.020
+0.2.0.97	Source_Duration/String5		N NT	Source duration				00:00:01.020
+0.2.0.124	Channel(s)	 channel	N YIY	Channel(s)	 channel			2
+0.2.0.125	Channel(s)/String		Y NT	Channel(s)				2 channels
+0.2.0.140	SamplingRate	 Hz	N YFY	Sampling rate	 Hz			48000.000
+0.2.0.141	SamplingRate/String		Y NT	Sampling rate				48.0 kHz
+0.2.0.142	SamplingCount		N YIY	Samples count				48000
+0.2.0.148	FrameCount		N YIY	Frame count				51
+0.2.0.161	Delay	 ms	N YFY	Delay	 ms			6
+0.2.0.162	Delay/String		N NT	Delay				6 ms
+0.2.0.163	Delay/String1		N NT	Delay				6 ms
+0.2.0.164	Delay/String2		N NT	Delay				6 ms
+0.2.0.165	Delay/String3		N NT	Delay				00:00:00.006
+0.2.0.167	Delay/String5		N NT	Delay				00:00:00.006
+0.2.0.219	Source_StreamSize	 byte	N YIY	Source stream size	 byte			10513
+0.2.0.220	Source_StreamSize/String		Y NT	Source stream size				10.3 KiB (72%)
+0.2.0.221	Source_StreamSize/String1		N NT	Source stream size				10 KiB
+0.2.0.222	Source_StreamSize/String2		N NT	Source stream size				10 KiB
+0.2.0.223	Source_StreamSize/String3		N NT	Source stream size				10.3 KiB
+0.2.0.224	Source_StreamSize/String4		N NT	Source stream size				10.27 KiB
+0.2.0.225	Source_StreamSize/String5		N NT	Source stream size				10.3 KiB (72%)
+0.2.0.226	Source_StreamSize_Proportion		N NT	Source_StreamSize_Proportion				0.71982

@@ -1,0 +1,1225 @@
+═══ Text ═══
+files: 1
+General
+Complete name                            : h264_23976.mp4
+Format                                   : MP4
+Format profile                           : Base Media / Version 2
+Codec ID                                 : mp42 (isom/mp41/mp42)
+File size                                : 12.3 KiB
+Duration                                 : 2 s 2 ms
+Overall bit rate                         : 50.3 kb/s
+Frame rate                               : 23.976 FPS
+Encoded date                             : 2026-12-21 06:22:54 UTC
+Tagged date                              : 2026-12-21 06:22:54 UTC
+
+Video
+ID                                       : 1
+Format                                   : AVC
+Format/Info                              : Advanced Video Codec
+Format profile                           : High@L3
+Format settings                          : CABAC / 4 Ref Frames
+Format settings, CABAC                   : Yes
+Format settings, Reference frames        : 4 frames
+Codec ID                                 : avc1
+Codec ID/Info                            : Advanced Video Coding
+Duration                                 : 2 s 2 ms
+Bit rate                                 : 44.6 kb/s
+Width                                    : 640 pixels
+Height                                   : 360 pixels
+Display aspect ratio                     : 16:9
+Frame rate mode                          : Constant
+Frame rate                               : 23.976 (24000/1001) FPS
+Color space                              : YUV
+Chroma subsampling                       : 4:2:0
+Bit depth                                : 8 bits
+Scan type                                : Progressive
+Bits/(Pixel*Frame)                       : 0.008
+Stream size                              : 10.9 KiB (89%)
+Title                                    : Core Media Video
+Encoded date                             : 2026-12-21 06:22:54 UTC
+Tagged date                              : 2026-12-21 06:22:54 UTC
+Color range                              : Limited
+Color primaries                          : BT.709
+Transfer characteristics                 : BT.709
+Matrix coefficients                      : BT.709
+Codec configuration box                  : avcC
+
+═══ Text complete ═══
+files: 1
+General
+Count                                    : 360
+Count of stream of this kind             : 1
+Kind of stream                           : General
+Kind of stream                           : General
+Stream identifier                        : 0
+Count of video streams                   : 1
+Video formats                            : AVC
+Video formats (with hints)               : AVC
+Codecs Video                             : AVC
+Complete name                            : h264_23976.mp4
+File name extension                      : h264_23976.mp4
+File name                                : h264_23976
+File extension                           : mp4
+Format                                   : MP4
+Format                                   : MP4
+Format/Extensions usually used           : mp4 m4v m4a m4b m4p m4r aax ismv isma ismt uvu 3gp 3gpp 3ga 3gpa 3g2 3gpp2 k3g cmfv cmfa cmft cmfm f4v f4p f4a f4b f4f
+Commercial name                          : MP4
+Format profile                           : Base Media / Version 2
+Internet media type                      : video/mp4
+Codec ID                                 : mp42
+Codec ID                                 : mp42 (isom/mp41/mp42)
+Codec ID/Url                             : http://www.apple.com/quicktime/download/standalone.html
+CodecID_Compatible                       : isom/mp41/mp42
+File size                                : 12580
+File size                                : 12.3 KiB
+File size                                : 12 KiB
+File size                                : 12 KiB
+File size                                : 12.3 KiB
+File size                                : 12.29 KiB
+Duration                                 : 2002
+Duration                                 : 2 s 2 ms
+Duration                                 : 2 s 2 ms
+Duration                                 : 2 s 2 ms
+Duration                                 : 00:00:02.002
+Duration                                 : 00:00:02:00
+Duration                                 : 00:00:02.002 (00:00:02:00)
+Overall bit rate                         : 50270
+Overall bit rate                         : 50.3 kb/s
+Frame rate                               : 23.976
+Frame rate                               : 23.976 FPS
+Frame count                              : 48
+Stream size                              : 1417
+Stream size                              : 1.38 KiB (11%)
+Stream size                              : 1 KiB
+Stream size                              : 1.4 KiB
+Stream size                              : 1.38 KiB
+Stream size                              : 1.384 KiB
+Stream size                              : 1.38 KiB (11%)
+Proportion of this stream                : 0.11264
+HeaderSize                               : 28
+DataSize                                 : 11179
+FooterSize                               : 1373
+Is streamable                            : No
+Encoded date                             : 2026-12-21 06:22:54 UTC
+Tagged date                              : 2026-12-21 06:22:54 UTC
+File creation date                       : 2026-01-02 03:04:05 UTC
+File creation date (local)               : 2026-01-02 03:04:05
+File last modification date              : 2026-01-02 03:04:05 UTC
+File last modification date (local)      : 2026-01-02 03:04:05
+
+Video
+Count                                    : 400
+Count of stream of this kind             : 1
+Kind of stream                           : Video
+Kind of stream                           : Video
+Stream identifier                        : 0
+Stream order                             : 0
+ID                                       : 1
+ID                                       : 1
+Format                                   : AVC
+Format                                   : AVC
+Format/Info                              : Advanced Video Codec
+Format/Url                               : http://developers.videolan.org/x264.html
+Commercial name                          : AVC
+Format profile                           : High@L3
+Format settings                          : CABAC / 4 Ref Frames
+Format settings, CABAC                   : Yes
+Format settings, CABAC                   : Yes
+Format settings, Reference frames        : 4
+Format settings, Reference frames        : 4 frames
+Internet media type                      : video/H264
+Codec ID                                 : avc1
+Codec ID/Info                            : Advanced Video Coding
+Duration                                 : 2002
+Duration                                 : 2 s 2 ms
+Duration                                 : 2 s 2 ms
+Duration                                 : 2 s 2 ms
+Duration                                 : 00:00:02.002
+Duration                                 : 00:00:02:00
+Duration                                 : 00:00:02.002 (00:00:02:00)
+Bit rate                                 : 44607
+Bit rate                                 : 44.6 kb/s
+Width                                    : 640
+Width                                    : 640 pixels
+Height                                   : 360
+Height                                   : 360 pixels
+Stored height                            : 368
+Sampled width                            : 640
+Sampled height                           : 360
+Pixel aspect ratio                       : 1.000
+Display aspect ratio                     : 1.778
+Display aspect ratio                     : 16:9
+Rotation                                 : 0.000
+Frame rate mode                          : CFR
+Frame rate mode                          : Constant
+Frame rate                               : 23.976
+Frame rate                               : 23.976 (24000/1001) FPS
+Frame rate numerator                     : 24000
+Frame rate denominator                   : 1001
+Frame count                              : 48
+Color space                              : YUV
+Chroma subsampling                       : 4:2:0
+Chroma subsampling                       : 4:2:0
+Bit depth                                : 8
+Bit depth                                : 8 bits
+Scan type                                : Progressive
+Scan type                                : Progressive
+Bits/(Pixel*Frame)                       : 0.008
+Stream size                              : 11163
+Stream size                              : 10.9 KiB (89%)
+Stream size                              : 11 KiB
+Stream size                              : 11 KiB
+Stream size                              : 10.9 KiB
+Stream size                              : 10.90 KiB
+Stream size                              : 10.9 KiB (89%)
+Proportion of this stream                : 0.88736
+Title                                    : Core Media Video
+Encoded date                             : 2026-12-21 06:22:54 UTC
+Tagged date                              : 2026-12-21 06:22:54 UTC
+Color description present                : Yes
+Color description present (source)       : Container / Stream
+Color range                              : Limited
+Color range (source)                     : Container / Stream
+Color primaries                          : BT.709
+Color primaries (source)                 : Container / Stream
+Transfer characteristics                 : BT.709
+Transfer characteristics (source)        : Container / Stream
+Matrix coefficients                      : BT.709
+Matrix coefficients (source)             : Container / Stream
+Codec configuration box                  : avcC
+
+═══ HTML ═══
+files: 1
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediaInfo</title>
+    <style>
+      :root { color-scheme: var(--color-scheme, light); }
+      @media (prefers-color-scheme: dark) {
+        :root { --color-scheme: dark; --border-color: blue; }
+      }
+      table { width: 100%; padding: 2px; border-spacing: 2px; border:1px solid var(--border-color, navy); margin-bottom: 18px; }
+      td.Prefix { width: 25vw; min-width: 150px; max-width: 500px; font-style: italic; }
+      h2 { margin-top: 0px; }
+      .cover-image {
+        height: 100px;
+        width: auto;
+        cursor: pointer;
+      }
+      .overlay-sheet {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+        cursor: pointer;
+      }
+      .overlay-image {
+        max-width: 90vw;
+        max-height: 90vh;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <td colspan="2"><h2>General</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Complete name :</td>
+        <td>h264_23976.mp4</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>MP4</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format profile :</td>
+        <td>Base Media / Version 2</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID :</td>
+        <td>mp42 (isom/mp41/mp42)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">File size :</td>
+        <td>12.3 KiB</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>2 s 2 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate :</td>
+        <td>50.3 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate :</td>
+        <td>23.976 FPS</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Encoded date :</td>
+        <td>2026-12-21 06:22:54 UTC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Tagged date :</td>
+        <td>2026-12-21 06:22:54 UTC</td>
+      </tr>
+    </table>
+    <table>
+      <tr>
+        <td colspan="2"><h2>Video</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">ID :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>AVC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format/Info :</td>
+        <td>Advanced Video Codec</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format profile :</td>
+        <td>High@L3</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format settings :</td>
+        <td>CABAC / 4 Ref Frames</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format settings, CABAC :</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format settings, Reference frames :</td>
+        <td>4 frames</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID :</td>
+        <td>avc1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID/Info :</td>
+        <td>Advanced Video Coding</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>2 s 2 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit rate :</td>
+        <td>44.6 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Width :</td>
+        <td>640 pixels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Height :</td>
+        <td>360 pixels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Display aspect ratio :</td>
+        <td>16:9</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate mode :</td>
+        <td>Constant</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate :</td>
+        <td>23.976 (24000/1001) FPS</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color space :</td>
+        <td>YUV</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Chroma subsampling :</td>
+        <td>4:2:0</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit depth :</td>
+        <td>8 bits</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Scan type :</td>
+        <td>Progressive</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bits/(Pixel*Frame) :</td>
+        <td>0.008</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Stream size :</td>
+        <td>10.9 KiB (89%)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Title :</td>
+        <td>Core Media Video</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Encoded date :</td>
+        <td>2026-12-21 06:22:54 UTC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Tagged date :</td>
+        <td>2026-12-21 06:22:54 UTC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color range :</td>
+        <td>Limited</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color primaries :</td>
+        <td>BT.709</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Transfer characteristics :</td>
+        <td>BT.709</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Matrix coefficients :</td>
+        <td>BT.709</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec configuration box :</td>
+        <td>avcC</td>
+      </tr>
+    </table>
+    <div id="overlaySheet" class="overlay-sheet">
+      <img id="overlayImg" class="overlay-image" alt="Cover image" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+    </div>
+    <script>
+      document.addEventListener('click', function(event) {
+        const target = event.target;
+        const overlaySheet = document.getElementById('overlaySheet');
+        const overlayImg = document.getElementById('overlayImg');
+        if (target.classList.contains('cover-image')) {
+          overlayImg.src = target.src;
+          overlaySheet.style.display = 'flex';
+        }
+        else {
+          overlaySheet.style.display = 'none';
+        }
+      });
+    </script>
+  </body>
+</html>
+
+═══ Summary ═══
+files: 1
+MP4 (Base Media / Version 2): 12.3 KiB, 2 s 2 ms44.6 kb/s, 640*360 (16:9), at 23.976 (24000/1001) FPS, AVC (High@L3) (CABAC / 4 Ref Frames)
+
+═══ XML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="h264_23976.mp4">
+<track type="General">
+<VideoCount>1</VideoCount>
+<FileExtension>mp4</FileExtension>
+<Format>MP4</Format>
+<Format_Profile>Base Media / Version 2</Format_Profile>
+<CodecID>mp42</CodecID>
+<CodecID_Compatible>isom/mp41/mp42</CodecID_Compatible>
+<FileSize>12580</FileSize>
+<Duration>2.002</Duration>
+<OverallBitRate>50270</OverallBitRate>
+<FrameRate>23.976</FrameRate>
+<FrameCount>48</FrameCount>
+<StreamSize>1417</StreamSize>
+<HeaderSize>28</HeaderSize>
+<DataSize>11179</DataSize>
+<FooterSize>1373</FooterSize>
+<IsStreamable>No</IsStreamable>
+<Encoded_Date>2026-12-21 06:22:54 UTC</Encoded_Date>
+<Tagged_Date>2026-12-21 06:22:54 UTC</Tagged_Date>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Video">
+<StreamOrder>0</StreamOrder>
+<ID>1</ID>
+<Format>AVC</Format>
+<Format_Profile>High</Format_Profile>
+<Format_Level>3</Format_Level>
+<Format_Settings_CABAC>Yes</Format_Settings_CABAC>
+<Format_Settings_RefFrames>4</Format_Settings_RefFrames>
+<CodecID>avc1</CodecID>
+<Duration>2.002</Duration>
+<BitRate>44607</BitRate>
+<Width>640</Width>
+<Height>360</Height>
+<Stored_Height>368</Stored_Height>
+<Sampled_Width>640</Sampled_Width>
+<Sampled_Height>360</Sampled_Height>
+<PixelAspectRatio>1.000</PixelAspectRatio>
+<DisplayAspectRatio>1.778</DisplayAspectRatio>
+<Rotation>0.000</Rotation>
+<FrameRate_Mode>CFR</FrameRate_Mode>
+<FrameRate>23.976</FrameRate>
+<FrameRate_Num>24000</FrameRate_Num>
+<FrameRate_Den>1001</FrameRate_Den>
+<FrameCount>48</FrameCount>
+<ColorSpace>YUV</ColorSpace>
+<ChromaSubsampling>4:2:0</ChromaSubsampling>
+<BitDepth>8</BitDepth>
+<ScanType>Progressive</ScanType>
+<StreamSize>11163</StreamSize>
+<Title>Core Media Video</Title>
+<Encoded_Date>2026-12-21 06:22:54 UTC</Encoded_Date>
+<Tagged_Date>2026-12-21 06:22:54 UTC</Tagged_Date>
+<colour_description_present>Yes</colour_description_present>
+<colour_description_present_Source>Container / Stream</colour_description_present_Source>
+<colour_range>Limited</colour_range>
+<colour_range_Source>Container / Stream</colour_range_Source>
+<colour_primaries>BT.709</colour_primaries>
+<colour_primaries_Source>Container / Stream</colour_primaries_Source>
+<transfer_characteristics>BT.709</transfer_characteristics>
+<transfer_characteristics_Source>Container / Stream</transfer_characteristics_Source>
+<matrix_coefficients>BT.709</matrix_coefficients>
+<matrix_coefficients_Source>Container / Stream</matrix_coefficients_Source>
+<extra>
+<CodecConfigurationBox>avcC</CodecConfigurationBox>
+</extra>
+</track>
+</media>
+</MediaInfo>
+
+═══ MIXML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="h264_23976.mp4">
+<track type="General">
+<VideoCount>1</VideoCount>
+<FileExtension>mp4</FileExtension>
+<Format>MP4</Format>
+<Format_Profile>Base Media / Version 2</Format_Profile>
+<CodecID>mp42</CodecID>
+<CodecID_Compatible>isom/mp41/mp42</CodecID_Compatible>
+<FileSize>12580</FileSize>
+<Duration>2.002</Duration>
+<OverallBitRate>50270</OverallBitRate>
+<FrameRate>23.976</FrameRate>
+<FrameCount>48</FrameCount>
+<StreamSize>1417</StreamSize>
+<HeaderSize>28</HeaderSize>
+<DataSize>11179</DataSize>
+<FooterSize>1373</FooterSize>
+<IsStreamable>No</IsStreamable>
+<Encoded_Date>2026-12-21 06:22:54 UTC</Encoded_Date>
+<Tagged_Date>2026-12-21 06:22:54 UTC</Tagged_Date>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Video">
+<StreamOrder>0</StreamOrder>
+<ID>1</ID>
+<Format>AVC</Format>
+<Format_Profile>High</Format_Profile>
+<Format_Level>3</Format_Level>
+<Format_Settings_CABAC>Yes</Format_Settings_CABAC>
+<Format_Settings_RefFrames>4</Format_Settings_RefFrames>
+<CodecID>avc1</CodecID>
+<Duration>2.002</Duration>
+<BitRate>44607</BitRate>
+<Width>640</Width>
+<Height>360</Height>
+<Stored_Height>368</Stored_Height>
+<Sampled_Width>640</Sampled_Width>
+<Sampled_Height>360</Sampled_Height>
+<PixelAspectRatio>1.000</PixelAspectRatio>
+<DisplayAspectRatio>1.778</DisplayAspectRatio>
+<Rotation>0.000</Rotation>
+<FrameRate_Mode>CFR</FrameRate_Mode>
+<FrameRate>23.976</FrameRate>
+<FrameRate_Num>24000</FrameRate_Num>
+<FrameRate_Den>1001</FrameRate_Den>
+<FrameCount>48</FrameCount>
+<ColorSpace>YUV</ColorSpace>
+<ChromaSubsampling>4:2:0</ChromaSubsampling>
+<BitDepth>8</BitDepth>
+<ScanType>Progressive</ScanType>
+<StreamSize>11163</StreamSize>
+<Title>Core Media Video</Title>
+<Encoded_Date>2026-12-21 06:22:54 UTC</Encoded_Date>
+<Tagged_Date>2026-12-21 06:22:54 UTC</Tagged_Date>
+<colour_description_present>Yes</colour_description_present>
+<colour_description_present_Source>Container / Stream</colour_description_present_Source>
+<colour_range>Limited</colour_range>
+<colour_range_Source>Container / Stream</colour_range_Source>
+<colour_primaries>BT.709</colour_primaries>
+<colour_primaries_Source>Container / Stream</colour_primaries_Source>
+<transfer_characteristics>BT.709</transfer_characteristics>
+<transfer_characteristics_Source>Container / Stream</transfer_characteristics_Source>
+<matrix_coefficients>BT.709</matrix_coefficients>
+<matrix_coefficients_Source>Container / Stream</matrix_coefficients_Source>
+<extra>
+<CodecConfigurationBox>avcC</CodecConfigurationBox>
+</extra>
+</track>
+</media>
+</MediaInfo>
+
+═══ JSON ═══
+files: 1
+{
+"creatingLibrary":{"name":"MediaInfoLib","version":"@VERSION","url":"https://mediaarea.net/MediaInfo"},
+"media":{"@ref":"h264_23976.mp4","track":[{"@type":"General","VideoCount":"1",
+"FileExtension":"mp4",
+"Format":"MP4",
+"Format_Profile":"Base Media / Version 2",
+"CodecID":"mp42",
+"CodecID_Compatible":"isom/mp41/mp42",
+"FileSize":"12580",
+"Duration":"2.002",
+"OverallBitRate":"50270",
+"FrameRate":"23.976",
+"FrameCount":"48",
+"StreamSize":"1417",
+"HeaderSize":"28",
+"DataSize":"11179",
+"FooterSize":"1373",
+"IsStreamable":"No",
+"Encoded_Date":"2026-12-21 06:22:54 UTC",
+"Tagged_Date":"2026-12-21 06:22:54 UTC",
+"File_Created_Date":"2026-01-02 03:04:05 UTC",
+"File_Created_Date_Local":"2026-01-02 03:04:05",
+"File_Modified_Date":"2026-01-02 03:04:05 UTC",
+"File_Modified_Date_Local":"2026-01-02 03:04:05"},{"@type":"Video","StreamOrder":"0",
+"ID":"1",
+"Format":"AVC",
+"Format_Profile":"High",
+"Format_Level":"3",
+"Format_Settings_CABAC":"Yes",
+"Format_Settings_RefFrames":"4",
+"CodecID":"avc1",
+"Duration":"2.002",
+"BitRate":"44607",
+"Width":"640",
+"Height":"360",
+"Stored_Height":"368",
+"Sampled_Width":"640",
+"Sampled_Height":"360",
+"PixelAspectRatio":"1.000",
+"DisplayAspectRatio":"1.778",
+"Rotation":"0.000",
+"FrameRate_Mode":"CFR",
+"FrameRate":"23.976",
+"FrameRate_Num":"24000",
+"FrameRate_Den":"1001",
+"FrameCount":"48",
+"ColorSpace":"YUV",
+"ChromaSubsampling":"4:2:0",
+"BitDepth":"8",
+"ScanType":"Progressive",
+"StreamSize":"11163",
+"Title":"Core Media Video",
+"Encoded_Date":"2026-12-21 06:22:54 UTC",
+"Tagged_Date":"2026-12-21 06:22:54 UTC",
+"colour_description_present":"Yes",
+"colour_description_present_Source":"Container / Stream",
+"colour_range":"Limited",
+"colour_range_Source":"Container / Stream",
+"colour_primaries":"BT.709",
+"colour_primaries_Source":"Container / Stream",
+"transfer_characteristics":"BT.709",
+"transfer_characteristics_Source":"Container / Stream",
+"matrix_coefficients":"BT.709",
+"matrix_coefficients_Source":"Container / Stream",
+"extra":{"CodecConfigurationBox":"avcC"}}]}
+}
+
+═══ CSV ═══
+files: 1
+General
+Complete name,h264_23976.mp4
+Format,MP4
+Format profile,Base Media / Version 2
+Codec ID,mp42 (isom/mp41/mp42)
+File size,12.3 KiB
+Duration,2 s 2 ms
+Overall bit rate,50.3 kb/s
+Frame rate,23.976 FPS
+Encoded date,2026-12-21 06:22:54 UTC
+Tagged date,2026-12-21 06:22:54 UTC
+
+Video
+ID,1
+Format,AVC
+Format/Info,Advanced Video Codec
+Format profile,High@L3
+Format settings,CABAC / 4 Ref Frames
+"Format settings, CABAC",Yes
+"Format settings, Reference frames",4 frames
+Codec ID,avc1
+Codec ID/Info,Advanced Video Coding
+Duration,2 s 2 ms
+Bit rate,44.6 kb/s
+Width,640 pixels
+Height,360 pixels
+Display aspect ratio,16:9
+Frame rate mode,Constant
+Frame rate,23.976 (24000/1001) FPS
+Color space,YUV
+Chroma subsampling,4:2:0
+Bit depth,8 bits
+Scan type,Progressive
+Bits/(Pixel*Frame),0.008
+Stream size,10.9 KiB (89%)
+Title,Core Media Video
+Encoded date,2026-12-21 06:22:54 UTC
+Tagged date,2026-12-21 06:22:54 UTC
+Color range,Limited
+Color primaries,BT.709
+Transfer characteristics,BT.709
+Matrix coefficients,BT.709
+Codec configuration box,avcC
+
+═══ EBUCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<ebucore:ebuCoreMain xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ebucore="urn:ebu:metadata-schema:ebucore" xmlns:xalan="http://xml.apache.org/xalan" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:ebu:metadata-schema:ebucore https://www.ebu.ch/metadata/schemas/EBUCore/20171009/ebucore.xsd" version="1.8" writingLibraryName="MediaInfoLib" writingLibraryVersion="@VERSION" dateLastModified="@TIME" timeLastModified="@TIME">
+	<ebucore:coreMetadata>
+		<ebucore:format>
+			<ebucore:videoFormat videoFormatName="AVC">
+				<ebucore:width unit="pixel">640</ebucore:width>
+				<ebucore:height unit="pixel">360</ebucore:height>
+				<ebucore:frameRate factorNumerator="1000" factorDenominator="1001">24</ebucore:frameRate>
+				<ebucore:aspectRatio typeLabel="display">
+					<ebucore:factorNumerator>16</ebucore:factorNumerator>
+					<ebucore:factorDenominator>9</ebucore:factorDenominator>
+				</ebucore:aspectRatio>
+				<ebucore:videoEncoding typeLabel="High@L3" />
+				<ebucore:codec>
+					<ebucore:codecIdentifier>
+						<dc:identifier>avc1</dc:identifier>
+					</ebucore:codecIdentifier>
+				</ebucore:codec>
+				<ebucore:bitRate>44607</ebucore:bitRate>
+				<ebucore:scanningFormat>progressive</ebucore:scanningFormat>
+				<ebucore:videoTrack trackId="1" trackName="Core Media Video" />
+				<ebucore:technicalAttributeString typeLabel="ColorSpace">YUV</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="ChromaSubsampling">4:2:0</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="colour_primaries">BT.709</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="transfer_characteristics">BT.709</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="matrix_coefficients">BT.709</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="colour_range">Limited</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeInteger typeLabel="BitDepth" unit="bit">8</ebucore:technicalAttributeInteger>
+				<ebucore:technicalAttributeInteger typeLabel="StreamSize" unit="byte">11163</ebucore:technicalAttributeInteger>
+				<ebucore:technicalAttributeBoolean typeLabel="CABAC">true</ebucore:technicalAttributeBoolean>
+				<ebucore:technicalAttributeBoolean typeLabel="MBAFF">false</ebucore:technicalAttributeBoolean>
+			</ebucore:videoFormat>
+			<ebucore:containerFormat containerFormatName="MP4">
+				<ebucore:containerEncoding formatLabel="MP4" />
+				<ebucore:codec>
+					<ebucore:codecIdentifier>
+						<dc:identifier>mp42</dc:identifier>
+					</ebucore:codecIdentifier>
+				</ebucore:codec>
+				<ebucore:technicalAttributeString typeLabel="FormatProfile">Base Media / Version 2</ebucore:technicalAttributeString>
+			</ebucore:containerFormat>
+			<ebucore:duration>
+				<ebucore:normalPlayTime>PT2.002S</ebucore:normalPlayTime>
+			</ebucore:duration>
+			<ebucore:fileSize>12580</ebucore:fileSize>
+			<ebucore:fileName>h264_23976.mp4</ebucore:fileName>
+			<ebucore:locator>h264_23976.mp4</ebucore:locator>
+			<ebucore:technicalAttributeInteger typeLabel="OverallBitRate" unit="bps">50270</ebucore:technicalAttributeInteger>
+			<ebucore:dateCreated startDate="2026-12-21" startTime="06:22:54" />
+			<ebucore:dateModified startDate="2026-12-21" startTime="06:22:54" />
+		</ebucore:format>
+	</ebucore:coreMetadata>
+</ebucore:ebuCoreMain>
+
+═══ EBUCore JSON ═══
+files: 1
+{
+	"ebucore:ebuCoreMain": {
+		"@version": "1.8",
+		"@writingLibraryName": "MediaInfoLib",
+		"@writingLibraryVersion": "@VERSION",
+		"@dateLastModified": "@TIME",
+		"@timeLastModified": "@TIME",
+		"ebucore:coreMetadata": [
+			{
+				"ebucore:format": [
+					{
+						"ebucore:videoFormat": [
+							{
+								"@videoFormatName": "AVC",
+								"ebucore:width": [
+									{
+										"@unit": "pixel",
+										"#value": "640"
+									}
+								],
+								"ebucore:height": [
+									{
+										"@unit": "pixel",
+										"#value": "360"
+									}
+								],
+								"ebucore:frameRate": [
+									{
+										"@factorNumerator": "1000",
+										"@factorDenominator": "1001",
+										"#value": "24"
+									}
+								],
+								"ebucore:aspectRatio": [
+									{
+										"@typeLabel": "display",
+										"ebucore:factorNumerator": [
+											{
+												"#value": "16"
+											}
+										],
+										"ebucore:factorDenominator": [
+											{
+												"#value": "9"
+											}
+										]
+									}
+								],
+								"ebucore:videoEncoding": [
+									{
+										"@typeLabel": "High@L3"
+									}
+								],
+								"ebucore:codec": [
+									{
+										"ebucore:codecIdentifier": [
+											{
+												"dc:identifier": [
+													{
+														"#value": "avc1"
+													}
+												]
+											}
+										]
+									}
+								],
+								"ebucore:bitRate": [
+									{
+										"#value": "44607"
+									}
+								],
+								"ebucore:scanningFormat": [
+									{
+										"#value": "progressive"
+									}
+								],
+								"ebucore:videoTrack": [
+									{
+										"@trackId": "1",
+										"@trackName": "Core Media Video"
+									}
+								],
+								"ebucore:technicalAttributeString": [
+									{
+										"@typeLabel": "ColorSpace",
+										"#value": "YUV"
+									},
+									{
+										"@typeLabel": "ChromaSubsampling",
+										"#value": "4:2:0"
+									},
+									{
+										"@typeLabel": "colour_primaries",
+										"#value": "BT.709"
+									},
+									{
+										"@typeLabel": "transfer_characteristics",
+										"#value": "BT.709"
+									},
+									{
+										"@typeLabel": "matrix_coefficients",
+										"#value": "BT.709"
+									},
+									{
+										"@typeLabel": "colour_range",
+										"#value": "Limited"
+									}
+								],
+								"ebucore:technicalAttributeInteger": [
+									{
+										"@typeLabel": "BitDepth",
+										"@unit": "bit",
+										"#value": "8"
+									},
+									{
+										"@typeLabel": "StreamSize",
+										"@unit": "byte",
+										"#value": "11163"
+									}
+								],
+								"ebucore:technicalAttributeBoolean": [
+									{
+										"@typeLabel": "CABAC",
+										"#value": "true"
+									},
+									{
+										"@typeLabel": "MBAFF",
+										"#value": "false"
+									}
+								]
+							}
+						],
+						"ebucore:containerFormat": [
+							{
+								"@containerFormatName": "MP4",
+								"ebucore:containerEncoding": [
+									{
+										"@formatLabel": "MP4"
+									}
+								],
+								"ebucore:codec": [
+									{
+										"ebucore:codecIdentifier": [
+											{
+												"dc:identifier": [
+													{
+														"#value": "mp42"
+													}
+												]
+											}
+										]
+									}
+								],
+								"ebucore:technicalAttributeString": [
+									{
+										"@typeLabel": "FormatProfile",
+										"#value": "Base Media / Version 2"
+									}
+								]
+							}
+						],
+						"ebucore:duration": [
+							{
+								"ebucore:normalPlayTime": [
+									{
+										"#value": "PT2.002S"
+									}
+								]
+							}
+						],
+						"ebucore:fileSize": [
+							{
+								"#value": "12580"
+							}
+						],
+						"ebucore:fileName": [
+							{
+								"#value": "h264_23976.mp4"
+							}
+						],
+						"ebucore:locator": [
+							{
+								"#value": "h264_23976.mp4"
+							}
+						],
+						"ebucore:technicalAttributeInteger": [
+							{
+								"@typeLabel": "OverallBitRate",
+								"@unit": "bps",
+								"#value": "50270"
+							}
+						],
+						"ebucore:dateCreated": [
+							{
+								"@startDate": "2026-12-21",
+								"@startTime": "06:22:54"
+							}
+						],
+						"ebucore:dateModified": [
+							{
+								"@startDate": "2026-12-21",
+								"@startTime": "06:22:54"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}
+
+═══ FIMS ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated by MediaInfoLib - v@VERSION -->
+<!-- Based on EBUCore -->
+<!-- Preliminary version (not for production) -->
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<bms:bmContent xmlns:desc="http://description.fims.tv" xmlns:tim="http://baseTime.fims.tv"
+    xmlns:bms="http://base.fims.tv" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://base.fims.tv https://mediaarea.net/temp/baseMediaService-V1_3_0.xsd">
+	<bms:resourceID/>
+	<bms:bmContentFormats>
+		<bms:bmContentFormat>
+			<bms:resourceID/>
+			<bms:resourceModifiedDate>2026-12-21T06:22:54ZZ</bms:resourceModifiedDate>
+			<bms:bmEssenceLocators>
+				<bms:bmEssenceLocator xsi:type="bms:EssencePlaceholderLocatorType">
+					<bms:resourceID/>
+					<bms:locatorInfo>h264_23976.mp4</bms:locatorInfo>
+				</bms:bmEssenceLocator>
+			</bms:bmEssenceLocators>
+			<bms:formatCollection>
+				<bms:videoFormat>
+					<bms:resourceID/>
+					<bms:technicalAttribute formatLabel="string" typeLabel="ColorSpace">YUV</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="ChromaSubsampling">4:2:0</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="colour_primaries">BT.709</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="transfer_characteristics">BT.709</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="matrix_coefficients">BT.709</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="colour_range">Limited</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="integer" typeLabel="StreamSize" unit="byte">11163</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="integer" typeLabel="BitDepth" unit="bit">8</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="boolean" typeLabel="CABAC">true</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="boolean" typeLabel="MBAFF">false</bms:technicalAttribute>
+					<bms:displayWidth unit="pixel">640</bms:displayWidth>
+					<bms:displayHeight unit="pixel">360</bms:displayHeight>
+					<bms:frameRate numerator="24000" denominator="1001">24</bms:frameRate>
+					<bms:aspectRatio numerator="16" denominator="9">2</bms:aspectRatio>
+					<bms:videoEncoding typeLabel="High@L3">
+						<bms:family>AVC</bms:family>
+						<!-- <bms:identifier>avc1</dc:identifier> -->
+					</bms:videoEncoding>
+					<bms:videoTrack trackName="Core Media Video"/> <!-- trackId="1" -->
+					<bms:bitRate>44607</bms:bitRate>
+					<bms:scanningFormat>progressive</bms:scanningFormat>
+				</bms:videoFormat>
+				<bms:containerFormat>
+					<bms:resourceID/>
+					<bms:technicalAttribute formatLabel="string" typeLabel="FormatProfile">Base Media / Version 2</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="FormatSettings"></bms:technicalAttribute>
+					<bms:containerFormat formatLabel="MP4"/>
+				</bms:containerFormat>
+			</bms:formatCollection>
+			<bms:duration>
+				<tim:normalPlayTime>PT2.002S</tim:normalPlayTime>
+			</bms:duration>
+			<bms:packageSize>12580</bms:packageSize>
+		</bms:bmContentFormat>
+	</bms:bmContentFormats>
+	<bms:descriptions>
+		<bms:description>
+			<bms:resourceID/>
+			<desc:bmContentDescription>
+			</desc:bmContentDescription>
+		</bms:description>
+	</bms:descriptions>
+</bms:bmContent>
+
+═══ MPEG-7 ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mpeg7:Mpeg7 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mpeg:mpeg7:schema:2004" xmlns:mpeg7="urn:mpeg:mpeg7:schema:2004" xsi:schemaLocation="urn:mpeg:mpeg7:schema:2004 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-7_schema_files/mpeg7-v2.xsd">
+	<mpeg7:DescriptionMetadata>
+		<mpeg7:PrivateIdentifier>h264_23976.mp4</mpeg7:PrivateIdentifier>
+		<mpeg7:CreationTime>@TIME</mpeg7:CreationTime>
+		<mpeg7:Instrument>
+			<mpeg7:Tool>
+				<mpeg7:Name>MediaInfoLib - v@VERSION</mpeg7:Name>
+			</mpeg7:Tool>
+		</mpeg7:Instrument>
+	</mpeg7:DescriptionMetadata>
+	<mpeg7:Description xsi:type="ContentEntityType">
+		<mpeg7:MultimediaContent xsi:type="VideoType">
+			<mpeg7:Video>
+				<mpeg7:MediaInformation>
+					<mpeg7:MediaProfile>
+						<mpeg7:MediaFormat>
+							<mpeg7:Content href="urn:mpeg:mpeg7:cs:ContentCS:2001:4.2">
+								<mpeg7:Name xml:lang="en">Video</mpeg7:Name>
+							</mpeg7:Content>
+							<mpeg7:FileFormat href="urn:mpeg:mpeg7:cs:FileFormatCS:2001:5">
+								<mpeg7:Name xml:lang="en">mp4</mpeg7:Name>
+								<mpeg7:Term termID="5.1">
+									<mpeg7:Name xml:lang="en">mp4 isom</mpeg7:Name>
+								</mpeg7:Term>
+							</mpeg7:FileFormat>
+							<mpeg7:FileSize>12580</mpeg7:FileSize>
+							<mpeg7:BitRate>50270</mpeg7:BitRate>
+							<mpeg7:VisualCoding>
+								<!-- StreamID: 1 -->
+								<mpeg7:Format href="urn:x-mpeg7-mediainfo:cs:VisualCodingFormatCS:2009:50" colorDomain="color">
+									<mpeg7:Name xml:lang="en">AVC</mpeg7:Name>
+									<mpeg7:Term termID="50.4">
+										<mpeg7:Name xml:lang="en">AVC High</mpeg7:Name>
+										<mpeg7:Term termID="50.4.8">
+											<mpeg7:Name xml:lang="en">AVC High @ Level 3</mpeg7:Name>
+										</mpeg7:Term>
+									</mpeg7:Term>
+								</mpeg7:Format>
+								<mpeg7:Pixel aspectRatio="1.000" bitsPer="8" />
+								<mpeg7:Frame aspectRatio="1.778" height="360" width="640" rate="23.976" structure="progressive" />
+								<mpeg7:ColorSampling> <!-- YUV 4:2:0 Interlaced -->
+									<mpeg7:Lattice height="720" width="486" />
+									<mpeg7:Field temporalOrder="0" positionalOrder="0">
+										<mpeg7:Component>
+											<mpeg7:Name>Luminance</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="0.0" />
+											<mpeg7:Period horizontal="1.0" vertical="2.0" />
+										</mpeg7:Component>
+										<mpeg7:Component>
+											<mpeg7:Name>ChrominanceBlueDifference</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="0.5" />
+											<mpeg7:Period horizontal="2.0" vertical="4.0" />
+										</mpeg7:Component>
+										<mpeg7:Component>
+											<mpeg7:Name>ChrominanceRedDifference</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="0.5" />
+											<mpeg7:Period horizontal="2.0" vertical="4.0" />
+										</mpeg7:Component>
+									</mpeg7:Field>
+									<mpeg7:Field temporalOrder="1" positionalOrder="1">
+										<mpeg7:Component>
+											<mpeg7:Name>Luminance</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="1.0" />
+											<mpeg7:Period horizontal="1.0" vertical="2.0" />
+										</mpeg7:Component>
+										<mpeg7:Component>
+											<mpeg7:Name>ChrominanceBlueDifference</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="2.5" />
+											<mpeg7:Period horizontal="2.0" vertical="4.0" />
+										</mpeg7:Component>
+										<mpeg7:Component>
+											<mpeg7:Name>ChrominanceRedDifference</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="2.5" />
+											<mpeg7:Period horizontal="4.0" vertical="2.0" />
+										</mpeg7:Component>
+									</mpeg7:Field>
+								</mpeg7:ColorSampling>
+							</mpeg7:VisualCoding>
+						</mpeg7:MediaFormat>
+					</mpeg7:MediaProfile>
+				</mpeg7:MediaInformation>
+				<mpeg7:CreationInformation>
+					<mpeg7:Creation>
+						<mpeg7:Title>h264_23976.mp4</mpeg7:Title>
+						<mpeg7:CreationCoordinates>
+							<mpeg7:Date>
+								<!-- Encoded date -->
+								<mpeg7:TimePoint>2026-12-21T06:22:54+00:00</mpeg7:TimePoint>
+							</mpeg7:Date>
+						</mpeg7:CreationCoordinates>
+					</mpeg7:Creation>
+				</mpeg7:CreationInformation>
+				<mpeg7:MediaTime>
+					<mpeg7:MediaTimePoint>T00:00:00</mpeg7:MediaTimePoint>
+					<mpeg7:MediaDuration>PT0H0M2S0N24F</mpeg7:MediaDuration>
+				</mpeg7:MediaTime>
+			</mpeg7:Video>
+		</mpeg7:MultimediaContent>
+	</mpeg7:Description>
+</mpeg7:Mpeg7>
+
+═══ PBCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<pbcoreInstantiationDocument xsi:schemaLocation="http://www.pbcore.org/PBCore/PBCoreNamespace.html https://raw.githubusercontent.com/WGBH/PBCore_2.1/master/pbcore-2.1.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.pbcore.org/PBCore/PBCoreNamespace.html">
+	<instantiationIdentifier source="File Name">h264_23976.mp4</instantiationIdentifier>
+	<instantiationDate dateType="file modification">2026-01-02T03:04:05Z</instantiationDate>
+	<instantiationDate dateType="encoded">2026-12-21T06:22:54Z</instantiationDate>
+	<instantiationDate dateType="tagged">2026-12-21T06:22:54Z</instantiationDate>
+	<instantiationDigital>video/mp4</instantiationDigital>
+	<instantiationStandard profile="Base Media / Version 2">MP4</instantiationStandard>
+	<instantiationLocation>h264_23976.mp4</instantiationLocation>
+	<instantiationMediaType>Moving Image</instantiationMediaType>
+	<instantiationFileSize unitsOfMeasure="byte">12580</instantiationFileSize>
+	<instantiationDuration>00:00:02:00</instantiationDuration>
+	<instantiationDataRate unitsOfMeasure="bit/second">50270</instantiationDataRate>
+	<instantiationTracks>1</instantiationTracks>
+	<instantiationEssenceTrack>
+		<essenceTrackType>Video</essenceTrackType>
+		<essenceTrackIdentifier source="ID">1</essenceTrackIdentifier>
+		<essenceTrackIdentifier source="StreamKindID (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackIdentifier source="StreamOrder (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackEncoding source="codecid" ref="avc1" annotation="profile:High@L3">AVC</essenceTrackEncoding>
+		<essenceTrackDataRate unitsOfMeasure="bit/second">44607</essenceTrackDataRate>
+		<essenceTrackFrameRate annotation="rational_frame_rate:24000/1001 interlacement:Progressive">23.976</essenceTrackFrameRate>
+		<essenceTrackBitDepth>8</essenceTrackBitDepth>
+		<essenceTrackFrameSize>640x360</essenceTrackFrameSize>
+		<essenceTrackAspectRatio>1.778</essenceTrackAspectRatio>
+		<essenceTrackDuration>00:00:02:00</essenceTrackDuration>
+		<essenceTrackAnnotation annotationType="Format_Settings_CABAC">Yes</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Format_Settings_RefFrames">4</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Stored_Height">368</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Rotation">0.000</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="FrameCount">48</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="ColorSpace">YUV</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="ChromaSubsampling">4:2:0</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="StreamSize">11163</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Title">Core Media Video</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_description_present">Yes</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_description_present_Source">Container / Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_range">Limited</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_range_Source">Container / Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_primaries">BT.709</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_primaries_Source">Container / Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="transfer_characteristics">BT.709</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="transfer_characteristics_Source">Container / Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="matrix_coefficients">BT.709</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="matrix_coefficients_Source">Container / Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="CodecConfigurationBox">avcC</essenceTrackAnnotation>
+	</instantiationEssenceTrack>
+	<instantiationAnnotation annotationType="FrameCount">48</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date">2026-01-02 03:04:05 UTC</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date_Local">2026-01-02 03:04:05</instantiationAnnotation>
+</pbcoreInstantiationDocument>
+
+═══ NISO ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mix:mix xmlns:mix="http://www.loc.gov/mix/v20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/mix/v20 http://www.loc.gov/standards/mix/mix20/mix20.xsd" />
+
+═══ revtmd ═══
+files: 1
+reVTMD is disabled due to its non-free licensing.
+
+═══ Graph ═══
+files: 1
+graph {
+    color="#1565c0"
+    fontcolor="#1565c0"
+    labelloc=t
+    label=<<b>h264_23976.mp4</b>>
+    message [shape=plaintext, fontcolor="#1565c0", label=<<b>Graphs are currently available for AC-4, MPEG-H, Dolby ED2, IAB and ADM formats.</b>>]
+}
+

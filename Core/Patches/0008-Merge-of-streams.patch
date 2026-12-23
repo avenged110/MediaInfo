@@ -1,0 +1,81 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: avenged110 <patches@localhost>
+Date: Mon, 21 Dec 2026 17:13:01 -0800
+Subject: [PATCH 8/8] Merge of streams: fields after the end of the list were read
+
+The list of the fields of a stream is only as long as its last filled field. When the fields of a parser were
+merged with those of the container, some were read directly from the list, also when it was shorter, for example
+the channel positions of a damaged AVI. They are now read by the function that checks the length, and as a copy,
+because filling a field can move the list.
+
+Samples: none
+---
+ .../Source/MediaInfo/File__Analyze_Streams.cpp   | 16 ++++++++--------
+ 1 file changed, 8 insertions(+), 8 deletions(-)
+
+diff --git a/MediaInfoLib/Source/MediaInfo/File__Analyze_Streams.cpp b/MediaInfoLib/Source/MediaInfo/File__Analyze_Streams.cpp
+index 576067b..568a252 100644
+--- a/MediaInfoLib/Source/MediaInfo/File__Analyze_Streams.cpp
++++ b/MediaInfoLib/Source/MediaInfo/File__Analyze_Streams.cpp
+@@ -5378,12 +5378,12 @@ size_t File__Analyze::Merge(File__Analyze &ToAdd, stream_t StreamKind, size_t St
+         if (!Width_Temp.empty() && Width_Temp!=Retrieve(Stream_Video, StreamPos_To, Video_Width)
+             && !(Retrieve(Stream_Video, StreamPos_To, Video_Format) == __T("DV") && Width_Temp == __T("1920") && (Retrieve(Stream_Video, StreamPos_Last, Video_Width) == __T("1280") || Retrieve(Stream_Video, StreamPos_Last, Video_Width) == __T("1440")))) // Exception: DVCPRO HD is really 1440 but lot of containers fill the width value with the marketing width 1920, we ignore it
+         {
+-            Fill(Stream_Video, StreamPos_To, Video_Width_Original, (*Stream)[Stream_Video][StreamPos_To][Video_Width], true);
++            Fill(Stream_Video, StreamPos_To, Video_Width_Original, Retrieve(Stream_Video, StreamPos_To, Video_Width), true);
+             Fill(Stream_Video, StreamPos_To, Video_Width, Width_Temp, true);
+         }
+         if (!Height_Temp.empty() && Height_Temp!=Retrieve(Stream_Video, StreamPos_To, Video_Height))
+         {
+-            Fill(Stream_Video, StreamPos_To, Video_Height_Original, (*Stream)[Stream_Video][StreamPos_To][Video_Height], true);
++            Fill(Stream_Video, StreamPos_To, Video_Height_Original, Retrieve(Stream_Video, StreamPos_To, Video_Height), true);
+             Fill(Stream_Video, StreamPos_To, Video_Height, Height_Temp, true);
+         }
+         if (!PixelAspectRatio_Temp.empty() && PixelAspectRatio_Temp!=Retrieve(Stream_Video, StreamPos_To, Video_PixelAspectRatio))
+@@ -5432,17 +5432,17 @@ size_t File__Analyze::Merge(File__Analyze &ToAdd, stream_t StreamKind, size_t St
+         }
+         if (!FrameRate_Mode_Temp.empty() && FrameRate_Mode_Temp!=Retrieve(Stream_Video, StreamPos_To, Video_FrameRate_Mode))
+         {
+-            Fill(Stream_Video, StreamPos_To, Video_FrameRate_Mode_Original, (*Stream)[Stream_Video][StreamPos_To][Video_FrameRate_Mode], true);
++            Fill(Stream_Video, StreamPos_To, Video_FrameRate_Mode_Original, Retrieve(Stream_Video, StreamPos_To, Video_FrameRate_Mode), true);
+             Fill(Stream_Video, StreamPos_To, Video_FrameRate_Mode, FrameRate_Mode_Temp, true);
+         }
+         if (!ScanType_Temp.empty() && (ScanType_Temp!=Retrieve(Stream_Video, StreamPos_To, Video_ScanType) && !(ScanType_Temp==__T("Interlaced") && Retrieve(Stream_Video, StreamPos_To, Video_ScanType)==__T("MBAFF"))))
+         {
+-            Fill(Stream_Video, StreamPos_To, Video_ScanType_Original, (*Stream)[Stream_Video][StreamPos_To][Video_ScanType], true);
++            Fill(Stream_Video, StreamPos_To, Video_ScanType_Original, Retrieve(Stream_Video, StreamPos_To, Video_ScanType), true);
+             Fill(Stream_Video, StreamPos_To, Video_ScanType, ScanType_Temp, true);
+         }
+         if (Retrieve(Stream_Video, StreamPos_To, Video_ScanType_Original)!=__T("Progressive") && ((!ScanOrder_Temp.empty() && ScanOrder_Temp!=Retrieve(Stream_Video, StreamPos_To, Video_ScanOrder)) || !Retrieve(Stream_Video, StreamPos_To, Video_ScanType_Original).empty()))
+         {
+-            Fill(Stream_Video, StreamPos_To, Video_ScanOrder_Original, (*Stream)[Stream_Video][StreamPos_To][Video_ScanOrder], true);
++            Fill(Stream_Video, StreamPos_To, Video_ScanOrder_Original, Retrieve(Stream_Video, StreamPos_To, Video_ScanOrder), true);
+             if (ScanOrder_Temp.empty())
+             {
+                 Clear(Stream_Video, StreamPos_To, Video_ScanOrder);
+@@ -5511,14 +5511,14 @@ size_t File__Analyze::Merge(File__Analyze &ToAdd, stream_t StreamKind, size_t St
+ 
+         if (!IsOkGlobal)
+             for (size_t i=0; i<4; i++)
+-                if (Channels_Temp[i]!=(*Stream)[Stream_Audio][StreamPos_To][AudioField[i]])
++                if (Channels_Temp[i]!=Retrieve_Const(Stream_Audio, StreamPos_To, AudioField[i]))
+                 {
+                     string Original=Retrieve_Const(Stream_Audio, StreamPos_To, AudioField[i], Info_Name).To_UTF8();
+                     size_t Original_Insert=Original.find('/');
+                     if (Original_Insert==(size_t)-1)
+                         Original_Insert=Original.size();
+                     Original.insert(Original_Insert, "_Original");
+-                    Fill(Stream_Audio, StreamPos_To, Original.c_str(), (*Stream)[Stream_Audio][StreamPos_To][AudioField[i]], true);
++                    Fill(Stream_Audio, StreamPos_To, Original.c_str(), Retrieve(Stream_Audio, StreamPos_To, AudioField[i]), true);
+                     Fill_SetOptions(Stream_Audio, StreamPos_To, Original.c_str(), Retrieve_Const(Stream_Audio, StreamPos_To, AudioField[i], Info_Options).To_UTF8().c_str());
+                     Fill(Stream_Audio, StreamPos_To, AudioField[i], Channels_Temp[i], true);
+                 }
+@@ -5544,7 +5544,7 @@ size_t File__Analyze::Merge(File__Analyze &ToAdd, stream_t StreamKind, size_t St
+         }
+         if (!FrameRate_Mode_Temp.empty() && FrameRate_Mode_Temp!=Retrieve(Stream_Text, StreamPos_To, Text_FrameRate_Mode))
+         {
+-            Fill(Stream_Text, StreamPos_To, Text_FrameRate_Mode_Original, (*Stream)[Stream_Text][StreamPos_To][Text_FrameRate_Mode], true);
++            Fill(Stream_Text, StreamPos_To, Text_FrameRate_Mode_Original, Retrieve(Stream_Text, StreamPos_To, Text_FrameRate_Mode), true);
+             Fill(Stream_Text, StreamPos_To, Text_FrameRate_Mode, FrameRate_Mode_Temp, true);
+         }
+     }

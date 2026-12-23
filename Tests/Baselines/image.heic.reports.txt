@@ -1,0 +1,761 @@
+═══ Text ═══
+files: 1
+General
+Complete name                            : image.heic
+Format                                   : HEIF
+Codec ID                                 : heic (mif1/MiPr/miaf/MiHB/heic)
+File size                                : 747 Bytes
+
+Image
+ID                                       : 1
+Format                                   : HEVC
+Format/Info                              : High Efficiency Video Coding
+Format profile                           : Main Still@L1@Main
+Codec ID                                 : hvc1
+Codec ID/Info                            : High Efficiency Video Coding
+Width                                    : 120 pixels
+Height                                   : 80 pixels
+Color space                              : YUV
+Chroma subsampling                       : 4:2:0
+Bit depth                                : 8 bits
+Stream size                              : 306 Bytes (41%)
+Color range                              : Full
+Matrix coefficients                      : BT.601
+Maximum Content Light Level              : 203 cd/m2
+Maximum Frame-Average Light Level        : 64 cd/m2
+Codec configuration box                  : hvcC
+
+═══ Text complete ═══
+files: 1
+General
+Count                                    : 360
+Count of stream of this kind             : 1
+Kind of stream                           : General
+Kind of stream                           : General
+Stream identifier                        : 0
+Count of image streams                   : 1
+Image_Format_List                        : HEVC
+Image_Format_WithHint_List               : HEVC
+Codecs Image                             : HEVC
+Complete name                            : image.heic
+File name extension                      : image.heic
+File name                                : image
+File extension                           : heic
+Format                                   : HEIF
+Format                                   : HEIF
+Format/Extensions usually used           : heif hif avci avcs heic heics avif avis vvic vvis
+Commercial name                          : HEIF
+Codec ID                                 : heic
+Codec ID                                 : heic (mif1/MiPr/miaf/MiHB/heic)
+CodecID_Compatible                       : mif1/MiPr/miaf/MiHB/heic
+File size                                : 747
+File size                                : 747 Bytes
+File size                                : 747 Bytes
+File size                                : 747 Bytes
+File size                                : 747 Bytes
+File size                                : 747.0 Bytes
+Stream size                              : 441
+Stream size                              : 441 Bytes (59%)
+Stream size                              : 441 Bytes
+Stream size                              : 441 Bytes
+Stream size                              : 441 Bytes
+Stream size                              : 441.0 Bytes
+Stream size                              : 441 Bytes (59%)
+Proportion of this stream                : 0.59036
+HeaderSize                               : 425
+DataSize                                 : 322
+FooterSize                               : 0
+Is streamable                            : No
+File creation date                       : 2026-01-02 03:04:05 UTC
+File creation date (local)               : 2026-01-02 03:04:05
+File last modification date              : 2026-01-02 03:04:05 UTC
+File last modification date (local)      : 2026-01-02 03:04:05
+
+Image
+Count                                    : 185
+Count of stream of this kind             : 1
+Kind of stream                           : Image
+Kind of stream                           : Image
+Stream identifier                        : 0
+ID                                       : 1
+ID                                       : 1
+Format                                   : HEVC
+Format                                   : HEVC
+Format/Info                              : High Efficiency Video Coding
+Format/Url                               : http://www.itu.int
+Commercial name                          : HEVC
+Format profile                           : Main Still@L1@Main
+Internet media type                      : video/H265
+Codec ID                                 : hvc1
+Codec ID/Info                            : High Efficiency Video Coding
+Codec ID/Url                             : http://www.itu.int/
+Width                                    : 120
+Width                                    : 120 pixels
+Height                                   : 80
+Height                                   : 80 pixels
+Rotation                                 : 0
+Color space                              : YUV
+Chroma subsampling                       : 4:2:0
+Bit depth                                : 8
+Bit depth                                : 8 bits
+Stream size                              : 306
+Stream size                              : 306 Bytes (41%)
+Stream size                              : 306 Bytes
+Stream size                              : 306 Bytes
+Stream size                              : 306 Bytes
+Stream size                              : 306.0 Bytes
+Stream size                              : 306 Bytes (41%)
+Proportion of this stream                : 0.40964
+Color description present                : Yes
+Color description present (source)       : Container / Stream
+Color range                              : Full
+Color range (source)                     : Container / Stream
+Color primaries (source)                 : Stream
+Transfer characteristics (source)        : Stream
+Matrix coefficients                      : BT.601
+Matrix coefficients (source)             : Container / Stream
+Maximum Content Light Level              : 203
+Maximum Content Light Level              : 203 cd/m2
+MaxCLL_Source                            : Container
+Maximum Frame-Average Light Level        : 64
+Maximum Frame-Average Light Level        : 64 cd/m2
+MaxFALL_Source                           : Container
+Stored_Width                             : 160
+Scan type                                : Progressive
+Codec configuration box                  : hvcC
+
+═══ HTML ═══
+files: 1
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediaInfo</title>
+    <style>
+      :root { color-scheme: var(--color-scheme, light); }
+      @media (prefers-color-scheme: dark) {
+        :root { --color-scheme: dark; --border-color: blue; }
+      }
+      table { width: 100%; padding: 2px; border-spacing: 2px; border:1px solid var(--border-color, navy); margin-bottom: 18px; }
+      td.Prefix { width: 25vw; min-width: 150px; max-width: 500px; font-style: italic; }
+      h2 { margin-top: 0px; }
+      .cover-image {
+        height: 100px;
+        width: auto;
+        cursor: pointer;
+      }
+      .overlay-sheet {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+        cursor: pointer;
+      }
+      .overlay-image {
+        max-width: 90vw;
+        max-height: 90vh;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <td colspan="2"><h2>General</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Complete name :</td>
+        <td>image.heic</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>HEIF</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID :</td>
+        <td>heic (mif1/MiPr/miaf/MiHB/heic)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">File size :</td>
+        <td>747 Bytes</td>
+      </tr>
+    </table>
+    <table>
+      <tr>
+        <td colspan="2"><h2>Image</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">ID :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>HEVC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format/Info :</td>
+        <td>High Efficiency Video Coding</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format profile :</td>
+        <td>Main Still@L1@Main</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID :</td>
+        <td>hvc1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID/Info :</td>
+        <td>High Efficiency Video Coding</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Width :</td>
+        <td>120 pixels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Height :</td>
+        <td>80 pixels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color space :</td>
+        <td>YUV</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Chroma subsampling :</td>
+        <td>4:2:0</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit depth :</td>
+        <td>8 bits</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Stream size :</td>
+        <td>306 Bytes (41%)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color range :</td>
+        <td>Full</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Matrix coefficients :</td>
+        <td>BT.601</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Maximum Content Light Level :</td>
+        <td>203 cd/m2</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Maximum Frame-Average Light Level :</td>
+        <td>64 cd/m2</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec configuration box :</td>
+        <td>hvcC</td>
+      </tr>
+    </table>
+    <div id="overlaySheet" class="overlay-sheet">
+      <img id="overlayImg" class="overlay-image" alt="Cover image" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+    </div>
+    <script>
+      document.addEventListener('click', function(event) {
+        const target = event.target;
+        const overlaySheet = document.getElementById('overlaySheet');
+        const overlayImg = document.getElementById('overlayImg');
+        if (target.classList.contains('cover-image')) {
+          overlayImg.src = target.src;
+          overlaySheet.style.display = 'flex';
+        }
+        else {
+          overlaySheet.style.display = 'none';
+        }
+      });
+    </script>
+  </body>
+</html>
+
+═══ Summary ═══
+files: 1
+HEIF: 747 Bytes120*80, HEVC
+
+═══ XML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="image.heic">
+<track type="General">
+<ImageCount>1</ImageCount>
+<FileExtension>heic</FileExtension>
+<Format>HEIF</Format>
+<CodecID>heic</CodecID>
+<CodecID_Compatible>mif1/MiPr/miaf/MiHB/heic</CodecID_Compatible>
+<FileSize>747</FileSize>
+<StreamSize>441</StreamSize>
+<HeaderSize>425</HeaderSize>
+<DataSize>322</DataSize>
+<FooterSize>0</FooterSize>
+<IsStreamable>No</IsStreamable>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Image">
+<ID>1</ID>
+<Format>HEVC</Format>
+<Format_Profile>Main Still</Format_Profile>
+<Format_Level>1</Format_Level>
+<Format_Tier>Main</Format_Tier>
+<CodecID>hvc1</CodecID>
+<Width>120</Width>
+<Height>80</Height>
+<Rotation>0</Rotation>
+<ColorSpace>YUV</ColorSpace>
+<ChromaSubsampling>4:2:0</ChromaSubsampling>
+<BitDepth>8</BitDepth>
+<StreamSize>306</StreamSize>
+<colour_description_present>Yes</colour_description_present>
+<colour_description_present_Source>Container / Stream</colour_description_present_Source>
+<colour_range>Full</colour_range>
+<colour_range_Source>Container / Stream</colour_range_Source>
+<colour_primaries_Source>Stream</colour_primaries_Source>
+<transfer_characteristics_Source>Stream</transfer_characteristics_Source>
+<matrix_coefficients>BT.601</matrix_coefficients>
+<matrix_coefficients_Source>Container / Stream</matrix_coefficients_Source>
+<MaxCLL>203</MaxCLL>
+<MaxCLL_Source>Container</MaxCLL_Source>
+<MaxFALL>64</MaxFALL>
+<MaxFALL_Source>Container</MaxFALL_Source>
+<extra>
+<Stored_Width>160</Stored_Width>
+<ScanType>Progressive</ScanType>
+<CodecConfigurationBox>hvcC</CodecConfigurationBox>
+</extra>
+</track>
+</media>
+</MediaInfo>
+
+═══ MIXML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="image.heic">
+<track type="General">
+<ImageCount>1</ImageCount>
+<FileExtension>heic</FileExtension>
+<Format>HEIF</Format>
+<CodecID>heic</CodecID>
+<CodecID_Compatible>mif1/MiPr/miaf/MiHB/heic</CodecID_Compatible>
+<FileSize>747</FileSize>
+<StreamSize>441</StreamSize>
+<HeaderSize>425</HeaderSize>
+<DataSize>322</DataSize>
+<FooterSize>0</FooterSize>
+<IsStreamable>No</IsStreamable>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Image">
+<ID>1</ID>
+<Format>HEVC</Format>
+<Format_Profile>Main Still</Format_Profile>
+<Format_Level>1</Format_Level>
+<Format_Tier>Main</Format_Tier>
+<CodecID>hvc1</CodecID>
+<Width>120</Width>
+<Height>80</Height>
+<Rotation>0</Rotation>
+<ColorSpace>YUV</ColorSpace>
+<ChromaSubsampling>4:2:0</ChromaSubsampling>
+<BitDepth>8</BitDepth>
+<StreamSize>306</StreamSize>
+<colour_description_present>Yes</colour_description_present>
+<colour_description_present_Source>Container / Stream</colour_description_present_Source>
+<colour_range>Full</colour_range>
+<colour_range_Source>Container / Stream</colour_range_Source>
+<colour_primaries_Source>Stream</colour_primaries_Source>
+<transfer_characteristics_Source>Stream</transfer_characteristics_Source>
+<matrix_coefficients>BT.601</matrix_coefficients>
+<matrix_coefficients_Source>Container / Stream</matrix_coefficients_Source>
+<MaxCLL>203</MaxCLL>
+<MaxCLL_Source>Container</MaxCLL_Source>
+<MaxFALL>64</MaxFALL>
+<MaxFALL_Source>Container</MaxFALL_Source>
+<extra>
+<Stored_Width>160</Stored_Width>
+<ScanType>Progressive</ScanType>
+<CodecConfigurationBox>hvcC</CodecConfigurationBox>
+</extra>
+</track>
+</media>
+</MediaInfo>
+
+═══ JSON ═══
+files: 1
+{
+"creatingLibrary":{"name":"MediaInfoLib","version":"@VERSION","url":"https://mediaarea.net/MediaInfo"},
+"media":{"@ref":"image.heic","track":[{"@type":"General","ImageCount":"1",
+"FileExtension":"heic",
+"Format":"HEIF",
+"CodecID":"heic",
+"CodecID_Compatible":"mif1/MiPr/miaf/MiHB/heic",
+"FileSize":"747",
+"StreamSize":"441",
+"HeaderSize":"425",
+"DataSize":"322",
+"FooterSize":"0",
+"IsStreamable":"No",
+"File_Created_Date":"2026-01-02 03:04:05 UTC",
+"File_Created_Date_Local":"2026-01-02 03:04:05",
+"File_Modified_Date":"2026-01-02 03:04:05 UTC",
+"File_Modified_Date_Local":"2026-01-02 03:04:05"},{"@type":"Image","ID":"1",
+"Format":"HEVC",
+"Format_Profile":"Main Still",
+"Format_Level":"1",
+"Format_Tier":"Main",
+"CodecID":"hvc1",
+"Width":"120",
+"Height":"80",
+"Rotation":"0",
+"ColorSpace":"YUV",
+"ChromaSubsampling":"4:2:0",
+"BitDepth":"8",
+"StreamSize":"306",
+"colour_description_present":"Yes",
+"colour_description_present_Source":"Container / Stream",
+"colour_range":"Full",
+"colour_range_Source":"Container / Stream",
+"colour_primaries_Source":"Stream",
+"transfer_characteristics_Source":"Stream",
+"matrix_coefficients":"BT.601",
+"matrix_coefficients_Source":"Container / Stream",
+"MaxCLL":"203",
+"MaxCLL_Source":"Container",
+"MaxFALL":"64",
+"MaxFALL_Source":"Container",
+"extra":{"Stored_Width":"160","ScanType":"Progressive","CodecConfigurationBox":"hvcC"}}]}
+}
+
+═══ CSV ═══
+files: 1
+General
+Complete name,image.heic
+Format,HEIF
+Codec ID,heic (mif1/MiPr/miaf/MiHB/heic)
+File size,747 Bytes
+
+Image
+ID,1
+Format,HEVC
+Format/Info,High Efficiency Video Coding
+Format profile,Main Still@L1@Main
+Codec ID,hvc1
+Codec ID/Info,High Efficiency Video Coding
+Width,120 pixels
+Height,80 pixels
+Color space,YUV
+Chroma subsampling,4:2:0
+Bit depth,8 bits
+Stream size,306 Bytes (41%)
+Color range,Full
+Matrix coefficients,BT.601
+Maximum Content Light Level,203 cd/m2
+Maximum Frame-Average Light Level,64 cd/m2
+Codec configuration box,hvcC
+
+═══ EBUCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<ebucore:ebuCoreMain xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ebucore="urn:ebu:metadata-schema:ebucore" xmlns:xalan="http://xml.apache.org/xalan" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:ebu:metadata-schema:ebucore https://www.ebu.ch/metadata/schemas/EBUCore/20171009/ebucore.xsd" version="1.8" writingLibraryName="MediaInfoLib" writingLibraryVersion="@VERSION" dateLastModified="@TIME" timeLastModified="@TIME">
+	<ebucore:coreMetadata>
+		<ebucore:format>
+			<ebucore:containerFormat containerFormatName="HEIF">
+				<ebucore:containerEncoding formatLabel="HEIF" />
+				<ebucore:codec>
+					<ebucore:codecIdentifier>
+						<dc:identifier>heic</dc:identifier>
+					</ebucore:codecIdentifier>
+				</ebucore:codec>
+			</ebucore:containerFormat>
+			<ebucore:fileSize>747</ebucore:fileSize>
+			<ebucore:fileName>image.heic</ebucore:fileName>
+			<ebucore:locator>image.heic</ebucore:locator>
+		</ebucore:format>
+	</ebucore:coreMetadata>
+</ebucore:ebuCoreMain>
+
+═══ EBUCore JSON ═══
+files: 1
+{
+	"ebucore:ebuCoreMain": {
+		"@version": "1.8",
+		"@writingLibraryName": "MediaInfoLib",
+		"@writingLibraryVersion": "@VERSION",
+		"@dateLastModified": "@TIME",
+		"@timeLastModified": "@TIME",
+		"ebucore:coreMetadata": [
+			{
+				"ebucore:format": [
+					{
+						"ebucore:containerFormat": [
+							{
+								"@containerFormatName": "HEIF",
+								"ebucore:containerEncoding": [
+									{
+										"@formatLabel": "HEIF"
+									}
+								],
+								"ebucore:codec": [
+									{
+										"ebucore:codecIdentifier": [
+											{
+												"dc:identifier": [
+													{
+														"#value": "heic"
+													}
+												]
+											}
+										]
+									}
+								]
+							}
+						],
+						"ebucore:fileSize": [
+							{
+								"#value": "747"
+							}
+						],
+						"ebucore:fileName": [
+							{
+								"#value": "image.heic"
+							}
+						],
+						"ebucore:locator": [
+							{
+								"#value": "image.heic"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}
+
+═══ FIMS ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated by MediaInfoLib - v@VERSION -->
+<!-- Based on EBUCore -->
+<!-- Preliminary version (not for production) -->
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<bms:bmContent xmlns:desc="http://description.fims.tv" xmlns:tim="http://baseTime.fims.tv"
+    xmlns:bms="http://base.fims.tv" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://base.fims.tv https://mediaarea.net/temp/baseMediaService-V1_3_0.xsd">
+	<bms:resourceID/>
+	<bms:bmContentFormats>
+		<bms:bmContentFormat>
+			<bms:resourceID/>
+			<bms:resourceCreationDate>Z</bms:resourceCreationDate>
+			<bms:bmEssenceLocators>
+				<bms:bmEssenceLocator xsi:type="bms:EssencePlaceholderLocatorType">
+					<bms:resourceID/>
+					<bms:locatorInfo>image.heic</bms:locatorInfo>
+				</bms:bmEssenceLocator>
+			</bms:bmEssenceLocators>
+			<bms:formatCollection>
+				<bms:containerFormat>
+					<bms:resourceID/>
+					<bms:containerFormat formatLabel="HEIF"/>
+				</bms:containerFormat>
+			</bms:formatCollection>
+			<bms:packageSize>747</bms:packageSize>
+		</bms:bmContentFormat>
+	</bms:bmContentFormats>
+	<bms:descriptions>
+		<bms:description>
+			<bms:resourceID/>
+			<desc:bmContentDescription>
+			</desc:bmContentDescription>
+		</bms:description>
+	</bms:descriptions>
+</bms:bmContent>
+
+═══ MPEG-7 ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mpeg7:Mpeg7 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mpeg:mpeg7:schema:2004" xmlns:mpeg7="urn:mpeg:mpeg7:schema:2004" xsi:schemaLocation="urn:mpeg:mpeg7:schema:2004 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-7_schema_files/mpeg7-v2.xsd">
+	<mpeg7:DescriptionMetadata>
+		<mpeg7:PrivateIdentifier>image.heic</mpeg7:PrivateIdentifier>
+		<mpeg7:CreationTime>@TIME</mpeg7:CreationTime>
+		<mpeg7:Instrument>
+			<mpeg7:Tool>
+				<mpeg7:Name>MediaInfoLib - v@VERSION</mpeg7:Name>
+			</mpeg7:Tool>
+		</mpeg7:Instrument>
+	</mpeg7:DescriptionMetadata>
+	<mpeg7:Description xsi:type="ContentEntityType">
+		<mpeg7:MultimediaContent xsi:type="ImageType">
+			<mpeg7:Image>
+				<mpeg7:MediaInformation>
+					<mpeg7:MediaProfile>
+						<mpeg7:MediaFormat>
+							<mpeg7:Content href="urn:mpeg:mpeg7:cs:ContentCS:2001:4.1">
+								<mpeg7:Name xml:lang="en">Image</mpeg7:Name>
+							</mpeg7:Content>
+							<mpeg7:FileFormat href="urn:x-mpeg7-mediainfo:cs:FileFormatCS:2009:unknown">
+								<mpeg7:Name xml:lang="en">HEIF</mpeg7:Name>
+							</mpeg7:FileFormat>
+							<mpeg7:FileSize>747</mpeg7:FileSize>
+						</mpeg7:MediaFormat>
+					</mpeg7:MediaProfile>
+				</mpeg7:MediaInformation>
+			</mpeg7:Image>
+		</mpeg7:MultimediaContent>
+	</mpeg7:Description>
+</mpeg7:Mpeg7>
+
+═══ PBCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<pbcoreInstantiationDocument xsi:schemaLocation="http://www.pbcore.org/PBCore/PBCoreNamespace.html https://raw.githubusercontent.com/WGBH/PBCore_2.1/master/pbcore-2.1.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.pbcore.org/PBCore/PBCoreNamespace.html">
+	<instantiationIdentifier source="File Name">image.heic</instantiationIdentifier>
+	<instantiationDate dateType="file modification">2026-01-02T03:04:05Z</instantiationDate>
+	<instantiationDigital>image/x-heif</instantiationDigital>
+	<instantiationStandard>HEIF</instantiationStandard>
+	<instantiationLocation>image.heic</instantiationLocation>
+	<instantiationMediaType>Static Image</instantiationMediaType>
+	<instantiationFileSize unitsOfMeasure="byte">747</instantiationFileSize>
+	<instantiationTracks>1</instantiationTracks>
+	<instantiationEssenceTrack>
+		<essenceTrackType>Image</essenceTrackType>
+		<essenceTrackIdentifier source="ID">1</essenceTrackIdentifier>
+		<essenceTrackIdentifier source="StreamKindID (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackEncoding source="codecid" ref="hvc1" annotation="profile:Main Still@L1@Main">HEVC</essenceTrackEncoding>
+		<essenceTrackBitDepth>8</essenceTrackBitDepth>
+		<essenceTrackFrameSize>120x80</essenceTrackFrameSize>
+		<essenceTrackAnnotation annotationType="Rotation">0</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="ColorSpace">YUV</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="ChromaSubsampling">4:2:0</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="StreamSize">306</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_description_present">Yes</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_description_present_Source">Container / Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_range">Full</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_range_Source">Container / Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_primaries_Source">Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="transfer_characteristics_Source">Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="matrix_coefficients">BT.601</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="matrix_coefficients_Source">Container / Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="MaxCLL">203</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="MaxCLL_Source">Container</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="MaxFALL">64</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="MaxFALL_Source">Container</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Stored_Width">160</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="CodecConfigurationBox">hvcC</essenceTrackAnnotation>
+	</instantiationEssenceTrack>
+	<instantiationAnnotation annotationType="Image_Codec_List">HEVC</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date">2026-01-02 03:04:05 UTC</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date_Local">2026-01-02 03:04:05</instantiationAnnotation>
+</pbcoreInstantiationDocument>
+
+═══ NISO ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mix:mix xmlns:mix="http://www.loc.gov/mix/v20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/mix/v20 http://www.loc.gov/standards/mix/mix20/mix20.xsd">
+	<mix:BasicDigitalObjectInformation>
+		<mix:ObjectIdentifier>
+			<mix:objectIdentifierType>MediaInfo</mix:objectIdentifierType>
+			<mix:objectIdentifierValue>image.heic</mix:objectIdentifierValue>
+		</mix:ObjectIdentifier>
+		<mix:fileSize>747</mix:fileSize>
+		<mix:Compression>
+			<mix:compressionScheme>HEVC</mix:compressionScheme>
+		</mix:Compression>
+	</mix:BasicDigitalObjectInformation>
+	<mix:BasicImageInformation>
+		<mix:BasicImageCharacteristics>
+			<mix:imageWidth>120</mix:imageWidth>
+			<mix:imageHeight>80</mix:imageHeight>
+			<mix:PhotometricInterpretation>
+				<mix:colorSpace>YUV</mix:colorSpace>
+				<mix:ReferenceBlackWhite>
+					<mix:Component>
+						<mix:componentPhotometricInterpretation>Y</mix:componentPhotometricInterpretation>
+						<mix:footroom>
+							<mix:numerator>0</mix:numerator>
+						</mix:footroom>
+						<mix:headroom>
+							<mix:numerator>255</mix:numerator>
+						</mix:headroom>
+					</mix:Component>
+					<mix:Component>
+						<mix:componentPhotometricInterpretation>U</mix:componentPhotometricInterpretation>
+						<mix:footroom>
+							<mix:numerator>0</mix:numerator>
+						</mix:footroom>
+						<mix:headroom>
+							<mix:numerator>255</mix:numerator>
+						</mix:headroom>
+					</mix:Component>
+					<mix:Component>
+						<mix:componentPhotometricInterpretation>V</mix:componentPhotometricInterpretation>
+						<mix:footroom>
+							<mix:numerator>0</mix:numerator>
+						</mix:footroom>
+						<mix:headroom>
+							<mix:numerator>255</mix:numerator>
+						</mix:headroom>
+					</mix:Component>
+				</mix:ReferenceBlackWhite>
+			</mix:PhotometricInterpretation>
+		</mix:BasicImageCharacteristics>
+	</mix:BasicImageInformation>
+	<mix:ImageAssessmentMetadata>
+		<mix:ImageColorEncoding>
+			<mix:BitsPerSample>
+				<mix:bitsPerSampleValue>8</mix:bitsPerSampleValue>
+				<mix:bitsPerSampleValue>8</mix:bitsPerSampleValue>
+				<mix:bitsPerSampleValue>8</mix:bitsPerSampleValue>
+				<mix:bitsPerSampleUnit>integer</mix:bitsPerSampleUnit>
+			</mix:BitsPerSample>
+			<mix:samplesPerPixel>3</mix:samplesPerPixel>
+		</mix:ImageColorEncoding>
+	</mix:ImageAssessmentMetadata>
+</mix:mix>
+
+═══ revtmd ═══
+files: 1
+reVTMD is disabled due to its non-free licensing.
+
+═══ Graph ═══
+files: 1
+graph {
+    color="#1565c0"
+    fontcolor="#1565c0"
+    labelloc=t
+    label=<<b>image.heic</b>>
+    message [shape=plaintext, fontcolor="#1565c0", label=<<b>Graphs are currently available for AC-4, MPEG-H, Dolby ED2, IAB and ADM formats.</b>>]
+}
+

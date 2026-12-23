@@ -1,0 +1,28 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: avenged110 <patches@localhost>
+Date: Mon, 21 Dec 2026 17:04:55 -0800
+Subject: [PATCH 6/7] DVD: endless loop when the table of chapters has a wrong
+ end address
+
+The table of titles and chapters was read up to the end address written in the file. When this address is after
+the end of the data, nothing more can be read, the position does not change anymore, and the loop never ended.
+The end address is now limited to the size of the data, as it already was for the other tables.
+
+Samples: none
+---
+ MediaInfoLib/Source/MediaInfo/Multiple/File_Dvdv.cpp | 2 ++
+ 1 file changed, 2 insertions(+)
+
+diff --git a/MediaInfoLib/Source/MediaInfo/Multiple/File_Dvdv.cpp b/MediaInfoLib/Source/MediaInfo/Multiple/File_Dvdv.cpp
+index e584548..9b88404 100644
+--- a/MediaInfoLib/Source/MediaInfo/Multiple/File_Dvdv.cpp
++++ b/MediaInfoLib/Source/MediaInfo/Multiple/File_Dvdv.cpp
+@@ -944,6 +944,8 @@ void File_Dvdv::VTS_PTT_SRPT ()
+         Skip_B2(                                                "Count of elements");
+         Skip_B2(                                                "Unknown");
+         Get_B4 (Element_RealSize,                               "End address");
++        if (Element_RealSize>=Element_Size)
++            Element_RealSize=(int32u)Element_Size-1;
+         Element_RealSize++; //Last byte
+     Element_End0();
+     Element_Begin1("Extra data");

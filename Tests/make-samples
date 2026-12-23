@@ -1,0 +1,472 @@
+#!/usr/bin/python3 -I
+# MARK: - make-samples
+# Copyright © 2026 avenged110.
+# SPDX-License-Identifier: GPL-3.0-only
+"""Create the media files in Tests/Samples and the facts about them in Tests/Samples/expected.json.
+
+  Tests/make-samples
+
+You normally never need this: the samples are kept in the project, so that baselines stay comparable.
+Apple's encoders give different bytes on each macOS version. After running it, look at the changes and
+record new baselines with Tests/run-tests --accept.
+
+The expected values come from how each file is made here, never from MediaInfo's own answer.
+"""
+import ctypes, json, math, shutil, struct, subprocess, sys, tempfile, zlib
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+OUT = HERE / "Samples"
+expected = {}
+
+
+def tool(*args):
+    r = subprocess.run([str(a) for a in args], stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    if r.returncode:
+        sys.exit(f"make-samples: {' '.join(map(str, args))}\n{r.stdout.decode(errors='replace')[-1500:]}")
+
+
+def know(name, **streams):
+    """know("a.mp4", Video=[{...}], Audio=[{...}]): stream counts and field values that must hold.
+    Reports={"Summary": "text"} is a text that this report must contain.
+    A list means any of these: MediaArea renamed some formats over time."""
+    for facts in (f for s in streams.values() for f in s):
+        if "Channels" in facts:
+            facts["Channel(s)"] = facts.pop("Channels")
+    expected[name] = streams
+
+
+def wrong(truth, answer):
+    """The core is known to get this wrong. run-tests mentions it, and tells when an update fixes it."""
+    return {"truth": truth, "known_wrong_answer": answer}
+
+
+# ---------------------------------------------------------------- audio
+def pcm(seconds, rate, channels, bits):
+    peak = (1 << (bits - 1)) * 0.25
+    out = bytearray()
+    for n in range(int(seconds * rate)):
+        for c in range(channels):
+            v = int(peak * math.sin(2 * math.pi * (440 + 110 * c) * n / rate))
+            out += v.to_bytes(bits // 8, "little", signed=True)
+    return bytes(out)
+
+
+def riff(form, *chunks):
+    body = b"".join(i + struct.pack("<I", len(d)) + d + b"\0" * (len(d) & 1) for i, d in chunks)
+    return b"RIFF" + struct.pack("<I", len(body) + 4) + form + body
+
+
+def wave_format(rate, channels, bits):
+    block = channels * bits // 8
+    return struct.pack("<HHIIHH", 1, channels, rate, rate * block, block, bits)
+
+
+def wav(path, seconds, rate, channels, bits, *extra):
+    path.write_bytes(riff(b"WAVE", (b"fmt ", wave_format(rate, channels, bits)), *extra, (b"data", pcm(seconds, rate, channels, bits))))
+
+
+def adm(path):
+    """Broadcast WAV with an Audio Definition Model: 1 program, 2 objects (stereo bed, mono dialog)."""
+    objects = [("Bed", 1, "AP_00010002", ["AC_00010001", "AC_00010002"]), ("Dialog", 2, "AP_00010001", ["AC_00010003"])]
+    x = ['<?xml version="1.0" encoding="UTF-8"?><ebuCoreMain xmlns="urn:ebu:metadata-schema:ebuCore_2014"><coreMetadata>'
+         '<format><audioFormatExtended version="ITU-R_BS.2076-2">'
+         '<audioProgramme audioProgrammeID="APR_1001" audioProgrammeName="Main" audioProgrammeLanguage="en">'
+         '<audioContentIDRef>ACO_1001</audioContentIDRef></audioProgramme>'
+         '<audioContent audioContentID="ACO_1001" audioContentName="Mix">']
+    x += [f'<audioObjectIDRef>AO_100{n}</audioObjectIDRef>' for _, n, _, _ in objects] + ['</audioContent>']
+    uid, uids = 1, []
+    for name, n, pack, channels in objects:
+        x.append(f'<audioObject audioObjectID="AO_100{n}" audioObjectName="{name}"><audioPackFormatIDRef>{pack}</audioPackFormatIDRef>')
+        for c in channels:
+            x.append(f'<audioTrackUIDRef>ATU_{uid:08X}</audioTrackUIDRef>')
+            uids.append((uid, f"AT_{c[3:]}_01", pack))
+            uid += 1
+        x.append('</audioObject>')
+    for u, track, pack in uids:
+        x.append(f'<audioTrackUID UID="ATU_{u:08X}" sampleRate="48000" bitDepth="24"><audioTrackFormatIDRef>{track}</audioTrackFormatIDRef>'
+                 f'<audioPackFormatIDRef>{pack}</audioPackFormatIDRef></audioTrackUID>')
+    x.append('</audioFormatExtended></format></coreMetadata></ebuCoreMain>')
+    chna = struct.pack("<HH", len(uids), len(uids)) + b"".join(
+        struct.pack("<H12s14s11sx", u, f"ATU_{u:08X}".encode(), track.encode(), pack.encode()) for u, track, pack in uids)
+    bext = struct.pack("<256s32s32s10s8sQH64s", b"Test tone", b"MediaInfo tests", b"REF1", b"2026-01-02", b"03:04:05", 172800000, 1, b"") + b"\0" * 190
+    path.write_bytes(riff(b"WAVE", (b"fmt ", wave_format(48000, 3, 24)), (b"bext", bext), (b"chna", chna),
+                          (b"axml", "".join(x).encode()), (b"data", pcm(0.5, 48000, 3, 24))))
+
+
+# ---------------------------------------------------------------- JPEG XL
+def brotli(data):
+    lib = ctypes.CDLL("/usr/lib/libcompression.dylib")
+    lib.compression_encode_buffer.restype = ctypes.c_size_t
+    lib.compression_encode_buffer.argtypes = [ctypes.c_char_p, ctypes.c_size_t, ctypes.c_char_p, ctypes.c_size_t, ctypes.c_void_p, ctypes.c_int]
+    out = ctypes.create_string_buffer(len(data) + 1000)
+    size = lib.compression_encode_buffer(out, len(out), data, len(data), None, 0xB02)
+    if not size:
+        sys.exit("make-samples: macOS could not compress with Brotli")
+    return out.raw[:size]
+
+
+def jxl(path):
+    """The headers of a JPEG XL image of 120 x 80, without its pixels, and with Exif and XMP in Brotli-compressed boxes."""
+    # From the lowest bit up. Small size, height / 8 - 1, no fixed ratio, width / 8 - 1. Then default image and transform data.
+    bits = [(1, 1), (80 // 8 - 1, 5), (0, 3), (120 // 8 - 1, 5), (1, 1), (1, 1)]
+    value = at = 0
+    for v, count in bits:
+        value |= v << at
+        at += count
+    codestream = b"\xff\x0a" + value.to_bytes((at + 7) // 8, "little")
+    texts = [(0x010F, b"Brotli Cameras\0"), (0x0110, b"Model 7932\0")]
+    data, entries = b"", b""
+    for tag_, text in texts:
+        entries += struct.pack(">HHII", tag_, 2, len(text), 8 + 2 + 12 * len(texts) + 4 + len(data))
+        data += text + b"\0" * (len(text) & 1)
+    exif = struct.pack(">I", 0) + b"MM\0*" + struct.pack(">IH", 8, len(texts)) + entries + struct.pack(">I", 0) + data
+    # As other programs do, with room to edit it later. This makes it far larger than its compressed form.
+    xmp = ('<?xpacket begin="\ufeff" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/">'
+           '<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:xmp="http://ns.adobe.com/xap/1.0/" '
+           'xmp:CreatorTool="Brotli Editor 9"/></rdf:RDF></x:xmpmeta>' + (" " * 99 + "\n") * 40 + '<?xpacket end="w"?>').encode()
+    box = lambda kind, d: struct.pack(">I", len(d) + 8) + kind + d
+    path.write_bytes(box(b"JXL ", b"\r\n\x87\n") + box(b"ftyp", b"jxl \0\0\0\0jxl ") + box(b"brob", b"Exif" + brotli(exif))
+                     + box(b"brob", b"xml " + brotli(xmp)) + box(b"jxlc", codestream))
+
+
+# ---------------------------------------------------------------- reading MP4 made by Apple's encoder
+def boxes(d, pos=0, end=None):
+    end = len(d) if end is None else end
+    while pos + 8 <= end:
+        size, kind = struct.unpack_from(">I4s", d, pos)
+        head = 8
+        if size == 1:
+            size, head = struct.unpack_from(">Q", d, pos + 8)[0], 16
+        size = size or end - pos
+        yield kind, pos + head, pos + size
+        pos += size
+
+
+def find(d, path, pos=0, end=None):
+    for kind, a, b in boxes(d, pos, end):
+        if kind == path[0]:
+            return (a, b) if len(path) == 1 else find(d, path[1:], a, b)
+    raise KeyError(path)
+
+
+def mp4_track(path):
+    """Codec configuration box and (data, key frame, presentation time) of every sample of the first track."""
+    d = path.read_bytes()
+    base = find(d, [b"moov", b"trak", b"mdia", b"minf", b"stbl"])
+    u32 = lambda p, n=1: struct.unpack_from(f">{n}I", d, p)
+    table = lambda name: find(d, [name], *base)[0] + 4
+    p = table(b"stsz")
+    fixed, count = u32(p, 2)
+    sizes = [fixed] * count if fixed else list(u32(p + 8, count))
+    try:
+        p = table(b"stco"); offsets = list(u32(p + 4, u32(p)[0]))
+    except KeyError:
+        p = table(b"co64"); offsets = list(struct.unpack_from(f">{u32(p)[0]}Q", d, p + 4))
+    p = table(b"stsc"); runs = [u32(p + 4 + 12 * i, 3) for i in range(u32(p)[0])]
+    p = table(b"stts"); times, t = [], 0
+    for i in range(u32(p)[0]):
+        n, step = u32(p + 4 + 8 * i, 2)
+        for _ in range(n):
+            times.append(t); t += step
+    try:
+        p, k = table(b"ctts"), 0
+        for i in range(u32(p)[0]):
+            n, shift = struct.unpack_from(">Ii", d, p + 4 + 8 * i)
+            for _ in range(n):
+                times[k] += shift; k += 1
+    except KeyError:
+        pass
+    try:
+        p = table(b"stss"); keys = {n - 1 for n in u32(p + 4, u32(p)[0])}
+    except KeyError:
+        keys = set(range(count))
+    samples, s = [], 0
+    for chunk, offset in enumerate(offsets, 1):
+        for _ in range([r[1] for r in runs if r[0] <= chunk][-1]):
+            samples.append((d[offset:offset + sizes[s]], s in keys, times[s] - min(times)))
+            offset += sizes[s]; s += 1
+    entry = find(d, [b"stsd"], *base)[0] + 8
+    size = u32(entry)[0]
+    video = d[entry + 4:entry + 8] in (b"avc1", b"hvc1", b"hev1")
+    config = {k: d[a:b] for k, a, b in boxes(d, entry + (86 if video else 36), entry + size)}
+    return config, samples
+
+
+# ---------------------------------------------------------------- Matroska
+def eb(ident, *data):
+    """One EBML element. Integers, floats, text, bytes, or child elements."""
+    body = b""
+    for v in data:
+        if isinstance(v, int):
+            v = v.to_bytes(max(1, (v.bit_length() + 7) // 8), "big")
+        elif isinstance(v, float):
+            v = struct.pack(">d", v)
+        elif isinstance(v, str):
+            v = v.encode()
+        body += v
+    return ident.to_bytes((ident.bit_length() + 7) // 8, "big") + (1 << 56 | len(body)).to_bytes(8, "big") + body
+
+
+def tag(target, **names):
+    return eb(0x7373, eb(0x63C0, *([eb(0x63C5, target)] if target else [])),
+              *[eb(0x67C8, eb(0x45A3, k), eb(0x4487, v)) for k, v in names.items()])
+
+
+def mkv(path, tracks, frames, seconds, title=None, chapters=(), extra=b"", tags=b""):
+    """tracks: element payloads; frames: (track number, milliseconds, key, data)."""
+    clusters, start, group = b"", None, []
+    def flush():
+        nonlocal clusters
+        if group:
+            clusters += eb(0x1F43B675, eb(0xE7, start), *group)
+    for number, ms, key, data in sorted(frames, key=lambda f: f[1]):
+        if start is None or ms - start >= 1000:
+            flush(); start, group = ms, []
+        group.append(eb(0xA3, bytes([0x80 | number]) + struct.pack(">h", ms - start) + (b"\x80" if key else b"\0") + data))
+    flush()
+    info = eb(0x1549A966, eb(0x2AD7B1, 1000000), eb(0x4489, seconds * 1000.0), eb(0x4D80, "make-samples"), eb(0x5741, "make-samples 1.0"),
+              eb(0x73A4, bytes(range(16))), *([eb(0x7BA9, title)] if title else []))
+    chap = eb(0x1043A770, eb(0x45B9, eb(0x45BC, 1), *[
+        eb(0xB6, eb(0x73C4, n + 1), eb(0x91, ms * 1000000), eb(0x80, eb(0x85, text), eb(0x437C, "eng")))
+        for n, (ms, text) in enumerate(chapters)])) if chapters else b""
+    path.write_bytes(eb(0x1A45DFA3, eb(0x4286, 1), eb(0x42F7, 1), eb(0x42F2, 4), eb(0x42F3, 8), eb(0x4282, "matroska"), eb(0x4287, 4), eb(0x4285, 2))
+                     + eb(0x18538067, info, eb(0x1654AE6B, *tracks), chap, (eb(0x1254C367, tags) if tags else b""), extra, clusters))
+
+
+def track(number, kind, codec, *more, name=None, language="eng", default=True, forced=False):
+    return eb(0xAE, eb(0xD7, number), eb(0x73C5, 1000 + number), eb(0x83, kind), eb(0x86, codec), eb(0x22B59C, language),
+              eb(0x88, int(default)), eb(0x55AA, int(forced)), *([eb(0x536E, name)] if name else []), *more)
+
+
+# ---------------------------------------------------------------- MPEG-TS
+def crc32_mpeg(data):
+    c = 0xFFFFFFFF
+    for b in data:
+        c ^= b << 24
+        for _ in range(8):
+            c = (c << 1 ^ 0x04C11DB7) & 0xFFFFFFFF if c & 0x80000000 else c << 1
+    return c
+
+
+def mpeg_ts(path, streams):
+    """streams: (pid, stream type, stream id, [(seconds, data)])"""
+    counters, out = {}, bytearray()
+    def packet(pid, start, payload, pcr=None):
+        field = b""
+        if pcr is not None:
+            base = int(pcr * 90000)
+            field = b"\x10" + struct.pack(">IH", base >> 1, (base & 1) << 15 | 0x7E00)
+        room = 184 - (len(field) + 1 if field else 0)
+        if len(payload) < room:
+            pad = room - len(payload)
+            field = field + b"\xFF" * pad if field else (b"\0" + b"\xFF" * (pad - 2) if pad > 1 else b"")
+            adaptation = bytes([len(field)]) + field
+        else:
+            adaptation = bytes([len(field)]) + field if field else b""
+        n = counters[pid] = (counters.get(pid, -1) + 1) & 15
+        body = adaptation + payload[:188 - 4 - len(adaptation)]
+        out.extend(struct.pack(">BHB", 0x47, (0x4000 if start else 0) | pid, (0x30 if adaptation else 0x10) | n) + body)
+        return len(body) - len(adaptation)
+    def section(pid, table, ident, body):
+        s = bytes([table]) + struct.pack(">HHBBB", 0xB000 | len(body) + 9, ident, 0xC1, 0, 0) + body
+        packet(pid, True, (b"\0" + s + struct.pack(">I", crc32_mpeg(s))).ljust(184, b"\xFF"))
+    pcr_pid = streams[0][0]
+    frames = sorted((t, i, data) for i, s in enumerate(streams) for t, data in s[3])
+    for n, (t, i, data) in enumerate(frames):
+        if n % 20 == 0:
+            section(0, 0, 1, struct.pack(">HH", 1, 0xE000 | 0x1000))
+            section(0x1000, 2, 1, struct.pack(">HH", 0xE000 | pcr_pid, 0xF000)
+                    + b"".join(struct.pack(">BHH", s[1], 0xE000 | s[0], 0xF000) for s in streams))
+        pid, _, sid, _ = streams[i]
+        pts = int((t + 0.5) * 90000)
+        stamp = bytes([0x21 | pts >> 29 & 14, pts >> 22 & 255, 1 | pts >> 14 & 254, pts >> 7 & 255, 1 | pts << 1 & 254])
+        length = len(data) + 8 if sid >= 0xC0 and sid < 0xE0 else 0
+        pes = b"\0\0\1" + struct.pack(">BHBBB", sid, length, 0x80, 0x80, 5) + stamp + data
+        first = True
+        while pes:
+            pes = pes[packet(pid, first, pes, t if first and pid == pcr_pid else None):]
+            first = False
+    path.write_bytes(out)
+
+
+def annex_b(config, sample, key):
+    start, out = b"\0\0\0\1", b"\0\0\0\1\x09\xF0"
+    if key:
+        n = struct.unpack_from(">H", config, 6)[0]
+        sps = config[8:8 + n]
+        m = struct.unpack_from(">H", config, 9 + n)[0]
+        out += start + sps + start + config[11 + n:11 + n + m]
+    pos = 0
+    while pos < len(sample):
+        n = struct.unpack_from(">I", sample, pos)[0]
+        out += start + sample[pos + 4:pos + 4 + n]
+        pos += 4 + n
+    return out
+
+
+# ----------------------------------------------------------------
+def main():
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir()
+    with tempfile.TemporaryDirectory(prefix="make-samples-") as tmp:
+        tmp = Path(tmp)
+        video = tmp / "make-video"
+        tool("swiftc", "-O", "-o", video, HERE / "tools/make-video.swift")
+
+        # Video from Apple's encoders
+        tool(video, OUT / "h264_23976.mp4", "h264", 640, 360, 48, 24000, 1001)
+        know("h264_23976.mp4", General=[{"Format": ["MP4", "MPEG-4"]}], Video=[{"Format": "AVC", "Width": 640, "Height": 360, "FrameRate": "23.976",
+             "FrameCount": 48, "ScanType": "Progressive", "ColorSpace": "YUV", "ChromaSubsampling": "4:2:0", "BitDepth": 8,
+             "Duration": 2002, "DisplayAspectRatio": "1.778", "transfer_characteristics": "BT.709"}])
+        tool(video, OUT / "hevc_25.mp4", "hevc", 640, 360, 50, 25, 1)
+        know("hevc_25.mp4", General=[{"Format": ["MP4", "MPEG-4"]}], Video=[{"Format": "HEVC", "Width": 640, "Height": 360, "FrameRate": "25.000",
+             "FrameCount": 50, "BitDepth": 8, "Duration": 2000}])
+        tool(video, OUT / "hevc_hdr_30.mov", "hevc", 640, 360, 30, 30, 1, "hdr")
+        know("hevc_hdr_30.mov", General=[{"Format": ["QuickTime", "MPEG-4"]}], Video=[{"Format": "HEVC", "BitDepth": 10, "FrameRate": "30.000",
+             "FrameCount": 30, "colour_primaries": "BT.2020", "transfer_characteristics": "PQ", "matrix_coefficients": "BT.2020 non-constant", "Duration": 1000}])
+        tool(video, OUT / "prores_2997.mov", "prores422", 320, 180, 5, 30000, 1001)
+        know("prores_2997.mov", Video=[{"Format": "ProRes", "Format_Profile": "422", "Width": 320, "Height": 180, "FrameRate": "29.970",
+             "FrameCount": 5, "ChromaSubsampling": "4:2:2"}])
+        tool(video, OUT / "jpeg_25.mov", "jpeg", 320, 240, 5, 25, 1)
+        know("jpeg_25.mov", Video=[{"Format": "JPEG", "Width": 320, "Height": 240, "FrameRate": "25.000", "DisplayAspectRatio": "1.333", "FrameCount": 5}])
+
+        # Audio
+        wav(OUT / "pcm_44100_16_stereo.wav", 1, 44100, 2, 16)
+        know("pcm_44100_16_stereo.wav", General=[{"Format": "Wave"}], Audio=[{"Format": "PCM", "SamplingRate": 44100, "BitDepth": 16, "Channels": 2,
+             "BitRate": 1411200, "Duration": 1000, "SamplingCount": 44100}])
+        wav(tmp / "s.wav", 1, 48000, 2, 16)
+        wav(tmp / "s24.wav", 1, 48000, 2, 24)
+        wav(tmp / "six.wav", 1, 48000, 6, 24)
+        def convert(name, file, data, source="s.wav", **facts):
+            tool("afconvert", "-f", file, "-d", data, tmp / source, OUT / name)
+            know(name, Audio=[{"SamplingRate": 48000, "Channels": 2, **facts}])
+        convert("aac.m4a", "m4af", "aac", Format="AAC", Compression_Mode="Lossy", Format_AdditionalFeatures="LC")
+        convert("he_aac.m4a", "m4af", "aach", Format="AAC", Compression_Mode="Lossy", Format_AdditionalFeatures="LC SBR")
+        convert("aac.aac", "adts", "aac", Format="AAC", Compression_Mode="Lossy")
+        convert("alac.m4a", "m4af", "alac", "s24.wav", Format="ALAC", BitDepth=24)
+        convert("flac.flac", "flac", "flac", "s24.wav", Format="FLAC", BitDepth=24, Compression_Mode="Lossless", Duration=1000)
+        convert("flac_6ch.flac", "flac", "flac", "six.wav", Format="FLAC", BitDepth=24, Channels=6)
+        convert("pcm.aiff", "AIFF", "BEI24", "s24.wav", Format="PCM", BitDepth=24, Format_Settings_Endianness="Big", Duration=1000)
+        convert("pcm.caf", "caff", "LEF32", Format="PCM", BitDepth=32, BitRate=3072000, Duration=1000)
+        convert("ulaw.au", "NeXT", "ulaw", Format="ADPCM", BitRate=768000, Duration=1000)
+        convert("pcm.au", "NeXT", "BEI16", Format="PCM", BitRate=1536000, Duration=1000)
+        convert("opus.caf", "caff", "opus", Format=["Opus", "opus"], Duration=1000)
+        convert("pcm.w64", "W64f", "LEI16", Format="PCM", BitDepth=16)
+        adm(OUT / "adm_bwf.wav")
+        know("adm_bwf.wav", General=[{"Format": "Wave", "Producer": "MediaInfo tests", "Description": "Test tone"}],
+             Audio=[{"Format": "PCM", "Channels": 3, "BitDepth": 24, "SamplingRate": 48000}],
+             Reports={"Summary": "1 programs, 2 objects"})
+        # MPEG-1 layer III, 128 kb/s, 44100 Hz, joint stereo, silent, with ID3v2.3 and ID3v1 tags
+        frame = bytes([0xFF, 0xFB, 0x90, 0x64]) + b"\0" * 413
+        text = lambda k, v: k + struct.pack(">IH", len(v) + 1, 0) + b"\0" + v
+        tags = text(b"TIT2", b"Test Title") + text(b"TPE1", b"Test Artist") + text(b"TALB", b"Test Album") + text(b"TRCK", b"3/12") + text(b"TYER", b"2026")
+        id3 = b"ID3\3\0\0" + bytes([0, 0, len(tags) >> 7, len(tags) & 127]) + tags
+        (OUT / "mp3_id3.mp3").write_bytes(id3 + frame * 100 + b"TAG" + b"Test Title".ljust(30, b"\0") + b"Test Artist".ljust(30, b"\0") + b"\0" * 65)
+        know("mp3_id3.mp3", General=[{"Format": "MPEG Audio", "Title": "Test Title", "Performer": "Test Artist", "Album": "Test Album", "Track/Position": 3, "Track/Position_Total": 12}],
+             Audio=[{"Format": "MPEG Audio", "Format_Profile": "Layer 3", "BitRate": 128000, "SamplingRate": 44100, "Channels": 2}])
+
+        # Matroska: everything this app is used for in one file. Same video as h264_23976.mp4.
+        config, frames = mp4_track(OUT / "h264_23976.mp4")
+        ms = lambda t: round(t * 1000 / 24000)
+        flac = (OUT / "flac.flac").read_bytes()
+        flac_config = b"fLaC\x80\0\0\x22" + flac[8:42]
+        blocks = [(1, ms(t), key, data) for data, key, t in frames]
+        sound = pcm(2, 48000, 2, 16)
+        step = 48000 * 4 // 10
+        blocks += [(2, n * 100, True, sound[n * step:(n + 1) * step]) for n in range(20)]
+        def subtitle(number, at, length, text):
+            block = eb(0xA0, eb(0xA1, bytes([0x80 | number]) + struct.pack(">h", at) + b"\0" + text.encode()), eb(0x9B, length))
+            return eb(0x1F43B675, eb(0xE7, 0), block)
+        color = eb(0x55B0, eb(0x55B1, 1), eb(0x55BA, 1), eb(0x55BB, 1), eb(0x55B9, 1))
+        mkv(OUT / "movie.mkv", [
+            track(1, 1, "V_MPEG4/ISO/AVC", eb(0x63A2, config[b"avcC"]), eb(0x23E383, 41708333), eb(0xE0, eb(0xB0, 640), eb(0xBA, 360), color), name="Main feature"),
+            track(2, 2, "A_PCM/INT/LIT", eb(0xE1, eb(0xB5, 48000.0), eb(0x9F, 2), eb(0x6264, 16)), name="Stereo", language="eng"),
+            track(3, 0x11, "S_TEXT/UTF8", name="Signs & Songs", language="eng", default=False, forced=True),
+            track(4, 0x11, "S_TEXT/UTF8", name="Français", language="fre", default=False),
+        ], blocks, 2.002, title="Test Movie: a “quoted” title", chapters=[(0, "Opening"), (500, "Chapter two"), (1500, "Credits")],
+            extra=subtitle(3, 100, 500, "Hello") + subtitle(4, 200, 700, "Bonjour à tous"),
+            tags=tag(0, DIRECTOR="Test Director", DATE_RELEASED="2026") + tag(1002, COMMENT="Audio comment"))
+        know("movie.mkv", General=[{"Format": "Matroska", "Title": "Test Movie: a “quoted” title", "Duration": 2002, "VideoCount": 1, "AudioCount": 1,
+             "TextCount": 2, "MenuCount": 1, "DIRECTOR": "Test Director", "Encoded_Application_Name": "make-samples"}],
+             Video=[{"Format": "AVC", "Width": 640, "Height": 360, "FrameRate": "23.976", "Title": "Main feature", "Default": "Yes"}],
+             Audio=[{"Format": "PCM", "Channels": 2, "SamplingRate": 48000, "BitDepth": 16, "Language": "en", "Title": "Stereo"}],
+             Text=[{"Format": "UTF-8", "Language": "en", "Forced": "Yes", "Default": "No", "Title": "Signs & Songs"},
+                   {"Format": "UTF-8", "Language": "fr", "Forced": "No", "Title": "Français"}],
+             Menu=[{"00:00:00.000": "en:Opening", "00:00:00.500": "en:Chapter two", "00:00:01.500": "en:Credits"}])
+
+        config265, frames265 = mp4_track(OUT / "hevc_25.mp4")
+        mkv(OUT / "hevc.mkv", [track(1, 1, "V_MPEGH/ISO/HEVC", eb(0x63A2, config265[b"hvcC"]), eb(0x23E383, 40000000), eb(0xE0, eb(0xB0, 640), eb(0xBA, 360)))],
+            [(1, round(t * 1000 / 25), key, data) for data, key, t in frames265], 2.0)
+        know("hevc.mkv", General=[{"Format": "Matroska"}], Video=[{"Format": "HEVC", "Width": 640, "Height": 360, "FrameRate": "25.000"}])
+        mkv(OUT / "flac.mka", [track(1, 2, "A_FLAC", eb(0x63A2, flac_config), eb(0xE1, eb(0xB5, 48000.0), eb(0x9F, 2), eb(0x6264, 24)))],
+            [(1, 0, True, flac[flac.index(b"\xFF\xF8", 42):][:20000])], 1.0)
+        know("flac.mka", Audio=[{"Format": "FLAC", "Channels": 2, "SamplingRate": 48000, "BitDepth": 24}])
+
+        # MPEG transport stream: H.264 + AAC
+        adts, aac, pos = (OUT / "aac.aac").read_bytes(), [], 0
+        while pos + 7 < len(adts):
+            size = (adts[pos + 3] & 3) << 11 | adts[pos + 4] << 3 | adts[pos + 5] >> 5
+            aac.append((len(aac) * 1024 / 48000, adts[pos:pos + size])); pos += size
+        mpeg_ts(OUT / "broadcast.ts", [
+            (0x100, 0x1B, 0xE0, [(t / 24000, annex_b(config[b"avcC"], data, key)) for data, key, t in frames]),
+            (0x101, 0x0F, 0xC0, aac)])
+        know("broadcast.ts", General=[{"Format": "MPEG-TS", "VideoCount": 1, "AudioCount": 1}],
+             Video=[{"Format": "AVC", "Width": 640, "Height": 360, "ID": 256}], Audio=[{"Format": "AAC", "SamplingRate": 48000, "Channels": 2, "ID": 257}])
+
+        # AVI with uncompressed-size JPEG frames and PCM
+        _, jpegs = mp4_track(OUT / "jpeg_25.mov")
+        movi = b"movi"
+        audio = pcm(0.2, 44100, 2, 16)
+        for n, (data, _, _) in enumerate(jpegs):
+            for ident, d in ((b"00dc", data), (b"01wb", audio[n * 7056:(n + 1) * 7056])):
+                movi += ident + struct.pack("<I", len(d)) + d + b"\0" * (len(d) & 1)
+        lst = lambda *c: riff(b"", *c)[8:]
+        strh = lambda kind, handler, scale, rate, length, size: struct.pack("<4s4sIHHIIIIIIII4H", kind, handler, 0, 0, 0, 0, scale, rate, 0, length, 0, 0xFFFFFFFF, size, 0, 0, 320, 240)
+        video_format = struct.pack("<IiiHH4sIiiII", 40, 320, 240, 1, 24, b"MJPG", 320 * 240 * 3, 0, 0, 0, 0)
+        header = lst((b"avih", struct.pack("<14I", 40000, 0, 0, 0x10, 5, 0, 2, 0, 320, 240, 0, 0, 0, 0)),
+                     (b"LIST", b"strl" + lst((b"strh", strh(b"vids", b"MJPG", 1, 25, 5, 0)), (b"strf", video_format))),
+                     (b"LIST", b"strl" + lst((b"strh", strh(b"auds", b"\0\0\0\0", 1, 44100, 8820, 4)), (b"strf", wave_format(44100, 2, 16)))))
+        (OUT / "mjpeg.avi").write_bytes(riff(b"AVI ", (b"LIST", b"hdrl" + header), (b"LIST", movi)))
+        know("mjpeg.avi", General=[{"Format": "AVI"}], Video=[{"Format": "JPEG", "Width": 320, "Height": 240, "FrameRate": "25.000", "FrameCount": 5}],
+             Audio=[{"Format": "PCM", "SamplingRate": 44100, "Channels": 2, "BitDepth": 16}])
+
+        # Images
+        def png(path, w, h):
+            chunk = lambda k, d: struct.pack(">I", len(d)) + k + d + struct.pack(">I", zlib.crc32(k + d))
+            rows = b"".join(b"\0" + bytes((x * 2 & 255 if c == 0 else y * 2 & 255 if c == 1 else 128) for x in range(w) for c in range(3)) for y in range(h))
+            path.write_bytes(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 2, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(rows, 9)) + chunk(b"IEND", b""))
+        png(OUT / "image.png", 120, 80)
+        for ext, fmt, name in (("jpg", "jpeg", "JPEG"), ("heic", "heic", None), ("tiff", "tiff", "Raw"), ("gif", "gif", "GIF"), ("bmp", "bmp", "Raw"), ("jp2", "jp2", "JPEG 2000"), ("psd", "psd", "PSD")):
+            tool("sips", "-s", "format", fmt, OUT / "image.png", "--out", OUT / f"image.{ext}")
+            know(f"image.{ext}", Image=[{"Width": 120, "Height": 80, **({"Format": name} if name else {})}])
+        know("image.png", General=[{"Format": "PNG"}], Image=[{"Format": "PNG", "Width": 120, "Height": 80, "BitDepth": 8, "ColorSpace": "RGB"}])
+        jxl(OUT / "image.jxl")
+        know("image.jxl", General=[{"Format": "JPEG XL", "Encoded_Application": "Brotli Editor 9"}], Image=[{"Format": "JPEG XL", "Width": 120, "Height": 80}],
+             Reports={"Text": "Brotli Cameras Model 7932"})
+
+        # Subtitles
+        def write(name, text, **facts):
+            (OUT / name).write_text(text, encoding="utf-8")
+            know(name, Text=[facts])
+        write("subtitles.srt", "1\n00:00:01,000 --> 00:00:02,500\nHello\n\n2\n00:00:03,000 --> 00:00:04,000\nTwo\nlines\n\n", Format="SubRip")
+        write("subtitles.vtt", "WEBVTT\n\n00:00:01.000 --> 00:00:02.500\nHello\n\n00:00:03.000 --> 00:00:04.000\nTwo\n", Format="WebVTT")
+        write("subtitles.ttml", '<?xml version="1.0" encoding="UTF-8"?>\n<tt xmlns="http://www.w3.org/ns/ttml" xml:lang="en"><body><div>'
+              '<p begin="00:00:01.000" end="00:00:02.500">Hello</p></div></body></tt>\n', Format="TTML")
+        write("captions.scc", "Scenarist_SCC V1.0\n\n00:00:01:00\t9420 9420 94ae 94ae 9470 9470 c8e5 ecec ef80 942c 942c 942f 942f\n\n00:00:03:00\t942c 942c\n\n", Format="EIA-608")
+
+        # Names that go through every path conversion
+        shutil.copy(OUT / "image.png", OUT / "Ünïcödé – 日本語 😀 (1) & 'quoted'.png")
+        know("Ünïcödé – 日本語 😀 (1) & 'quoted'.png", Image=[{"Format": "PNG", "Width": 120, "Height": 80}])
+        (OUT / "not_media.bin").write_bytes(bytes(range(256)) * 4)
+        know("not_media.bin", General=[{"FileSize": 1024}])
+        (OUT / "empty.mp4").write_bytes(b"")
+        know("empty.mp4", General=[{}])
+
+    (OUT / "expected.json").write_text(json.dumps(expected, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"{len(expected)} samples, {sum(f.stat().st_size for f in OUT.iterdir()) / 1e6:.1f} MB")
+
+
+if __name__ == "__main__":
+    main()

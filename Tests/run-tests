@@ -1,0 +1,706 @@
+#!/usr/bin/python3
+# MARK: - run-tests
+# Copyright © 2026 avenged110.
+# SPDX-License-Identifier: GPL-3.0-only
+"""Check that the core in Core/Source still works as expected. Run it after every core update.
+
+  Tests/run-tests                    run every check
+  Tests/run-tests --accept           run every check, and record today's output as the new baseline
+  Tests/run-tests --app-store        also compare with the App Store MediaInfo, if it is installed
+  Tests/run-tests --media PATH ...   also use these files or folders (read only)
+
+Checks, in order:
+  source      Core/Source is exactly what update-core imported: nobody edited it, nothing is missing
+  notices     the license notices are those of this release, and no third-party code is without one
+  build       the core compiles, with the same settings as in the app
+  offline     nothing in the core or the app can use the network
+  interface   every option and field the app relies on still exists
+  facts       values known from how each sample was made (Tests/Samples/expected.json)
+  reports     every output format works, is well formed, and agrees with the fields
+  repeat      several files at once, or the same file again, give the same answers
+  damage      truncated and corrupted files neither crash nor hang the core
+  model       what the app's views show equals the core's own text report
+  reader      the app's reader gives the same reports, can only read, and is replaced when it crashes
+  patches     each of our improvements (Core/Patches) does what it says, and nothing else
+  baseline    nothing changed since the last accepted run
+
+A new core release normally changes some output. Then "baseline" does not just fail: it lists what was
+lost, what changed and what is new, so that it can be judged. When all of it is right, --accept it.
+The other checks do not depend on the release and must always pass.
+"""
+import argparse, collections, concurrent.futures as cf, csv, difflib, hashlib, importlib.machinery, importlib.util
+import html, io, json, os, plistlib, random, re, shutil, subprocess, sys, tempfile, time
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+sys.dont_write_bytecode = True
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+CACHE = HERE / ".cache"
+SAMPLES, BASELINES = HERE / "Samples", HERE / "Baselines"
+BRIDGE = ROOT / "Reader/Reader-Bridging-Header.h"
+APP_STORE = Path("/Applications/MediaInfo.app/Contents")
+KINDS = ["General", "Video", "Audio", "Text", "Other", "Image", "Menu"]
+# MediaArea does not always build its app from a tagged ZenLib. Snapshots known to match exactly:
+APP_STORE_ZENLIB = {"26.10": "07c0ef8a121e025fbb27388c28291447c379bf35"}
+
+REPORTS = {  # name: (what the probe asks for, how to check the form)
+    "Text": ("Text", None), "Text complete": ("Text,Complete=1", None), "HTML": ("HTML", None),
+    "Summary": ("Summary", None), "XML": ("XML", "xml"), "MIXML": ("MIXML", "xml"), "JSON": ("JSON", "json"),
+    "CSV": ("CSV", None), "EBUCore": ("EBUCore_1.8_ps", "xml"), "EBUCore JSON": ("EBUCore_1.8_ps_JSON", "json"),
+    "FIMS": ("FIMS_1.3", "xml"), "MPEG-7": ("MPEG-7_Strict", "xml"), "PBCore": ("PBCore_2.1", "xml"),
+    "NISO": ("NISO_Z39.87", None), "revtmd": ("reVTMD", None), "Graph": ("Graph_Dot", None),
+}
+
+
+def load(name):
+    loader = importlib.machinery.SourceFileLoader(name.replace("-", "_"), str(HERE / name if (HERE / name).exists() else ROOT / "Core" / name))
+    module = importlib.util.module_from_spec(importlib.util.spec_from_loader(loader.name, loader))
+    loader.exec_module(module)
+    return module
+
+
+class Results:
+    def __init__(self):
+        self.failed, self.review = [], False
+
+    def report(self, name, problems, summary):
+        print(f"{'FAIL' if problems else 'ok  '}  {name:<10} {summary}", flush=True)
+        for p in problems[:25]:
+            print("        " + p)
+        if len(problems) > 25:
+            print(f"        … and {len(problems) - 25} more")
+        if problems:
+            self.failed.append(name)
+
+
+class Probe:
+    """Asks one build of the core about files, in a separate process each time."""
+
+    def __init__(self, exe, library, language, cwd, version=""):
+        self.exe, self.library, self.language, self.cwd, self.version = exe, library, language, cwd, version
+
+    def raw(self, *args, timeout=60):
+        env = {"TZ": "UTC", "PATH": "/usr/bin:/bin", "HOME": str(self.cwd)}
+        return subprocess.run([str(self.exe), str(self.library), str(self.language), *map(str, args)],
+                              cwd=self.cwd, env=env, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=timeout)
+
+    def ask(self, *args, timeout=600):
+        r = self.raw(*args, timeout=timeout)
+        if r.returncode:
+            raise RuntimeError(f"probe {' '.join(map(str, args))}: exit {r.returncode} {r.stderr.decode(errors='replace')[:300]}")
+        return r.stdout.decode("utf-8", "replace")
+
+    def stable(self, text):
+        """Without the time the report was made and the version that made it: neither says anything about the file."""
+        text = re.sub(r"Generated at \S+", "Generated at @TIME", text)
+        text = re.sub(r"(<mpeg7:(?:CreationTime|LastUpdate)>)[^<]*", r"\1@TIME", text)
+        text = re.sub(r'((?:date|time)LastModified"?\s*[=:]\s*)"[^"]*"', r'\1"@TIME"', text)
+        text = re.sub(r'((?:date|time)LastModified="|dateCreated="|timeCreated=")@TIME', r"\1@TIME", text)
+        return text.replace(self.version, "@VERSION") if self.version else text
+
+    def report(self, form, *files):
+        return self.stable(self.ask("report", form, *files))
+
+    def fields(self, *files):
+        return self.ask("fields", *files)
+
+
+def parse_fields(text):
+    """{(file, kind, stream): {name: [value, ...]}}"""
+    out = collections.defaultdict(lambda: collections.defaultdict(list))
+    for line in text.split("\n")[1:]:
+        part = line.split("\t")
+        if len(part) >= 9:
+            f, k, s, _ = part[0].split(".")
+            out[int(f), KINDS[int(k)], int(s)][part[1]].append("\t".join(part[8:]))
+    return out
+
+
+def same(value, want):
+    if value is None or want is None:
+        return want is None
+    if isinstance(want, list):
+        return any(same(value, w) for w in want)
+    try:
+        return abs(float(value) - float(want)) < 0.0006
+    except ValueError:
+        return str(value) == str(want)
+
+
+# ------------------------------------------------------------------ checks
+def check_source(res, updater):
+    problems = []
+    lock = json.loads((ROOT / "Core/core.lock").read_text())
+    for folder, key in (("Source", "source_digest"), ("Resources", "resources_digest")):
+        if updater.tree_digest(ROOT / "Core" / folder) != lock[key]:
+            problems.append(f"Core/{folder} differs from what update-core imported. Restore it with: Core/update-core --locked")
+    if lock.get("patches", {}) != updater.patch_digests():
+        problems.append("Core/Patches changed since the import. Apply the patches with: Core/update-core --locked")
+    v = lock["upstream"]
+    res.report("source", problems, f"MediaInfoLib {v['MediaInfoLib']['version']}, ZenLib {v['ZenLib']['version']}, {lock['files']} files as imported, {len(lock.get('patches', {}))} patches")
+    return v["MediaInfoLib"]["version"]
+
+
+# Folders of third-party code in the core, and the file in NOTICES with their license. None: no notice is needed.
+THIRD_PARTY = {"aes-gladman": "Gladman-AES", "hmac-gladman": "Gladman-HMAC", "sha1-gladman": "Gladman-SHA", "sha2-gladman": "Gladman-SHA",
+               "fmt": "fmt-MIT", "tfsxml": "tfsxml-MIT",
+               "md5": None,       # public domain
+               "base64": None}    # our own file, see Core/Replacements
+
+
+def check_notices(res, version):
+    """The parts of the licenses that a new release can change without anybody noticing."""
+    problems, core = [], ROOT / "Core/Source"
+    # Words only: comment marks and line breaks differ.
+    words = lambda text: " ".join(re.findall(r"[\w.@,;:'\"()/-]+", html.unescape(re.sub(r"<[^<>]*>", " ", re.sub(r"(?m)^\s*(?://+|\*+/?|/\*+)", " ", text)))))
+    credits = (ROOT / "MediaInfo/Credits.html").read_text(encoding="utf-8")
+    for name, license in (("MediaInfo-BSD-2-Clause", "MediaInfoLib/LICENSE"), ("ZenLib-Zlib", "ZenLib/License.txt")):
+        text = words((core / license).read_text(encoding="utf-8", errors="replace"))
+        for where, have in (("NOTICES/" + name + ".txt", (ROOT / "NOTICES" / f"{name}.txt").read_text(encoding="utf-8")), ("MediaInfo/Credits.html", credits)):
+            if text not in words(have):
+                problems.append(f"{license} is not in {where} word for word: its text changed")
+    folder = "MediaInfoLib/Source/ThirdParty"
+    for f in sorted(p for p in (core / folder).iterdir() if p.is_dir()):
+        if f.name not in THIRD_PARTY:
+            problems.append(f"new third-party code: {folder}/{f.name}. Read its license, add its notice (NOTICES, Credits.html, _Shared/Licensing), then name it in THIRD_PARTY in this script")
+            continue
+        notice = THIRD_PARTY[f.name]
+        if not notice:
+            continue
+        text = words((ROOT / "NOTICES" / f"{notice}.txt").read_text(encoding="utf-8").split("-" * 40)[-1].lstrip("-"))
+        if not any(text in words(h.read_text(encoding="utf-8", errors="replace")) for h in f.rglob("*") if h.is_file()):
+            problems.append(f"NOTICES/{notice}.txt is not in {folder}/{f.name} word for word: its license or years changed")
+    for f in [ROOT / "MediaInfo/Credits.html", *sorted((ROOT / "NOTICES").glob("*.txt"))]:
+        for v, path in sorted(set(re.findall(r"MediaInfoLib/tree/v([\d.]+)/([\w./-]+)", f.read_text(encoding="utf-8")))):
+            if v != version:
+                problems.append(f"{f.name} links to release {v}")
+            if not (core / "MediaInfoLib" / path).exists():
+                problems.append(f"{f.name} links to {path}, which is gone")
+    res.report("notices", problems, f"licenses and notices of {len(THIRD_PARTY) + 2} parts are those of this release")
+
+
+def declarations(text):
+    """{function: (result, parameters)} of a C header, with the types as both sides see them."""
+    text = re.sub(r"/\*.*?\*/|//[^\n]*", " ", text, flags=re.S)
+    text = re.sub(r"\b(?:_Nonnull|_Nullable|MEDIAINFO_EXP|__stdcall|extern)\b", " ", text)
+    text = re.sub(r"\bwchar_t\b", "uint32_t", re.sub(r"\bMediaInfo_\w+_C\b", "int", text))
+    found = {}
+    for result, name, parameters in re.findall(r"([\w \t*]+?)\b(MediaInfoList_\w+)\s*\(([^)]*)\)\s*;", text):
+        if "return" in result.split():  # a call, in an inline function
+            continue
+        types = [re.sub(r"\s+", "", re.sub(r"\w+\s*$", "", one)) for one in parameters.split(",") if one.strip() not in ("", "void")]
+        found[name] = (re.sub(r"\s+", "", result), types)
+    return found
+
+
+def section(project, target):
+    """The part of the project file about one target: itself, its build phases and its settings."""
+    text = re.search(r"\t\t(\w+) /\* " + target + r" \*/ = \{\n\t\t\tisa = PBXNativeTarget;.*?\n\t\t\};", project, re.S).group(0)
+    def objects(ids):
+        return "".join(m.group(0) for i in ids if (m := re.search(r"\n\t\t" + i + r" /\*.*?\n\t\t\};", project, re.S)))
+    phases = objects(re.findall(r"(\w{24})", text.split("buildPhases")[1].split(");")[0]))
+    configurations = objects(re.findall(r"buildConfigurationList = (\w{24})", text))
+    return text + phases + objects(re.findall(r"(\w{24}) /\*", configurations.split("buildConfigurations")[1]))
+
+
+def check_offline(res, library):
+    """The app must not be able to use the network: no code for it in the core or the app, and no permission."""
+    problems = []
+    undefined = subprocess.run(["nm", "-u", str(library)], check=True, capture_output=True, text=True).stdout
+    for name in re.findall(r"^\s*(?:\(undefined\).*?)?_((?:socket|connect|connectx|getaddrinfo|gethostbyname|res_n?query|curl_\w+|nw_\w+|CFSocket\w*|CFHTTP\w*|CFStreamCreatePairWith\w+)|OBJC_CLASS_\$_NSURL(?:Session|Connection)\w*)\b", undefined, re.M):
+        problems.append(f"the core now calls {name}. Switch that part off in Core/Core.xcconfig")
+    for name in sorted(set(re.findall(rb"lib(?:curl|mms|ssh|ssl)[\w.-]*\.dylib", library.read_bytes()))):
+        problems.append(f"the core now loads {name.decode()} at run time. Switch that part off in Core/Core.xcconfig")
+    for f in sorted(f for folder in ("MediaInfo", "Reader", "ReaderShared") for f in (ROOT / folder).rglob("*.swift")):
+        for word in re.findall(r"import (?:WebKit|Network|CFNetwork)\b|\bWKWebView\b|\bURLSession\b|\bNSURLConnection\b", f.read_text(encoding="utf-8")):
+            problems.append(f"{f.relative_to(ROOT)} uses the network: {word}")
+    project = (ROOT / "MediaInfo.xcodeproj/project.pbxproj").read_text(encoding="utf-8")
+    if set(re.findall(r"ENABLE_APP_SANDBOX = (\w+);", project)) != {"YES"}:
+        problems.append("the app is not sandboxed")
+    if "YES" in re.findall(r"ENABLE_(?:OUTGOING|INCOMING)_NETWORK_CONNECTIONS = (\w+);", project) or any("network" in f.read_text() for f in ROOT.glob("MediaInfo/**/*.entitlements")):
+        problems.append("the app asks for permission to use the network")
+    # Only the reader contains the core and touches files. It gets the right to read each file from the app.
+    if set(re.findall(r'ENABLE_USER_SELECTED_FILES = "?(\w*)"?;', section(project, "MediaInfoReader"))) != {""}:
+        problems.append("the reader asks for permission to use files")
+    if "libMediaInfoCore" in section(project, "MediaInfo") or "BRIDGING_HEADER" in section(project, "MediaInfo"):
+        problems.append("the app itself uses the core, not only the reader")
+    for f in sorted((ROOT / "MediaInfo").rglob("*.swift")):
+        if re.search(r"\bMediaInfoList\b", f.read_text(encoding="utf-8")):
+            problems.append(f"{f.relative_to(ROOT)} uses the core directly")
+    res.report("offline", problems, "sandboxed, no network code and no permission to use the network")
+
+
+def check_interface(res, probe, version):
+    problems = []
+    def need(ok, message):
+        if not ok:
+            problems.append(message)
+    need(version in probe.ask("option", "Info_Version"), f"Info_Version does not mention {version}")
+    formats = [r for r in csv.reader(io.StringIO(probe.ask("option", "Info_OutputFormats_CSV"))) if r]
+    need(len(formats) > 8 and all(len(r) >= 3 for r in formats), "Info_OutputFormats_CSV has no name,description,type table")
+    # The C interface is linked by name only: another list of parameters would not be noticed.
+    ours = declarations(BRIDGE.read_text(encoding="utf-8"))
+    theirs = declarations((ROOT / "Core/Source/MediaInfoLib/Source/MediaInfoDLL/MediaInfoDLL_Static.h").read_text(encoding="utf-8", errors="replace"))
+    need(len(ours) >= 10, "Reader-Bridging-Header.h can not be read by this script any more")
+    for name, declared in ours.items():
+        need(theirs.get(name) == declared, f"{name} is {declared} in Reader-Bridging-Header.h, but {theirs.get(name)} in the core")
+    names = {r[0] for r in formats}
+    for n in ("Text", "HTML", "XML", "JSON"):
+        need(n in names, f"output format {n} is gone")
+    # Those that the core no longer lists must at least still be written.
+    older = re.findall(r'\("([\w.-]+)", "[^"]+"\)', (ROOT / "Reader/Model/MediaInfoList.swift").read_text(encoding="utf-8").split("static let olderFormats")[1].split("\n\n")[0])
+    need(older, "MediaInfoList.olderFormats can not be read by this script any more")
+    for n in older:
+        need("<" in probe.report(n, "movie.mkv"), f"the older output format {n} is gone: take it out of MediaInfoList.olderFormats")
+    params = probe.ask("option", "Info_Parameters_CSV")
+    for field in ("Format", "Format/String", "CompleteName", "FileNameExtension", "Title",
+                  "Video_Format_WithHint_List", "Audio_Format_WithHint_List", "Text_Format_WithHint_List", "Image_Format_WithHint_List",
+                  "Other_Format_WithHint_List", "Menu_Format_WithHint_List"):
+        need(re.search(r"(^|\n)\W*" + re.escape(field) + r"\W", params), f"field {field} is gone")
+    unknown = probe.ask("option", "No_Such_Option=1")
+    for option in ("Complete=1", "ParseSpeed=1", "File_ExpandSubs=1", "File_DisplayCaptions=Command", "Inform=Summary",
+                   "Graph_Adm_ShowTrackUIDs=1", "Graph_Adm_ShowChannelFormats=1", "Files_Reverse"):
+        answer = probe.ask("option", option)
+        need(answer != unknown or not unknown, f"option {option} is not known any more: {answer!r}")
+    need("subgraph" in probe.report("Graph_Dot", "adm_bwf.wav"), "the graph of an ADM file is empty")
+    conformance = probe.report("Conformance_JSON", "h264_23976.mp4").split("\n", 1)[1].strip()
+    need(conformance.startswith("https://"), "Conformance_JSON does not give a web page")
+    # English labels replace the raw names
+    need("Duration" in probe.report("Text", "h264_23976.mp4"), "labels are missing from the text report")
+    res.report("interface", problems, f"{len(formats)} output formats, options and fields the app uses")
+    return [r[0] for r in formats]
+
+
+def check_facts(res, fields, reports, expected):
+    problems, count, known, fixed = [], 0, [], []
+    for name, streams in expected.items():
+        data = parse_fields(fields[name])
+        for kind, wanted in streams.items():
+            if kind == "Reports":
+                count += len(wanted)
+                problems += [f"{name}: the {k} report does not contain '{text}'" for k, text in wanted.items() if text not in reports[name, k]]
+                continue
+            for n, facts in enumerate(wanted):
+                have = data.get((0, kind, n))
+                if have is None:
+                    problems.append(f"{name}: no {kind} stream #{n + 1}")
+                    continue
+                for field, want in facts.items():
+                    count += 1
+                    if isinstance(want, dict):
+                        if same(have.get(field, [None])[0], want["known_wrong_answer"]):
+                            known.append(f"{name}: {kind} {field} is {want['known_wrong_answer']}, the truth is {want['truth']}")
+                            continue
+                        want = want["truth"]
+                        fixed.append(f"{name}: {kind} {field}")
+                    if not any(same(v, want) for v in have.get(field, [None])):
+                        problems.append(f"{name}: {kind} #{n + 1} {field} is {have.get(field)}, must be {want!r}")
+            extra = sum(1 for f, k, _ in data if k == kind) - len(wanted)
+            if extra > 0 and wanted != [{}]:
+                problems.append(f"{name}: {extra} unexpected {kind} stream(s)")
+    res.report("facts", problems, f"{count} known values in {len(expected)} samples")
+    for k in known:
+        print("        known error in MediaInfoLib itself: " + k)
+    for f in fixed:
+        print("        no longer the known error (remove the mark in make-samples if it is right now): " + f)
+
+
+def check_reports(res, reports, fields, probe, samples, formats, pool):
+    problems = []
+    for (name, kind), text in reports.items():
+        form = REPORTS[kind][1]
+        if name in ("empty.mp4", "not_media.bin"):
+            continue
+        try:
+            body = text.split("\n", 1)[1]
+            if form == "json" and body.strip():
+                json.loads(body)
+            elif form == "xml" and body.strip():
+                ET.fromstring(body.strip())
+            if kind in ("Text", "HTML", "XML", "JSON", "CSV", "Summary", "EBUCore", "MPEG-7", "PBCore") and len(body.strip()) < 20:
+                problems.append(f"{name}: {kind} report is empty")
+        except (ValueError, ET.ParseError) as e:
+            problems.append(f"{name}: {kind} report is malformed: {e}")
+        if "\ufffd" in text:
+            problems.append(f"{name}: {kind} report has invalid characters")
+    # The JSON report must say the same as the individual fields.
+    compared = 0
+    for name in samples:
+        try:
+            tracks = json.loads(reports[name, "JSON"].split("\n", 1)[1])["media"]["track"]
+        except (ValueError, KeyError, TypeError):
+            continue
+        data = parse_fields(fields[name])
+        for t in tracks:
+            have = data.get((0, t["@type"], int(t.get("@typeorder", 1)) - 1), {})
+            for key, value in t.items():
+                key = key.replace("_", "/") if key not in have and key.replace("_", "/") in have else key
+                if key in have and isinstance(value, str):
+                    compared += 1
+                    # JSON has durations in seconds, the fields have milliseconds
+                    if not any(same(v, value) or same_seconds(v, value) or shortened(key, v, value) for v in have[key]):
+                        problems.append(f"{name}: {t['@type']} {key}: JSON says {value!r}, field says {have[key]}")
+    # Every format the core announces must work, also ones this script does not know yet.
+    asked = list(pool.map(lambda f: (f, probe.report(f, "movie.mkv")), [f for f in formats]))
+    for f, text in asked:
+        if not text.startswith("files: 1\n") or len(text) < 50:
+            problems.append(f"format {f} failed")
+    res.report("reports", problems, f"{len(reports)} reports in {len(REPORTS)} formats, {compared} JSON values equal the fields")
+
+
+def shortened(key, field, value):
+    """JSON splits "High@L3" into profile and level, and drops the word Version."""
+    return (key == "Format_Profile" and field.split("@")[0] == value) or (key == "Format_Version" and field == "Version " + value)
+
+
+def same_seconds(field, value):
+    try:
+        return abs(float(field) / 1000 - float(value)) < 0.0006
+    except ValueError:
+        return False
+
+
+def check_repeat(res, probe, samples, fields, reports):
+    problems = []
+    together = parse_fields(probe.fields(*samples))
+    for n, name in enumerate(samples):
+        alone = {(k, s): v for (f, k, s), v in parse_fields(fields[name]).items()}
+        among = {(k, s): v for (f, k, s), v in together.items() if f == n}
+        if alone != among:
+            problems.append(f"{name}: different answer when opened together with other files")
+    for name in samples[:10]:
+        if probe.fields(name) != fields[name]:
+            problems.append(f"{name}: different answer the second time")
+    res.report("repeat", problems, f"{len(samples)} files in one list")
+
+
+def check_damage(res, probe, samples, pool, folder):
+    rng, jobs = random.Random(20260102), []
+    for name in samples:
+        data = (SAMPLES / name).read_bytes()[:300000]
+        if len(data) < 64:
+            continue
+        for n in range(8):
+            if n < 3:
+                broken = data[:len(data) * (n * 3 + 1) // 8]
+            else:  # mostly the start, where the structure is
+                broken = bytearray(data)
+                for _ in range(4 << n):
+                    broken[rng.randrange(min(len(data), 4096 if n % 2 else len(data)))] = rng.randrange(256)
+            f = folder / f"{n}_{Path(name).stem[:12]}{Path(name).suffix}"
+            f.write_bytes(broken)
+            jobs.append(f)
+    def one(f):
+        try:
+            code = probe.raw("report", "Text,Complete=1", f, timeout=30).returncode
+            return code and f"{f.name}: crashed ({code})"
+        except subprocess.TimeoutExpired:
+            return f"{f.name}: still busy after 30 s"
+    problems = [p for p in pool.map(one, jobs) if p]
+    for p in problems:  # keep the evidence
+        keep = CACHE / "damaged"
+        keep.mkdir(exist_ok=True)
+        shutil.copy(folder / p.split(":")[0], keep)
+    res.report("damage", problems, f"{len(jobs)} damaged files" + (f", kept in {CACHE / 'damaged'}" if problems else ""))
+
+
+def check_model(res, library, language, work, samples):
+    """Compiles the app's own model code against this core and checks what its views would show."""
+    sources = sorted([*(ROOT / "Reader/Model").glob("*.swift"), *(ROOT / "ReaderShared").glob("*.swift")])
+    main = HERE / "tools/model-tests/main.swift"
+    if not sources or not main.exists():
+        return res.report("model", ["Reader/Model or tools/model-tests is missing"], "")
+    key = hashlib.sha256(b"".join(p.read_bytes() for p in [*sources, main, BRIDGE]) + str(library).encode()).hexdigest()[:16]
+    exe = CACHE / f"model-tests-{key}"
+    if not exe.exists():
+        for old in CACHE.glob("model-tests-*"):
+            old.unlink()
+        r = subprocess.run(["swiftc", "-O", "-swift-version", "5", "-import-objc-header", str(BRIDGE),
+                            *map(str, sources), str(main), str(library), "-o", str(exe)], stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+        if r.returncode:
+            return res.report("model", r.stdout.decode(errors="replace").splitlines()[-12:], "does not compile")
+    r = subprocess.run([str(exe), str(language), *samples], cwd=work, env={"TZ": "UTC", "PATH": "/usr/bin:/bin"},
+                       stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=300)
+    lines = r.stdout.decode(errors="replace").splitlines()
+    problems = [l[5:] for l in lines if l.startswith("FAIL ")]
+    summary = next((l[5:] for l in lines if l.startswith("DONE ")), None)
+    if r.returncode or summary is None:
+        problems.append(f"stopped with exit code {r.returncode}: {r.stderr.decode(errors='replace')[-400:]}")
+    res.report("model", problems, summary or "")
+
+
+def check_reader(res, library, language, work):
+    """Puts the app's side of the reader into a small sandboxed app, together with the real reader."""
+    tools = HERE / "tools/reader-tests"
+    shared = sorted((ROOT / "ReaderShared").glob("*.swift"))
+    model = sorted((ROOT / "Reader/Model").glob("*.swift"))
+    app_sources = [*shared, *model, ROOT / "Reader/StyledHTML.swift", *sorted((ROOT / "MediaInfo/Reading").glob("*.swift")),
+                   ROOT / "MediaInfo/UI/RecentFiles.swift", tools / "main.swift"]
+    reader_sources = [*shared, *sorted((ROOT / "Reader").rglob("*.swift")), tools / "Faults.swift"]
+    objects = sorted((CACHE / "build/obj").glob("*.o"))
+    name = "app.MediaInfo.reader-tests"
+    app = CACHE / "reader-tests" / "Reader Tests.app"
+    service = app / "Contents/XPCServices/Reader.xpc"
+    shutil.rmtree(app.parent, ignore_errors=True)
+    for bundle in (app, service):
+        (bundle / "Contents/MacOS").mkdir(parents=True)
+        (bundle / "Contents/Resources").mkdir()
+        shutil.copy(language, bundle / "Contents/Resources")
+    shutil.copytree(work, app / "Contents/Resources/Samples")
+    info = {"CFBundleIdentifier": name, "CFBundleExecutable": "Tests", "CFBundlePackageType": "APPL", "CFBundleName": "Reader Tests",
+            "CFBundleVersion": "1", "LSUIElement": True}
+    (app / "Contents/Info.plist").write_bytes(plistlib.dumps(info))
+    (service / "Contents/Info.plist").write_bytes(plistlib.dumps({
+        **plistlib.loads((ROOT / "MediaInfoReader-Info.plist").read_bytes()), "CFBundleIdentifier": name + ".reader",
+        "CFBundleExecutable": "Reader", "CFBundlePackageType": "XPC!", "CFBundleName": "Reader", "CFBundleVersion": "1"}))
+    rights = app.parent / "rights.plist"
+    rights.write_bytes(plistlib.dumps({"com.apple.security.app-sandbox": True}))
+
+    archive = app.parent / "core.a"
+    subprocess.run(["libtool", "-static", "-no_warning_for_no_symbols", "-o", str(archive), *map(str, objects)], check=True, capture_output=True)
+    flags = ["-O", "-wmo", "-swift-version", "6", "-enable-upcoming-feature", "NonisolatedNonsendingByDefault", "-enable-upcoming-feature",
+             "InferIsolatedConformances", "-import-objc-header", str(BRIDGE), str(archive), "-lz", "-lcompression", "-lc++"]
+    def compile(sources, exe, *more):
+        return subprocess.run(["swiftc", *flags, *more, *map(str, sources), "-o", str(exe)], stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    with cf.ThreadPoolExecutor(2) as pool:
+        jobs = [pool.submit(compile, reader_sources, service / "Contents/MacOS/Reader", "-D", "READER_TESTS"),
+                pool.submit(compile, app_sources, app / "Contents/MacOS/Tests")]
+        for r in (j.result() for j in jobs):
+            if r.returncode:
+                return res.report("reader", [l for l in r.stdout.decode(errors="replace").splitlines() if "error:" in l][:12], "does not compile")
+    for bundle in (service, app):
+        subprocess.run(["codesign", "-s", "-", "-o", "runtime", "--entitlements", str(rights), str(bundle)], check=True, capture_output=True)
+    try:
+        r = subprocess.run([str(app / "Contents/MacOS/Tests")], env={"HOME": os.environ["HOME"], "PATH": "/usr/bin:/bin"},  # no TZ: the reader would not get it
+                           stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=240)
+        out, code, err = r.stdout, r.returncode, r.stderr
+    except subprocess.TimeoutExpired as e:
+        out, code, err = e.stdout or b"", "none: it never ended", e.stderr or b""
+    lines = out.decode(errors="replace").splitlines()
+    problems = [l[5:] for l in lines if l.startswith("FAIL ")]
+    summary = next((l[5:] for l in lines if l.startswith("DONE ")), None)
+    if code or summary is None:
+        problems.append(f"stopped with exit code {code}: {err.decode(errors='replace')[-400:]}")
+    # Every reader ends with the app.
+    for _ in range(30):
+        left = subprocess.run(["pgrep", "-f", str(service)], capture_output=True, text=True).stdout.split()
+        if not left:
+            break
+        time.sleep(0.1)
+    else:
+        problems.append(f"{len(left)} readers are still running after the app has quit")
+    res.report("reader", problems, summary or "")
+
+
+def check_patches(res, builder, updater, exe, language, pool, work, fields, reports, expected):
+    """Takes our patches out again and compares: only the samples a patch names may differ, and these must have been wrong."""
+    patches = updater.patches()
+    if not patches:
+        return res.report("patches", [], "none")
+    lock = json.loads((ROOT / "Core/core.lock").read_text())
+    problems, core = [], CACHE / "release"
+    shutil.rmtree(core, ignore_errors=True)
+    core.mkdir()
+    shutil.copy(ROOT / "Core/Includes.xcconfig", core)
+    if not updater.without_patches(ROOT / "Core/Source", core / "Source", lock):
+        return res.report("patches", ["taking the patches out does not give the release back"], "")
+    release = Probe(exe, builder.build(core, CACHE / "build-release"), language, work, lock["upstream"]["MediaInfoLib"]["version"])
+    jobs = [(s, k) for s in fields for k in ["fields", *REPORTS]]
+    def differs(job):
+        s, k = job
+        if k == "fields":
+            return release.stable(release.fields(s)) != release.stable(fields[s])
+        return release.report(REPORTS[k][0], s) != reports[s, k]
+    changed = {s for (s, _), d in zip(jobs, pool.map(differs, jobs)) if d}
+    named = set()
+    for p in patches:
+        line = re.search(r"^Samples: (.+)$", p.read_text(encoding="utf-8"), re.M)
+        if not line:
+            problems.append(f"{p.name}: no line 'Samples: …' says which samples it changes")
+            continue
+        names = set() if line[1] == "none" else set(re.split(r",\s*", line[1].strip()))
+        named |= names
+        problems += [f"{p.name}: there is no sample {n}" for n in sorted(names - set(fields))]
+        problems += [f"{p.name}: makes no difference for {n}. If the release is right by itself, delete the patch" for n in sorted((names & set(fields)) - changed)]
+        for n in sorted(names & changed):
+            old, wrong = parse_fields(release.fields(n)), False
+            for kind, streams in expected.get(n, {}).items():
+                if kind == "Reports":
+                    wrong |= any(text not in release.report(REPORTS[k][0], n) for k, text in streams.items())
+                    continue
+                for number, facts in enumerate(streams):
+                    have = old.get((0, kind, number), {})
+                    wrong |= any(not isinstance(want, dict) and not same(have.get(field, [None])[0], want) for field, want in facts.items())
+            if not wrong:
+                problems.append(f"{p.name}: no known value of {n} proves it. Add the right value in Tests/make-samples")
+    problems += [f"{n}: changed, but no patch names it" for n in sorted(changed - named)]
+    res.report("patches", problems, f"{len(patches)} patches change {len(changed)} samples, the other {len(fields) - len(changed)} are as in the release")
+
+
+def check_baseline(res, current, accept):
+    """current: {file name: text}"""
+    old = {p.name: p.read_text(encoding="utf-8") for p in BASELINES.glob("*")} if BASELINES.exists() else {}
+    lost, changed, added, other = [], [], [], 0
+    for name in sorted(set(old) | set(current)):
+        a, b = old.get(name), current.get(name)
+        if a == b:
+            continue
+        if a is None or b is None:
+            (added if a is None else lost).append((f"whole file {name}", ""))
+            continue
+        if name.endswith(".fields.txt"):
+            x, y = parse_fields(a), parse_fields(b)
+            for key in sorted(set(x) | set(y)):
+                p, q = x.get(key, {}), y.get(key, {})
+                for field in sorted(set(p) | set(q)):
+                    if p.get(field) == q.get(field):
+                        continue
+                    # The number of fields says nothing by itself, so all of its changes are one.
+                    x1, y1 = ("…", "…") if field == "Count" else (p.get(field, [""])[0], q.get(field, [""])[0])
+                    if field not in q:
+                        lost.append((f"{key[1]} {field} = {x1!r}", name[:-11]))
+                    elif field not in p:
+                        added.append((f"{key[1]} {field} = {y1!r}", name[:-11]))
+                    else:
+                        changed.append((f"{key[1]} {field}: {x1!r} → {y1!r}", name[:-11]))
+        else:
+            other += 1
+    different = sorted(n for n in set(old) | set(current) if old.get(n) != current.get(n))
+    if accept:
+        if BASELINES.exists():
+            shutil.rmtree(BASELINES)
+        BASELINES.mkdir()
+        for name, text in current.items():
+            (BASELINES / name).write_text(text, encoding="utf-8")
+        print(f"ok    baseline   recorded {len(current)} files ({len(different)} changed)")
+        return
+    if not old:
+        return res.report("baseline", ["no baseline yet: run Tests/run-tests --accept"], "")
+    if different:
+        diff = CACHE / "baseline.diff"
+        with diff.open("w", encoding="utf-8") as f:
+            for n in different:
+                f.writelines(difflib.unified_diff(old.get(n, "").splitlines(True), current.get(n, "").splitlines(True), "before/" + n, "now/" + n, n=2))
+        res.review = True
+        # The same change in many samples is one thing to judge.
+        problems = []
+        for word, entries in (("LOST   ", lost), ("CHANGED", changed), ("NEW    ", added)):
+            where = collections.defaultdict(list)
+            for what, sample in entries:
+                if sample not in where[what]:
+                    where[what].append(sample)
+            for what, some in sorted(where.items(), key=lambda e: (-len(e[1]), e[0])):
+                problems.append(f"{word} {what}" + (f"  ({', '.join(some[:3])}{f' and {len(some) - 3} more' if len(some) > 3 else ''})" if some[0] else ""))
+        summary = CACHE / "baseline-summary.txt"
+        summary.write_text("\n".join(problems) + "\n", encoding="utf-8")
+        kinds = len(problems)
+        problems = problems[:20] + ([f"… {kinds - 20} more: {summary}"] if kinds > 20 else [])
+        if other:
+            problems.append(f"{other} other reports differ")
+        problems.append(f"Full differences: {diff}")
+        res.report("baseline", problems, f"{len(lost)} fields lost, {len(changed)} changed, {len(added)} new, {kinds} different things in all")
+    else:
+        res.report("baseline", [], f"{len(current)} files unchanged")
+
+
+def check_app_store(res, builder, exe, pool, work, samples, media):
+    """Build the very version the App Store app contains, with our own tools, and expect identical bytes."""
+    lib = APP_STORE / "Resources/libmediainfo.dylib"
+    if not lib.exists():
+        return print("--    app store  not installed, skipped")
+    language = APP_STORE / "Resources/English.lproj/lang.csv"
+    version = plistlib.loads((APP_STORE / "Info.plist").read_bytes())["CFBundleShortVersionString"]
+    zen = APP_STORE_ZENLIB.get(version)
+    core = CACHE / f"core-{version}-{(zen or 'tag')[:8]}"
+    if not (core / "core.lock").exists():
+        subprocess.run([str(ROOT / "Core/update-core"), version, *([zen] if zen else []), "--no-patches", "--out", str(core)], check=True, stdout=subprocess.DEVNULL)
+    ours = builder.build(core, CACHE / f"build-{core.name}")
+    theirs = Probe(exe, lib, language, work, version)
+    mine = Probe(exe, ours, language, work, version)
+    jobs = [(f, k) for f in [*samples, *media] for k in ["fields", *(v[0] for v in REPORTS.values()), "Text,File_ExpandSubs=1,Complete=1"]]
+    def one(job):
+        f, k = job
+        a, b = (p.stable(p.fields(f)) if k == "fields" else p.report(k, f) for p in (theirs, mine))
+        return None if a == b else f"{f}: {k} differs"
+    problems = [p for p in pool.map(one, jobs) if p]
+    if problems and not zen:
+        problems.append("(the app may contain a ZenLib snapshot between two releases: see APP_STORE_ZENLIB in this script)")
+    res.report("app store", problems, f"{len(jobs)} reports identical to the App Store MediaInfo {version}, built by the same tools")
+
+
+# ------------------------------------------------------------------
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--accept", action="store_true")
+    p.add_argument("--app-store", action="store_true")
+    p.add_argument("--media", nargs="+", type=Path, default=[])
+    a = p.parse_args()
+    started = time.time()
+    CACHE.mkdir(exist_ok=True)
+    res = Results()
+    builder, updater = load("build-core"), load("update-core")
+
+    version = check_source(res, updater)
+    check_notices(res, version)
+    t = time.time()
+    library = builder.build(ROOT / "Core", CACHE / "build")
+    exe = CACHE / "probe"
+    subprocess.run(["clang", "-O1", "-o", str(exe), str(HERE / "probe.c")], check=True)
+    res.report("build", [], f"{library.stat().st_size / 1e6:.1f} MB in {time.time() - t:.0f} s")
+
+    check_offline(res, library)
+
+    media = []
+    for m in a.media:
+        media += sorted(f for f in m.rglob("*") if f.is_file() and not f.name.startswith(".")) if m.is_dir() else [m.resolve(strict=True)]
+
+    with tempfile.TemporaryDirectory(prefix="run-tests-") as tmp, cf.ThreadPoolExecutor(os.cpu_count()) as pool:
+        # Work on copies with fixed dates, so that file dates are the same on every run.
+        work = Path(tmp).resolve() / "samples"
+        damaged = Path(tmp).resolve() / "damaged"
+        shutil.copytree(SAMPLES, work, ignore=shutil.ignore_patterns("expected.json", ".DS_Store"))
+        damaged.mkdir()
+        for f in work.iterdir():
+            os.utime(f, (1767323045, 1767323045))  # 2026-01-02 03:04:05 UTC, also sets the creation date
+        samples = sorted(f.name for f in work.iterdir())
+        expected = json.loads((SAMPLES / "expected.json").read_text(encoding="utf-8"))
+        language = ROOT / "Core/Resources/Language.csv"
+        probe = Probe(exe, library, language, work, version)
+
+        fields = dict(zip(samples, pool.map(probe.fields, samples)))
+        jobs = [(s, k) for s in samples for k in REPORTS]
+        reports = dict(zip(jobs, pool.map(lambda j: probe.report(REPORTS[j[1]][0], j[0]), jobs)))
+
+        formats = check_interface(res, probe, version)
+        check_facts(res, fields, reports, expected)
+        check_reports(res, reports, fields, probe, samples, formats, pool)
+        check_repeat(res, probe, samples, fields, reports)
+        check_damage(res, probe, samples, pool, damaged)
+        check_model(res, library, language, work, [*samples, *map(str, media)])
+        check_reader(res, library, language, work)
+        check_patches(res, builder, updater, exe, language, pool, work, fields, reports, expected)
+        current = {f"{s}.fields.txt": probe.stable(t) for s, t in fields.items()}
+        for s in samples:
+            current[f"{s}.reports.txt"] = "".join(f"═══ {k} ═══\n{reports[s, k].rstrip()}\n\n" for k in REPORTS)
+        # What the core can do: new output formats and fields show up here.
+        current["core.formats.txt"] = probe.ask("option", "Info_OutputFormats_CSV")
+        current["core.parameters.txt"] = probe.ask("option", "Info_Parameters_CSV")
+        check_baseline(res, current, a.accept)
+        if a.app_store:
+            check_app_store(res, builder, exe, pool, work, samples, media)
+
+    print()
+    seconds = f"{time.time() - started:.0f} s"
+    if not res.failed:
+        print(f"All checks passed ({seconds}).")
+    elif res.failed == ["baseline"] and res.review:
+        print(f"Everything works, but the output changed ({seconds}). Review the changes above, then: Tests/run-tests --accept")
+        sys.exit(2)
+    else:
+        print(f"FAILED: {', '.join(res.failed)} ({seconds})")
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

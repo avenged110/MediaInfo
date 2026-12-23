@@ -1,0 +1,78 @@
+files: 1
+0.0.0.0	Count		N NI	Count				360
+0.0.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.0.0.3	StreamKind		N NT	Kind of stream				General
+0.0.0.4	StreamKind/String		N NT	Kind of stream				General
+0.0.0.5	StreamKindID		N NI	Stream identifier				0
+0.0.0.23	ImageCount		N NIY	Count of image streams				1
+0.0.0.42	Image_Format_List		N NT	Image_Format_List				JPEG 2000
+0.0.0.43	Image_Format_WithHint_List		N NT	Image_Format_WithHint_List				JPEG 2000
+0.0.0.44	Image_Codec_List		N NT	Codecs Image		Deprecated		JPEG 2000
+0.0.0.50	CompleteName		Y YT	Complete name				image.jp2
+0.0.0.52	FileNameExtension		N NT	File name extension				image.jp2
+0.0.0.53	FileName		N NT	File name				image
+0.0.0.54	FileExtension		N NTY	File extension				jp2
+0.0.0.60	Format		N YTY	Format				JPEG 2000
+0.0.0.61	Format/String		Y NT	Format				JPEG 2000
+0.0.0.63	Format/Url		N NT	Format/Url				http://www.morgan-multimedia.com/JPEG 2000/
+0.0.0.64	Format/Extensions		N NT	Format/Extensions usually used				jp2 jph jpx jpf jpm j2c j2k jhc
+0.0.0.65	Format_Commercial		N NT	Commercial name				JPEG 2000
+0.0.0.68	Format_Profile		Y YTY	Format profile				MPEG-4
+0.0.0.74	InternetMediaType		N YT	Internet media type				image/jp2
+0.0.0.75	CodecID		N YTY	Codec ID				jp2 
+0.0.0.76	CodecID/String		Y NT	Codec ID				jp2  (jp2 )
+0.0.0.82	CodecID_Compatible		N YTY	CodecID_Compatible				jp2 
+0.0.0.91	FileSize	 byte	N YTY	File size	 byte			3816
+0.0.0.92	FileSize/String		Y NT	File size				3.73 KiB
+0.0.0.93	FileSize/String1		N NT	File size				4 KiB
+0.0.0.94	FileSize/String2		N NT	File size				3.7 KiB
+0.0.0.95	FileSize/String3		N NT	File size				3.73 KiB
+0.0.0.96	FileSize/String4		N NT	File size				3.727 KiB
+0.0.0.144	StreamSize	 byte	N YIY	Stream size	 byte			3244
+0.0.0.145	StreamSize/String		N NT	Stream size				3.17 KiB (85%)
+0.0.0.146	StreamSize/String1		N NT	Stream size				3 KiB
+0.0.0.147	StreamSize/String2		N NT	Stream size				3.2 KiB
+0.0.0.148	StreamSize/String3		N NT	Stream size				3.17 KiB
+0.0.0.149	StreamSize/String4		N NT	Stream size				3.168 KiB
+0.0.0.150	StreamSize/String5		N NT	Stream size				3.17 KiB (85%)
+0.0.0.151	StreamSize_Proportion		N NT	Proportion of this stream				0.85010
+0.0.0.280	File_Created_Date		N YTY	File creation date				2026-01-02 03:04:05 UTC
+0.0.0.281	File_Created_Date_Local		N YTY	File creation date (local)				2026-01-02 03:04:05
+0.0.0.282	File_Modified_Date		N NTY	File last modification date				2026-01-02 03:04:05 UTC
+0.0.0.283	File_Modified_Date_Local		N NTY	File last modification date (local)				2026-01-02 03:04:05
+0.5.0.0	Count		N NI	Count				185
+0.5.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.5.0.3	StreamKind		N NT	Kind of stream				Image
+0.5.0.4	StreamKind/String		N NT	Kind of stream				Image
+0.5.0.5	StreamKindID		N NI	Stream identifier				0
+0.5.0.21	Format		N YTY	Format				JPEG 2000
+0.5.0.22	Format/String		Y NT	Format				JPEG 2000
+0.5.0.24	Format/Url		N NT	Format/Url				http://www.morgan-multimedia.com/JPEG 2000/
+0.5.0.25	Format_Commercial		N NT	Commercial name				JPEG 2000
+0.5.0.28	Format_Profile		Y NTY	Format profile				No restrictions
+0.5.0.46	InternetMediaType		N YT	Internet media type				image/jp2
+0.5.0.58	Width	 pixel	N YIY	Width	 pixel			120
+0.5.0.59	Width/String		Y NT	Width				120 pixels
+0.5.0.64	Height	 pixel	N YIY	Height	 pixel			80
+0.5.0.65	Height/String		Y NT	Height				80 pixels
+0.5.0.88	ChromaSubsampling		Y YTY	Chroma subsampling				4:4:4
+0.5.0.91	BitDepth	 bit	N YIY	Bit depth	 bit			8
+0.5.0.92	BitDepth/String		Y NT	Bit depth				8 bits
+0.5.0.93	Compression_Mode		N YTY	Compression mode				Lossy
+0.5.0.94	Compression_Mode/String		Y NT	Compression mode				Lossy
+0.5.0.96	StreamSize	 byte	N YIY	Stream size	 byte			572
+0.5.0.97	StreamSize/String		Y NT	Stream size				572 Bytes (15%)
+0.5.0.98	StreamSize/String1		N NT	Stream size				572 Bytes
+0.5.0.99	StreamSize/String2		N NT	Stream size				572 Bytes
+0.5.0.100	StreamSize/String3		N NT	Stream size				572 Bytes
+0.5.0.101	StreamSize/String4		N NT	Stream size				572.0 Bytes
+0.5.0.102	StreamSize/String5		N NT	Stream size				572 Bytes (15%)
+0.5.0.103	StreamSize_Proportion		N NT	Proportion of this stream				0.14990
+0.5.0.138	colour_description_present		N YTY	Color description present				Yes
+0.5.0.142	colour_range		Y YTY	Color range				Full
+0.5.0.146	colour_primaries		Y YTY	Color primaries				BT.709
+0.5.0.150	transfer_characteristics		Y YTY	Transfer characteristics				sRGB/sYCC
+0.5.0.154	matrix_coefficients		Y YTY	Matrix coefficients				Identity
+0.5.0.182	ColorSpace_ICC		Y NT	ColorSpace_ICC				RGB
+0.5.0.183	colour_primaries_ICC_Description		Y NT	colour_primaries_ICC_Description				sRGB IEC61966-2.1
+0.5.0.184	Comment		Y NT	Comment				Kakadu-v5.2.1

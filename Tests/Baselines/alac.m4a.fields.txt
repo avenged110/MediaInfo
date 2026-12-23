@@ -1,0 +1,114 @@
+files: 1
+0.0.0.0	Count		N NI	Count				360
+0.0.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.0.0.3	StreamKind		N NT	Kind of stream				General
+0.0.0.4	StreamKind/String		N NT	Kind of stream				General
+0.0.0.5	StreamKindID		N NI	Stream identifier				0
+0.0.0.20	AudioCount		N NIY	Count of audio streams				1
+0.0.0.29	Audio_Format_List		N NT	Audio formats				ALAC
+0.0.0.30	Audio_Format_WithHint_List		N NT	Audio formats (with hints)				ALAC
+0.0.0.31	Audio_Codec_List		N NT	Audio codecs		Deprecated		ALAC
+0.0.0.32	Audio_Language_List		N NT	Audio languages				English
+0.0.0.33	Audio_Channels_Total		N NI	Total audio channels				2
+0.0.0.50	CompleteName		Y YT	Complete name				alac.m4a
+0.0.0.52	FileNameExtension		N NT	File name extension				alac.m4a
+0.0.0.53	FileName		N NT	File name				alac
+0.0.0.54	FileExtension		N NTY	File extension				m4a
+0.0.0.60	Format		N YTY	Format				MP4
+0.0.0.61	Format/String		Y NT	Format				MP4
+0.0.0.64	Format/Extensions		N NT	Format/Extensions usually used				mp4 m4v m4a m4b m4p m4r aax ismv isma ismt uvu 3gp 3gpp 3ga 3gpa 3g2 3gpp2 k3g cmfv cmfa cmft cmfm f4v f4p f4a f4b f4f
+0.0.0.65	Format_Commercial		N NT	Commercial name				MP4
+0.0.0.68	Format_Profile		Y YTY	Format profile				Apple audio with iTunes info
+0.0.0.74	InternetMediaType		N YT	Internet media type				audio/mp4
+0.0.0.75	CodecID		N YTY	Codec ID				M4A 
+0.0.0.76	CodecID/String		Y NT	Codec ID				M4A  (M4A /mp42/isom)
+0.0.0.79	CodecID/Url		N NT	Codec ID/Url				http://www.apple.com/itunes/
+0.0.0.82	CodecID_Compatible		N YTY	CodecID_Compatible				M4A /mp42/isom
+0.0.0.91	FileSize	 byte	N YTY	File size	 byte			138815
+0.0.0.92	FileSize/String		Y NT	File size				136 KiB
+0.0.0.93	FileSize/String1		N NT	File size				136 KiB
+0.0.0.94	FileSize/String2		N NT	File size				136 KiB
+0.0.0.95	FileSize/String3		N NT	File size				136 KiB
+0.0.0.96	FileSize/String4		N NT	File size				135.6 KiB
+0.0.0.97	Duration	 ms	N YFY	Duration	 ms			1000
+0.0.0.98	Duration/String		Y NT	Duration				1 s 0 ms
+0.0.0.99	Duration/String1		N NT	Duration				1 s 0 ms
+0.0.0.100	Duration/String2		N NT	Duration				1 s 0 ms
+0.0.0.101	Duration/String3		N NT	Duration				00:00:01.000
+0.0.0.103	Duration/String5		N NT	Duration				00:00:01.000
+0.0.0.118	OverallBitRate_Mode		N YTY	Overall bit rate mode				VBR
+0.0.0.119	OverallBitRate_Mode/String		Y NT	Overall bit rate mode				Variable
+0.0.0.120	OverallBitRate	 bps	N YFY	Overall bit rate	 b/s			1110520
+0.0.0.121	OverallBitRate/String		Y NT	Overall bit rate				1 111 kb/s
+0.0.0.144	StreamSize	 byte	N YIY	Stream size	 byte			4096
+0.0.0.145	StreamSize/String		N NT	Stream size				4.00 KiB (3%)
+0.0.0.146	StreamSize/String1		N NT	Stream size				4 KiB
+0.0.0.147	StreamSize/String2		N NT	Stream size				4.0 KiB
+0.0.0.148	StreamSize/String3		N NT	Stream size				4.00 KiB
+0.0.0.149	StreamSize/String4		N NT	Stream size				4.000 KiB
+0.0.0.150	StreamSize/String5		N NT	Stream size				4.00 KiB (3%)
+0.0.0.151	StreamSize_Proportion		N NT	Proportion of this stream				0.02951
+0.0.0.159	HeaderSize		N YIY	HeaderSize				4088
+0.0.0.160	DataSize		N YIY	DataSize				134727
+0.0.0.161	FooterSize		N YIY	FooterSize				0
+0.0.0.162	IsStreamable		N YTY	Is streamable				Yes
+0.0.0.276	Encoded_Date		Y YTY	Encoded date				2026-12-21 06:22:56 UTC
+0.0.0.277	Tagged_Date		Y YTY	Tagged date				2026-12-21 06:22:56 UTC
+0.0.0.280	File_Created_Date		N YTY	File creation date				2026-01-02 03:04:05 UTC
+0.0.0.281	File_Created_Date_Local		N YTY	File creation date (local)				2026-01-02 03:04:05
+0.0.0.282	File_Modified_Date		N NTY	File last modification date				2026-01-02 03:04:05 UTC
+0.0.0.283	File_Modified_Date_Local		N NTY	File last modification date (local)				2026-01-02 03:04:05
+0.2.0.0	Count		N NI	Count				285
+0.2.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.2.0.3	StreamKind		N NT	Kind of stream				Audio
+0.2.0.4	StreamKind/String		N NT	Kind of stream				Audio
+0.2.0.5	StreamKindID		N NI	Stream identifier				0
+0.2.0.7	StreamOrder		N YIY	Stream order				0
+0.2.0.10	ID		N YTY	ID				1
+0.2.0.11	ID/String		Y NT	ID				1
+0.2.0.18	Format		N YTY	Format				ALAC
+0.2.0.19	Format/String		Y NT	Format				ALAC
+0.2.0.22	Format_Commercial		N NT	Commercial name				ALAC
+0.2.0.48	CodecID		Y YTY	Codec ID				alac
+0.2.0.50	CodecID/Info		Y NT	Codec ID/Info				Apple Lossless Audio Codec
+0.2.0.52	CodecID/Url		N NT	Codec ID/Url				http://www.apple.com/quicktime/download/standalone.html
+0.2.0.70	Duration	 ms	N YFY	Duration	 ms			1000
+0.2.0.71	Duration/String		Y NT	Duration				1 s 0 ms
+0.2.0.72	Duration/String1		N NT	Duration				1 s 0 ms
+0.2.0.73	Duration/String2		N NT	Duration				1 s 0 ms
+0.2.0.74	Duration/String3		N NT	Duration				00:00:01.000
+0.2.0.76	Duration/String5		N NT	Duration				00:00:01.000
+0.2.0.84	Duration_LastFrame	 ms	N YFY	Duration_LastFrame	 ms			-24
+0.2.0.85	Duration_LastFrame/String		Y NT	Duration_LastFrame				-24 ms
+0.2.0.86	Duration_LastFrame/String1		N NT	Duration_LastFrame				-24 ms
+0.2.0.87	Duration_LastFrame/String2		N NT	Duration_LastFrame				-24 ms
+0.2.0.88	Duration_LastFrame/String3		N NT	Duration_LastFrame				-00:00:00.024
+0.2.0.90	Duration_LastFrame/String5		N NT	Duration_LastFrame				-00:00:00.024
+0.2.0.112	BitRate_Mode		N YTY	Bit rate mode				VBR
+0.2.0.113	BitRate_Mode/String		Y NT	Bit rate mode				Variable
+0.2.0.114	BitRate	 bps	N YFY	Bit rate	 b/s			1052492
+0.2.0.115	BitRate/String		Y NT	Bit rate				1 052 kb/s
+0.2.0.124	Channel(s)	 channel	N YIY	Channel(s)	 channel			2
+0.2.0.125	Channel(s)/String		Y NT	Channel(s)				2 channels
+0.2.0.140	SamplingRate	 Hz	N YFY	Sampling rate	 Hz			48000
+0.2.0.141	SamplingRate/String		Y NT	Sampling rate				48.0 kHz
+0.2.0.142	SamplingCount		N YIY	Samples count				48000
+0.2.0.148	FrameCount		N YIY	Frame count				12
+0.2.0.152	BitDepth	 bit	N YIY	Bit depth	 bit			24
+0.2.0.153	BitDepth/String		Y NT	Bit depth				24 bits
+0.2.0.204	StreamSize	 byte	N YIY	Stream size	 byte			134719
+0.2.0.205	StreamSize/String		Y NT	Stream size				132 KiB (97%)
+0.2.0.206	StreamSize/String1		N NT	Stream size				132 KiB
+0.2.0.207	StreamSize/String2		N NT	Stream size				132 KiB
+0.2.0.208	StreamSize/String3		N NT	Stream size				132 KiB
+0.2.0.209	StreamSize/String4		N NT	Stream size				131.6 KiB
+0.2.0.210	StreamSize/String5		N NT	Stream size				132 KiB (97%)
+0.2.0.211	StreamSize_Proportion		N NT	Proportion of this stream				0.97049
+0.2.0.265	Language		N YTY	Language				en
+0.2.0.266	Language/String		Y NT	Language				English
+0.2.0.267	Language/String1		N NT	Language				English
+0.2.0.268	Language/String2		N NT	Language				en
+0.2.0.269	Language/String3		N NT	Language				eng
+0.2.0.270	Language/String4		N NT	Language				en
+0.2.0.282	Encoded_Date		Y YTY	Encoded date				2026-12-21 06:22:56 UTC
+0.2.0.283	Tagged_Date		Y YTY	Tagged date				2026-12-21 06:22:56 UTC

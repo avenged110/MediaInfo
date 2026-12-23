@@ -1,0 +1,659 @@
+═══ Text ═══
+files: 1
+General
+Complete name                            : subtitles.ttml
+Format                                   : TTML
+Format/Info                              : Timed Text Markup Language
+File size                                : 173 Bytes
+Duration                                 : 1 s 500 ms
+Overall bit rate                         : 923 b/s
+
+Text
+Format                                   : TTML
+Format/Info                              : Timed Text Markup Language
+Duration                                 : 1 s 500 ms
+Start time                               : 1 s 0 ms
+End time                                 : 2 s 500 ms
+Compression mode                         : Lossless
+Language                                 : English
+Count of events                          : 1
+Count of lines                           : 1
+Maximum count of lines per event         : 1
+Maximum count of characters per line     : 5
+
+═══ Text complete ═══
+files: 1
+General
+Count                                    : 360
+Count of stream of this kind             : 1
+Kind of stream                           : General
+Kind of stream                           : General
+Stream identifier                        : 0
+Count of text streams                    : 1
+Text formats                             : TTML
+Text formats (with hints)                : TTML
+Text codecs                              : TTML
+Text languages                           : English
+Complete name                            : subtitles.ttml
+File name extension                      : subtitles.ttml
+File name                                : subtitles
+File extension                           : ttml
+Format                                   : TTML
+Format                                   : TTML
+Format/Info                              : Timed Text Markup Language
+Format/Url                               : https://en.wikipedia.org/wiki/Timed_Text_Markup_Language
+Format/Extensions usually used           : dfxp ttml imsc imscr
+Commercial name                          : TTML
+File size                                : 173
+File size                                : 173 Bytes
+File size                                : 173 Bytes
+File size                                : 173 Bytes
+File size                                : 173 Bytes
+File size                                : 173.0 Bytes
+Duration                                 : 1500
+Duration                                 : 1 s 500 ms
+Duration                                 : 1 s 500 ms
+Duration                                 : 1 s 500 ms
+Duration                                 : 00:00:01.500
+Duration                                 : 00:00:01.500
+Overall bit rate                         : 923
+Overall bit rate                         : 923 b/s
+Stream size                              : 173
+Stream size                              : 173 Bytes (100%)
+Stream size                              : 173 Bytes
+Stream size                              : 173 Bytes
+Stream size                              : 173 Bytes
+Stream size                              : 173.0 Bytes
+Stream size                              : 173 Bytes (100%)
+Proportion of this stream                : 1.00000
+File creation date                       : 2026-01-02 03:04:05 UTC
+File creation date (local)               : 2026-01-02 03:04:05
+File last modification date              : 2026-01-02 03:04:05 UTC
+File last modification date (local)      : 2026-01-02 03:04:05
+
+Text
+Count                                    : 305
+Count of stream of this kind             : 1
+Kind of stream                           : Text
+Kind of stream                           : Text
+Stream identifier                        : 0
+Format                                   : TTML
+Format                                   : TTML
+Format/Info                              : Timed Text Markup Language
+Format/Url                               : https://en.wikipedia.org/wiki/Timed_Text_Markup_Language
+Commercial name                          : TTML
+Duration                                 : 1500
+Duration                                 : 1 s 500 ms
+Duration                                 : 1 s 500 ms
+Duration                                 : 1 s 500 ms
+Duration                                 : 00:00:01.500
+Duration                                 : 00:00:01.500
+Start time (commands)                    : 1000
+Start time (commands)                    : 1 s 0 ms
+Start time (commands)                    : 1 s 0 ms
+Start time (commands)                    : 1 s 0 ms
+Start time (commands)                    : 00:00:01.000
+Start time (commands)                    : 00:00:01.000
+Start time                               : 1000
+Start time                               : 1 s 0 ms
+Start time                               : 1 s 0 ms
+Start time                               : 1 s 0 ms
+Start time                               : 00:00:01.000
+Start time                               : 00:00:01.000
+End time                                 : 2500
+End time                                 : 2 s 500 ms
+End time                                 : 2 s 500 ms
+End time                                 : 2 s 500 ms
+End time                                 : 00:00:02.500
+End time                                 : 00:00:02.500
+End time (commands)                      : 2500
+End time (commands)                      : 2 s 500 ms
+End time (commands)                      : 2 s 500 ms
+End time (commands)                      : 2 s 500 ms
+End time (commands)                      : 00:00:02.500
+End time (commands)                      : 00:00:02.500
+Frame rate mode                          : CFR
+Compression mode                         : Lossless
+Compression mode                         : Lossless
+Language                                 : en
+Language                                 : English
+Language                                 : English
+Language                                 : en
+Language                                 : eng
+Language                                 : en
+Count of events                          : 1
+Count of lines                           : 1
+Maximum count of lines per event         : 1
+Maximum count of characters per line     : 5
+
+═══ HTML ═══
+files: 1
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediaInfo</title>
+    <style>
+      :root { color-scheme: var(--color-scheme, light); }
+      @media (prefers-color-scheme: dark) {
+        :root { --color-scheme: dark; --border-color: blue; }
+      }
+      table { width: 100%; padding: 2px; border-spacing: 2px; border:1px solid var(--border-color, navy); margin-bottom: 18px; }
+      td.Prefix { width: 25vw; min-width: 150px; max-width: 500px; font-style: italic; }
+      h2 { margin-top: 0px; }
+      .cover-image {
+        height: 100px;
+        width: auto;
+        cursor: pointer;
+      }
+      .overlay-sheet {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+        cursor: pointer;
+      }
+      .overlay-image {
+        max-width: 90vw;
+        max-height: 90vh;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <td colspan="2"><h2>General</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Complete name :</td>
+        <td>subtitles.ttml</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>TTML</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format/Info :</td>
+        <td>Timed Text Markup Language</td>
+      </tr>
+      <tr>
+        <td class="Prefix">File size :</td>
+        <td>173 Bytes</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>1 s 500 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate :</td>
+        <td>923 b/s</td>
+      </tr>
+    </table>
+    <table>
+      <tr>
+        <td colspan="2"><h2>Text</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>TTML</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format/Info :</td>
+        <td>Timed Text Markup Language</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>1 s 500 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Start time :</td>
+        <td>1 s 0 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">End time :</td>
+        <td>2 s 500 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Compression mode :</td>
+        <td>Lossless</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Language :</td>
+        <td>English</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Count of events :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Count of lines :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Maximum count of lines per event :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Maximum count of characters per line :</td>
+        <td>5</td>
+      </tr>
+    </table>
+    <div id="overlaySheet" class="overlay-sheet">
+      <img id="overlayImg" class="overlay-image" alt="Cover image" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+    </div>
+    <script>
+      document.addEventListener('click', function(event) {
+        const target = event.target;
+        const overlaySheet = document.getElementById('overlaySheet');
+        const overlayImg = document.getElementById('overlayImg');
+        if (target.classList.contains('cover-image')) {
+          overlayImg.src = target.src;
+          overlaySheet.style.display = 'flex';
+        }
+        else {
+          overlaySheet.style.display = 'none';
+        }
+      });
+    </script>
+  </body>
+</html>
+
+═══ Summary ═══
+files: 1
+TTML: 173 Bytes, 1 s 500 msEnglish, TTML
+
+═══ XML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="subtitles.ttml">
+<track type="General">
+<TextCount>1</TextCount>
+<FileExtension>ttml</FileExtension>
+<Format>TTML</Format>
+<FileSize>173</FileSize>
+<Duration>1.500</Duration>
+<OverallBitRate>923</OverallBitRate>
+<StreamSize>173</StreamSize>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Text">
+<Format>TTML</Format>
+<Duration>1.500</Duration>
+<Duration_Start_Command>1.000</Duration_Start_Command>
+<Duration_Start>1.000</Duration_Start>
+<Duration_End>2.500</Duration_End>
+<Duration_End_Command>2.500</Duration_End_Command>
+<FrameRate_Mode>CFR</FrameRate_Mode>
+<Compression_Mode>Lossless</Compression_Mode>
+<Language>en</Language>
+<Events_Total>1</Events_Total>
+<Lines_Count>1</Lines_Count>
+<Lines_MaxCountPerEvent>1</Lines_MaxCountPerEvent>
+<Lines_MaxCharacterCount>5</Lines_MaxCharacterCount>
+</track>
+</media>
+</MediaInfo>
+
+═══ MIXML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="subtitles.ttml">
+<track type="General">
+<TextCount>1</TextCount>
+<FileExtension>ttml</FileExtension>
+<Format>TTML</Format>
+<FileSize>173</FileSize>
+<Duration>1.500</Duration>
+<OverallBitRate>923</OverallBitRate>
+<StreamSize>173</StreamSize>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Text">
+<Format>TTML</Format>
+<Duration>1.500</Duration>
+<Duration_Start_Command>1.000</Duration_Start_Command>
+<Duration_Start>1.000</Duration_Start>
+<Duration_End>2.500</Duration_End>
+<Duration_End_Command>2.500</Duration_End_Command>
+<FrameRate_Mode>CFR</FrameRate_Mode>
+<Compression_Mode>Lossless</Compression_Mode>
+<Language>en</Language>
+<Events_Total>1</Events_Total>
+<Lines_Count>1</Lines_Count>
+<Lines_MaxCountPerEvent>1</Lines_MaxCountPerEvent>
+<Lines_MaxCharacterCount>5</Lines_MaxCharacterCount>
+</track>
+</media>
+</MediaInfo>
+
+═══ JSON ═══
+files: 1
+{
+"creatingLibrary":{"name":"MediaInfoLib","version":"@VERSION","url":"https://mediaarea.net/MediaInfo"},
+"media":{"@ref":"subtitles.ttml","track":[{"@type":"General","TextCount":"1",
+"FileExtension":"ttml",
+"Format":"TTML",
+"FileSize":"173",
+"Duration":"1.500",
+"OverallBitRate":"923",
+"StreamSize":"173",
+"File_Created_Date":"2026-01-02 03:04:05 UTC",
+"File_Created_Date_Local":"2026-01-02 03:04:05",
+"File_Modified_Date":"2026-01-02 03:04:05 UTC",
+"File_Modified_Date_Local":"2026-01-02 03:04:05"},{"@type":"Text","Format":"TTML",
+"Duration":"1.500",
+"Duration_Start_Command":"1.000",
+"Duration_Start":"1.000",
+"Duration_End":"2.500",
+"Duration_End_Command":"2.500",
+"FrameRate_Mode":"CFR",
+"Compression_Mode":"Lossless",
+"Language":"en",
+"Events_Total":"1",
+"Lines_Count":"1",
+"Lines_MaxCountPerEvent":"1",
+"Lines_MaxCharacterCount":"5"}]}
+}
+
+═══ CSV ═══
+files: 1
+General
+Complete name,subtitles.ttml
+Format,TTML
+Format/Info,Timed Text Markup Language
+File size,173 Bytes
+Duration,1 s 500 ms
+Overall bit rate,923 b/s
+
+Text
+Format,TTML
+Format/Info,Timed Text Markup Language
+Duration,1 s 500 ms
+Start time,1 s 0 ms
+End time,2 s 500 ms
+Compression mode,Lossless
+Language,English
+Count of events,1
+Count of lines,1
+Maximum count of lines per event,1
+Maximum count of characters per line,5
+
+═══ EBUCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<ebucore:ebuCoreMain xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ebucore="urn:ebu:metadata-schema:ebucore" xmlns:xalan="http://xml.apache.org/xalan" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:ebu:metadata-schema:ebucore https://www.ebu.ch/metadata/schemas/EBUCore/20171009/ebucore.xsd" version="1.8" writingLibraryName="MediaInfoLib" writingLibraryVersion="@VERSION" dateLastModified="@TIME" timeLastModified="@TIME">
+	<ebucore:coreMetadata>
+		<ebucore:format>
+			<ebucore:containerFormat containerFormatName="TTML">
+				<ebucore:containerEncoding formatLabel="TTML" />
+			</ebucore:containerFormat>
+			<ebucore:dataFormat dataFormatName="TTML">
+				<ebucore:captioningFormat captioningFormatName="TTML" language="en" />
+			</ebucore:dataFormat>
+			<ebucore:duration>
+				<ebucore:normalPlayTime>PT1.500S</ebucore:normalPlayTime>
+			</ebucore:duration>
+			<ebucore:fileSize>173</ebucore:fileSize>
+			<ebucore:fileName>subtitles.ttml</ebucore:fileName>
+			<ebucore:locator>subtitles.ttml</ebucore:locator>
+			<ebucore:technicalAttributeInteger typeLabel="OverallBitRate" unit="bps">923</ebucore:technicalAttributeInteger>
+		</ebucore:format>
+	</ebucore:coreMetadata>
+</ebucore:ebuCoreMain>
+
+═══ EBUCore JSON ═══
+files: 1
+{
+	"ebucore:ebuCoreMain": {
+		"@version": "1.8",
+		"@writingLibraryName": "MediaInfoLib",
+		"@writingLibraryVersion": "@VERSION",
+		"@dateLastModified": "@TIME",
+		"@timeLastModified": "@TIME",
+		"ebucore:coreMetadata": [
+			{
+				"ebucore:format": [
+					{
+						"ebucore:containerFormat": [
+							{
+								"@containerFormatName": "TTML",
+								"ebucore:containerEncoding": [
+									{
+										"@formatLabel": "TTML"
+									}
+								]
+							}
+						],
+						"ebucore:dataFormat": [
+							{
+								"@dataFormatName": "TTML",
+								"ebucore:captioningFormat": [
+									{
+										"@captioningFormatName": "TTML",
+										"@language": "en"
+									}
+								]
+							}
+						],
+						"ebucore:duration": [
+							{
+								"ebucore:normalPlayTime": [
+									{
+										"#value": "PT1.500S"
+									}
+								]
+							}
+						],
+						"ebucore:fileSize": [
+							{
+								"#value": "173"
+							}
+						],
+						"ebucore:fileName": [
+							{
+								"#value": "subtitles.ttml"
+							}
+						],
+						"ebucore:locator": [
+							{
+								"#value": "subtitles.ttml"
+							}
+						],
+						"ebucore:technicalAttributeInteger": [
+							{
+								"@typeLabel": "OverallBitRate",
+								"@unit": "bps",
+								"#value": "923"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}
+
+═══ FIMS ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated by MediaInfoLib - v@VERSION -->
+<!-- Based on EBUCore -->
+<!-- Preliminary version (not for production) -->
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<bms:bmContent xmlns:desc="http://description.fims.tv" xmlns:tim="http://baseTime.fims.tv"
+    xmlns:bms="http://base.fims.tv" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://base.fims.tv https://mediaarea.net/temp/baseMediaService-V1_3_0.xsd">
+	<bms:resourceID/>
+	<bms:bmContentFormats>
+		<bms:bmContentFormat>
+			<bms:resourceID/>
+			<bms:resourceCreationDate>Z</bms:resourceCreationDate>
+			<bms:bmEssenceLocators>
+				<bms:bmEssenceLocator xsi:type="bms:EssencePlaceholderLocatorType">
+					<bms:resourceID/>
+					<bms:locatorInfo>subtitles.ttml</bms:locatorInfo>
+				</bms:bmEssenceLocator>
+			</bms:bmEssenceLocators>
+			<bms:formatCollection>
+				<!-- (Not implemented)
+				<ebucore:dataFormat dataFormatName="TTML">
+					<ebucore:captioningFormat captioningFormatName="TTML" language="en"/>
+				</ebucore:dataFormat>
+				-->
+				<bms:containerFormat>
+					<bms:resourceID/>
+					<bms:containerFormat formatLabel="TTML"/>
+				</bms:containerFormat>
+			</bms:formatCollection>
+			<bms:duration>
+				<tim:normalPlayTime>PT1.500S</tim:normalPlayTime>
+			</bms:duration>
+			<bms:packageSize>173</bms:packageSize>
+		</bms:bmContentFormat>
+	</bms:bmContentFormats>
+	<bms:descriptions>
+		<bms:description>
+			<bms:resourceID/>
+			<desc:bmContentDescription>
+			</desc:bmContentDescription>
+		</bms:description>
+	</bms:descriptions>
+</bms:bmContent>
+
+═══ MPEG-7 ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mpeg7:Mpeg7 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mpeg:mpeg7:schema:2004" xmlns:mpeg7="urn:mpeg:mpeg7:schema:2004" xsi:schemaLocation="urn:mpeg:mpeg7:schema:2004 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-7_schema_files/mpeg7-v2.xsd">
+	<mpeg7:DescriptionMetadata>
+		<mpeg7:PrivateIdentifier>subtitles.ttml</mpeg7:PrivateIdentifier>
+		<mpeg7:CreationTime>@TIME</mpeg7:CreationTime>
+		<mpeg7:Instrument>
+			<mpeg7:Tool>
+				<mpeg7:Name>MediaInfoLib - v@VERSION</mpeg7:Name>
+			</mpeg7:Tool>
+		</mpeg7:Instrument>
+	</mpeg7:DescriptionMetadata>
+	<mpeg7:Description xsi:type="ContentEntityType">
+		<mpeg7:MultimediaContent xsi:type="AudioVisualType">
+			<mpeg7:AudioVisual>
+				<mpeg7:MediaInformation>
+					<mpeg7:MediaProfile>
+						<mpeg7:MediaFormat>
+							<mpeg7:Content href="urn:x-mpeg7-mediainfo:cs:ContentCS:2009:50">
+								<mpeg7:Name xml:lang="en">Text</mpeg7:Name>
+							</mpeg7:Content>
+							<mpeg7:FileFormat href="urn:x-mpeg7-mediainfo:cs:FileFormatCS:2009:60">
+								<mpeg7:Name xml:lang="en">ttml</mpeg7:Name>
+							</mpeg7:FileFormat>
+							<mpeg7:FileSize>173</mpeg7:FileSize>
+							<mpeg7:BitRate variable="false">923</mpeg7:BitRate>
+							<!-- No Textual track in strict MPEG-7
+							<mpeg7:TextualCoding>
+								<mpeg7:Format href="urn:x-mpeg7-mediainfo:cs:TextualCodingFormatCS:2009:55">
+									<mpeg7:Name xml:lang="en">TTML</mpeg7:Name>
+								</mpeg7:Format>
+								<mpeg7:Frame />
+								<mpeg7:language>en</mpeg7:language>
+								<mpeg7:TotalNumOfSamples>1</mpeg7:TotalNumOfSamples>
+							</mpeg7:TextualCoding>
+							-->
+						</mpeg7:MediaFormat>
+					</mpeg7:MediaProfile>
+				</mpeg7:MediaInformation>
+				<mpeg7:CreationInformation>
+					<mpeg7:Classification>
+						<mpeg7:CaptionLanguage>en</mpeg7:CaptionLanguage>
+					</mpeg7:Classification>
+				</mpeg7:CreationInformation>
+				<mpeg7:MediaTime>
+					<mpeg7:MediaTimePoint>T00:00:00</mpeg7:MediaTimePoint>
+					<mpeg7:MediaDuration>PT0H0M1S500N1000F</mpeg7:MediaDuration>
+				</mpeg7:MediaTime>
+			</mpeg7:AudioVisual>
+		</mpeg7:MultimediaContent>
+	</mpeg7:Description>
+</mpeg7:Mpeg7>
+
+═══ PBCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<pbcoreInstantiationDocument xsi:schemaLocation="http://www.pbcore.org/PBCore/PBCoreNamespace.html https://raw.githubusercontent.com/WGBH/PBCore_2.1/master/pbcore-2.1.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.pbcore.org/PBCore/PBCoreNamespace.html">
+	<instantiationIdentifier source="File Name">subtitles.ttml</instantiationIdentifier>
+	<instantiationDate dateType="file modification">2026-01-02T03:04:05Z</instantiationDate>
+	<instantiationDigital>application/x-ttml</instantiationDigital>
+	<instantiationStandard>TTML</instantiationStandard>
+	<instantiationLocation>subtitles.ttml</instantiationLocation>
+	<instantiationMediaType>Text</instantiationMediaType>
+	<instantiationFileSize unitsOfMeasure="byte">173</instantiationFileSize>
+	<instantiationDuration>00:00:01.500</instantiationDuration>
+	<instantiationDataRate unitsOfMeasure="bit/second">923</instantiationDataRate>
+	<instantiationTracks>1</instantiationTracks>
+	<instantiationEssenceTrack>
+		<essenceTrackType>Text</essenceTrackType>
+		<essenceTrackIdentifier source="StreamKindID (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackEncoding annotation="compression_mode:Lossless">TTML</essenceTrackEncoding>
+		<essenceTrackDuration>00:00:01.500</essenceTrackDuration>
+		<essenceTrackLanguage>eng</essenceTrackLanguage>
+		<essenceTrackAnnotation annotationType="Duration_Start_Command">1000</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Duration_Start">1000</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Duration_End">2500</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Duration_End_Command">2500</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Events_Total">1</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Lines_Count">1</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Lines_MaxCountPerEvent">1</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Lines_MaxCharacterCount">5</essenceTrackAnnotation>
+	</instantiationEssenceTrack>
+	<instantiationAnnotation annotationType="Format/Info">Timed Text Markup Language</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date">2026-01-02 03:04:05 UTC</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date_Local">2026-01-02 03:04:05</instantiationAnnotation>
+</pbcoreInstantiationDocument>
+
+═══ NISO ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mix:mix xmlns:mix="http://www.loc.gov/mix/v20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/mix/v20 http://www.loc.gov/standards/mix/mix20/mix20.xsd" />
+
+═══ revtmd ═══
+files: 1
+reVTMD is disabled due to its non-free licensing.
+
+═══ Graph ═══
+files: 1
+graph {
+    color="#1565c0"
+    fontcolor="#1565c0"
+    labelloc=t
+    label=<<b>subtitles.ttml</b>>
+    message [shape=plaintext, fontcolor="#1565c0", label=<<b>Graphs are currently available for AC-4, MPEG-H, Dolby ED2, IAB and ADM formats.</b>>]
+}
+

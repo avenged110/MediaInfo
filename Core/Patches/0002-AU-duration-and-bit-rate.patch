@@ -1,0 +1,67 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: avenged110 <patches@localhost>
+Date: Mon, 21 Dec 2026 01:36:41 -0800
+Subject: [PATCH 2/2] AU: duration and bit rate wrong unless 8-bit mono
+
+The duration was the count of bytes divided by the sampling rate. It ignored the count of channels and the
+size of a sample, so 1 second of stereo mu-law was shown as 2 seconds with half of the bit rate. Nothing is
+shown when the size of a sample is not known, instead of a wrong duration.
+
+Samples: ulaw.au, pcm.au
+---
+ .../Source/MediaInfo/Audio/File_Au.cpp        | 35 +++++++++++++++++--
+ 1 file changed, 33 insertions(+), 2 deletions(-)
+
+diff --git a/MediaInfoLib/Source/MediaInfo/Audio/File_Au.cpp b/MediaInfoLib/Source/MediaInfo/Audio/File_Au.cpp
+index baa0c95..e9a995e 100644
+--- a/MediaInfoLib/Source/MediaInfo/Audio/File_Au.cpp
++++ b/MediaInfoLib/Source/MediaInfo/Audio/File_Au.cpp
+@@ -100,6 +100,33 @@ const char* Au_sample_format(int32u sample_format)
+     }
+ }
+ 
++//---------------------------------------------------------------------------
++// Bits of 1 sample of 1 channel, 0 if unknown or not constant
++int8u Au_BitsPerSample(int32u sample_format)
++{
++    switch (sample_format)
++    {
++        case  1 : return  8;
++        case  2 : return  8;
++        case  3 : return 16;
++        case  4 : return 24;
++        case  5 : return 32;
++        case  6 : return 32;
++        case  7 : return 64;
++        case 11 : return  8;
++        case 12 : return 16;
++        case 13 : return 24;
++        case 14 : return 32;
++        case 18 : return 16;
++        case 23 : return  4;
++        case 24 : return  4;
++        case 25 : return  3;
++        case 26 : return  5;
++        case 27 : return  8;
++        default : return  0;
++    }
++}
++
+ //***************************************************************************
+ // Static stuff
+ //***************************************************************************
+@@ -153,8 +180,12 @@ void File_Au::FileHeader_Parse()
+         Fill(Stream_Audio, 0, Audio_SamplingRate, sample_rate);
+         if (File_Size!=(int64u)-1)
+             data_size=(int32u)File_Size-data_start; //Priority for File size
+-        if (sample_rate && data_size!=0 && data_size!=0xFFFFFFFF)
+-            Fill(Stream_Audio, 0, Audio_Duration, ((int64u)data_size)*1000/sample_rate);
++        const int64u BitRate=((int64u)sample_rate)*channels*Au_BitsPerSample(sample_format);
++        if (BitRate && channels<=0xFFFF && data_size!=0 && data_size!=0xFFFFFFFF)
++        {
++            Fill(Stream_Audio, 0, Audio_Duration, ((int64u)data_size)*8*1000/BitRate);
++            Fill(Stream_Audio, 0, Audio_BitRate, BitRate);
++        }
+         if (File_Size!=(int64u)-1)
+             Fill(Stream_Audio, 0, Audio_StreamSize, File_Size-Element_Offset);
+         else

@@ -1,0 +1,144 @@
+files: 1
+0.0.0.0	Count		N NI	Count				360
+0.0.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.0.0.3	StreamKind		N NT	Kind of stream				General
+0.0.0.4	StreamKind/String		N NT	Kind of stream				General
+0.0.0.5	StreamKindID		N NI	Stream identifier				0
+0.0.0.19	VideoCount		N NIY	Count of video streams				1
+0.0.0.20	AudioCount		N NIY	Count of audio streams				1
+0.0.0.25	Video_Format_List		N NT	Video formats				JPEG
+0.0.0.26	Video_Format_WithHint_List		N NT	Video formats (with hints)				JPEG
+0.0.0.27	Video_Codec_List		N NT	Codecs Video		Deprecated		JPEG
+0.0.0.29	Audio_Format_List		N NT	Audio formats				PCM
+0.0.0.30	Audio_Format_WithHint_List		N NT	Audio formats (with hints)				PCM
+0.0.0.31	Audio_Codec_List		N NT	Audio codecs		Deprecated		PCM
+0.0.0.33	Audio_Channels_Total		N NI	Total audio channels				2
+0.0.0.50	CompleteName		Y YT	Complete name				mjpeg.avi
+0.0.0.52	FileNameExtension		N NT	File name extension				mjpeg.avi
+0.0.0.53	FileName		N NT	File name				mjpeg
+0.0.0.54	FileExtension		N NTY	File extension				avi
+0.0.0.60	Format		N YTY	Format				AVI
+0.0.0.61	Format/String		Y NT	Format				AVI
+0.0.0.62	Format/Info		Y NT	Format/Info				Audio Video Interleave
+0.0.0.64	Format/Extensions		N NT	Format/Extensions usually used				avi
+0.0.0.65	Format_Commercial		N NT	Commercial name				AVI
+0.0.0.71	Format_Settings		Y YTY	Format settings				BitmapInfoHeader / PcmWaveformat
+0.0.0.74	InternetMediaType		N YT	Internet media type				video/vnd.avi
+0.0.0.91	FileSize	 byte	N YTY	File size	 byte			51394
+0.0.0.92	FileSize/String		Y NT	File size				50.2 KiB
+0.0.0.93	FileSize/String1		N NT	File size				50 KiB
+0.0.0.94	FileSize/String2		N NT	File size				50 KiB
+0.0.0.95	FileSize/String3		N NT	File size				50.2 KiB
+0.0.0.96	FileSize/String4		N NT	File size				50.19 KiB
+0.0.0.97	Duration	 ms	N YFY	Duration	 ms			200
+0.0.0.98	Duration/String		Y NT	Duration				200 ms
+0.0.0.99	Duration/String1		N NT	Duration				200 ms
+0.0.0.100	Duration/String2		N NT	Duration				200 ms
+0.0.0.101	Duration/String3		N NT	Duration				00:00:00.200
+0.0.0.102	Duration/String4		N NT	Duration				00:00:00:05
+0.0.0.103	Duration/String5		N NT	Duration				00:00:00.200 (00:00:00:05)
+0.0.0.120	OverallBitRate	 bps	N YFY	Overall bit rate	 b/s			2055760
+0.0.0.121	OverallBitRate/String		Y NT	Overall bit rate				2 056 kb/s
+0.0.0.128	FrameRate	 fps	N YFY	Frame rate	 fps			25.000
+0.0.0.129	FrameRate/String		Y NT	Frame rate				25.000 FPS
+0.0.0.132	FrameCount		N YIY	Frame count				5
+0.0.0.280	File_Created_Date		N YTY	File creation date				2026-01-02 03:04:05 UTC
+0.0.0.281	File_Created_Date_Local		N YTY	File creation date (local)				2026-01-02 03:04:05
+0.0.0.282	File_Modified_Date		N NTY	File last modification date				2026-01-02 03:04:05 UTC
+0.0.0.283	File_Modified_Date_Local		N NTY	File last modification date (local)				2026-01-02 03:04:05
+0.1.0.0	Count		N NI	Count				399
+0.1.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.1.0.3	StreamKind		N NT	Kind of stream				Video
+0.1.0.4	StreamKind/String		N NT	Kind of stream				Video
+0.1.0.5	StreamKindID		N NI	Stream identifier				0
+0.1.0.7	StreamOrder		N YIY	Stream order				0
+0.1.0.10	ID		N YTY	ID				0
+0.1.0.11	ID/String		Y NT	ID				0
+0.1.0.18	Format		N YTY	Format				JPEG
+0.1.0.19	Format/String		Y NT	Format				JPEG
+0.1.0.22	Format_Commercial		N NT	Commercial name				JPEG
+0.1.0.65	InternetMediaType		N YT	Internet media type				video/JPEG
+0.1.0.67	CodecID		Y YTY	Codec ID				MJPG
+0.1.0.91	Duration	 ms	N YFY	Duration	 ms			200
+0.1.0.92	Duration/String		Y NT	Duration				200 ms
+0.1.0.93	Duration/String1		N NT	Duration				200 ms
+0.1.0.94	Duration/String2		N NT	Duration				200 ms
+0.1.0.95	Duration/String3		N NT	Duration				00:00:00.200
+0.1.0.96	Duration/String4		N NT	Duration				00:00:00:05
+0.1.0.97	Duration/String5		N NT	Duration				00:00:00.200 (00:00:00:05)
+0.1.0.145	Width	 pixel	N YIY	Width	 pixel			320
+0.1.0.146	Width/String		Y NT	Width				320 pixels
+0.1.0.153	Height	 pixel	N YIY	Height	 pixel			240
+0.1.0.154	Height/String		Y NT	Height				240 pixels
+0.1.0.163	Sampled_Width		N YIY	Sampled width				320
+0.1.0.164	Sampled_Height		N YIY	Sampled height				240
+0.1.0.165	PixelAspectRatio		N YFY	Pixel aspect ratio				1.000
+0.1.0.171	DisplayAspectRatio		N YFY	Display aspect ratio				1.333
+0.1.0.172	DisplayAspectRatio/String		Y NT	Display aspect ratio				4:3
+0.1.0.193	FrameRate	 fps	N YFY	Frame rate	 fps			25.000
+0.1.0.194	FrameRate/String		Y NT	Frame rate				25.000 FPS
+0.1.0.195	FrameRate_Num		N NIY	Frame rate numerator				25
+0.1.0.196	FrameRate_Den		N NIY	Frame rate denominator				1
+0.1.0.209	FrameCount		N YIY	Frame count				5
+0.1.0.215	ColorSpace		Y YTY	Color space				YUV
+0.1.0.216	ChromaSubsampling		N YTY	Chroma subsampling				4:2:0
+0.1.0.217	ChromaSubsampling/String		Y NT	Chroma subsampling				4:2:0
+0.1.0.219	BitDepth	 bit	N YIY	Bit depth	 bit			8
+0.1.0.220	BitDepth/String		Y NT	Bit depth				8 bits
+0.1.0.237	Compression_Mode		N YTY	Compression mode				Lossy
+0.1.0.238	Compression_Mode/String		Y NT	Compression mode				Lossy
+0.1.0.241	Delay	 ms	N YFY	Delay	 ms			0
+0.1.0.245	Delay/String3		N NT	Delay				00:00:00.000
+0.1.0.246	Delay/String4		N NT	Delay				00:00:00:00
+0.1.0.247	Delay/String5		N NT	Delay				00:00:00.000 (00:00:00:00)
+0.2.0.0	Count		N NI	Count				285
+0.2.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.2.0.3	StreamKind		N NT	Kind of stream				Audio
+0.2.0.4	StreamKind/String		N NT	Kind of stream				Audio
+0.2.0.5	StreamKindID		N NI	Stream identifier				0
+0.2.0.7	StreamOrder		N YIY	Stream order				1
+0.2.0.10	ID		N YTY	ID				1
+0.2.0.11	ID/String		Y NT	ID				1
+0.2.0.18	Format		N YTY	Format				PCM
+0.2.0.19	Format/String		Y NT	Format				PCM
+0.2.0.22	Format_Commercial		N NT	Commercial name				PCM
+0.2.0.28	Format_Settings		Y NT	Format settings				Little / Signed
+0.2.0.38	Format_Settings_Endianness		N YTY	Format settings, Endianness				Little
+0.2.0.39	Format_Settings_Sign		N YTY	Format settings, Sign				Signed
+0.2.0.48	CodecID		Y YTY	Codec ID				1
+0.2.0.52	CodecID/Url		N NT	Codec ID/Url				http://www.microsoft.com/windows/
+0.2.0.70	Duration	 ms	N YFY	Duration	 ms			200
+0.2.0.71	Duration/String		Y NT	Duration				200 ms
+0.2.0.72	Duration/String1		N NT	Duration				200 ms
+0.2.0.73	Duration/String2		N NT	Duration				200 ms
+0.2.0.74	Duration/String3		N NT	Duration				00:00:00.200
+0.2.0.76	Duration/String5		N NT	Duration				00:00:00.200
+0.2.0.112	BitRate_Mode		N YTY	Bit rate mode				CBR
+0.2.0.113	BitRate_Mode/String		Y NT	Bit rate mode				Constant
+0.2.0.114	BitRate	 bps	N YFY	Bit rate	 b/s			1411200
+0.2.0.115	BitRate/String		Y NT	Bit rate				1 411.2 kb/s
+0.2.0.124	Channel(s)	 channel	N YIY	Channel(s)	 channel			2
+0.2.0.125	Channel(s)/String		Y NT	Channel(s)				2 channels
+0.2.0.140	SamplingRate	 Hz	N YFY	Sampling rate	 Hz			44100
+0.2.0.141	SamplingRate/String		Y NT	Sampling rate				44.1 kHz
+0.2.0.142	SamplingCount		N YIY	Samples count				8820
+0.2.0.152	BitDepth	 bit	N YIY	Bit depth	 bit			16
+0.2.0.153	BitDepth/String		Y NT	Bit depth				16 bits
+0.2.0.161	Delay	 ms	N YFY	Delay	 ms			0
+0.2.0.165	Delay/String3		N NT	Delay				00:00:00.000
+0.2.0.167	Delay/String5		N NT	Delay				00:00:00.000
+0.2.0.170	Delay_Source		N NTY	Delay, origin				Stream
+0.2.0.171	Delay_Source/String		N NT	Delay, origin				Raw stream
+0.2.0.182	Video_Delay	 ms	N NFY	Delay relative to video	 ms			0
+0.2.0.186	Video_Delay/String3		N NT	Delay relative to video				00:00:00.000
+0.2.0.188	Video_Delay/String5		N NT	Delay relative to video				00:00:00.000
+0.2.0.204	StreamSize	 byte	N YIY	Stream size	 byte			35280
+0.2.0.205	StreamSize/String		Y NT	Stream size				34.5 KiB (69%)
+0.2.0.206	StreamSize/String1		N NT	Stream size				34 KiB
+0.2.0.207	StreamSize/String2		N NT	Stream size				34 KiB
+0.2.0.208	StreamSize/String3		N NT	Stream size				34.5 KiB
+0.2.0.209	StreamSize/String4		N NT	Stream size				34.45 KiB
+0.2.0.210	StreamSize/String5		N NT	Stream size				34.5 KiB (69%)
+0.2.0.211	StreamSize_Proportion		N NT	Proportion of this stream				0.68646
+0.2.0.243	Alignment		N YTY	Alignment				Aligned
+0.2.0.244	Alignment/String		Y NT	Alignment				Aligned on interleaves

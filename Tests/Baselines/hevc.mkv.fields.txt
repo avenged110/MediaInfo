@@ -1,0 +1,147 @@
+files: 1
+0.0.0.0	Count		N NI	Count				360
+0.0.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.0.0.3	StreamKind		N NT	Kind of stream				General
+0.0.0.4	StreamKind/String		N NT	Kind of stream				General
+0.0.0.5	StreamKindID		N NI	Stream identifier				0
+0.0.0.14	UniqueID		N YTY	Unique ID				5233100606242806050955395731361295
+0.0.0.15	UniqueID/String		Y NT	Unique ID				5233100606242806050955395731361295 (0x102030405060708090A0B0C0D0E0F)
+0.0.0.19	VideoCount		N NIY	Count of video streams				1
+0.0.0.25	Video_Format_List		N NT	Video formats				HEVC
+0.0.0.26	Video_Format_WithHint_List		N NT	Video formats (with hints)				HEVC
+0.0.0.27	Video_Codec_List		N NT	Codecs Video		Deprecated		HEVC
+0.0.0.28	Video_Language_List		N NT	Video languages				English
+0.0.0.50	CompleteName		Y YT	Complete name				hevc.mkv
+0.0.0.52	FileNameExtension		N NT	File name extension				hevc.mkv
+0.0.0.53	FileName		N NT	File name				hevc
+0.0.0.54	FileExtension		N NTY	File extension				mkv
+0.0.0.60	Format		N YTY	Format				Matroska
+0.0.0.61	Format/String		Y NT	Format				Matroska
+0.0.0.63	Format/Url		N NT	Format/Url				https://matroska.org/downloads/windows.html
+0.0.0.64	Format/Extensions		N NT	Format/Extensions usually used				mkv mk3d mka mks
+0.0.0.65	Format_Commercial		N NT	Commercial name				Matroska
+0.0.0.67	Format_Version		Y YTY	Format version				Version 4
+0.0.0.91	FileSize	 byte	N YTY	File size	 byte			8174
+0.0.0.92	FileSize/String		Y NT	File size				7.98 KiB
+0.0.0.93	FileSize/String1		N NT	File size				8 KiB
+0.0.0.94	FileSize/String2		N NT	File size				8.0 KiB
+0.0.0.95	FileSize/String3		N NT	File size				7.98 KiB
+0.0.0.96	FileSize/String4		N NT	File size				7.982 KiB
+0.0.0.97	Duration	 ms	N YFY	Duration	 ms			2000
+0.0.0.98	Duration/String		Y NT	Duration				2 s 0 ms
+0.0.0.99	Duration/String1		N NT	Duration				2 s 0 ms
+0.0.0.100	Duration/String2		N NT	Duration				2 s 0 ms
+0.0.0.101	Duration/String3		N NT	Duration				00:00:02.000
+0.0.0.102	Duration/String4		N NT	Duration				00:00:02:00
+0.0.0.103	Duration/String5		N NT	Duration				00:00:02.000 (00:00:02:00)
+0.0.0.120	OverallBitRate	 bps	N YFY	Overall bit rate	 b/s			32696
+0.0.0.121	OverallBitRate/String		Y NT	Overall bit rate				32.7 kb/s
+0.0.0.128	FrameRate	 fps	N YFY	Frame rate	 fps			25.000
+0.0.0.129	FrameRate/String		Y NT	Frame rate				25.000 FPS
+0.0.0.132	FrameCount		N YIY	Frame count				50
+0.0.0.144	StreamSize	 byte	N YIY	Stream size	 byte			163
+0.0.0.145	StreamSize/String		N NT	Stream size				163 Bytes (2%)
+0.0.0.146	StreamSize/String1		N NT	Stream size				163 Bytes
+0.0.0.147	StreamSize/String2		N NT	Stream size				163 Bytes
+0.0.0.148	StreamSize/String3		N NT	Stream size				163 Bytes
+0.0.0.149	StreamSize/String4		N NT	Stream size				163.0 Bytes
+0.0.0.150	StreamSize/String5		N NT	Stream size				163 Bytes (2%)
+0.0.0.151	StreamSize_Proportion		N NT	Proportion of this stream				0.01994
+0.0.0.162	IsStreamable		N YTY	Is streamable				Yes
+0.0.0.280	File_Created_Date		N YTY	File creation date				2026-01-02 03:04:05 UTC
+0.0.0.281	File_Created_Date_Local		N YTY	File creation date (local)				2026-01-02 03:04:05
+0.0.0.282	File_Modified_Date		N NTY	File last modification date				2026-01-02 03:04:05 UTC
+0.0.0.283	File_Modified_Date_Local		N NTY	File last modification date (local)				2026-01-02 03:04:05
+0.0.0.287	Encoded_Application		N YTY	Writing application				make-samples 1.0
+0.0.0.288	Encoded_Application/String		Y NT	Writing application				make-samples 1.0
+0.0.0.290	Encoded_Application_Name		N YTY	Writing application name				make-samples
+0.0.0.291	Encoded_Application_Version		N YTY	Writing application version				1.0
+0.0.0.293	Encoded_Library		N YTY	Writing library				make-samples
+0.0.0.294	Encoded_Library/String		Y NT	Writing library				make-samples
+0.1.0.0	Count		N NI	Count				401
+0.1.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.1.0.3	StreamKind		N NT	Kind of stream				Video
+0.1.0.4	StreamKind/String		N NT	Kind of stream				Video
+0.1.0.5	StreamKindID		N NI	Stream identifier				0
+0.1.0.7	StreamOrder		N YIY	Stream order				0
+0.1.0.10	ID		N YTY	ID				1
+0.1.0.11	ID/String		Y NT	ID				1
+0.1.0.14	UniqueID		N YTY	Unique ID				1001
+0.1.0.18	Format		N YTY	Format				HEVC
+0.1.0.19	Format/String		Y NT	Format				HEVC
+0.1.0.20	Format/Info		Y NT	Format/Info				High Efficiency Video Coding
+0.1.0.21	Format/Url		N NT	Format/Url				http://www.itu.int
+0.1.0.22	Format_Commercial		N NT	Commercial name				HEVC
+0.1.0.25	Format_Profile		Y YTY	Format profile				Main@L4@Main
+0.1.0.65	InternetMediaType		N YT	Internet media type				video/H265
+0.1.0.67	CodecID		Y YTY	Codec ID				V_MPEGH/ISO/HEVC
+0.1.0.91	Duration	 ms	N YFY	Duration	 ms			2000
+0.1.0.92	Duration/String		Y NT	Duration				2 s 0 ms
+0.1.0.93	Duration/String1		N NT	Duration				2 s 0 ms
+0.1.0.94	Duration/String2		N NT	Duration				2 s 0 ms
+0.1.0.95	Duration/String3		N NT	Duration				00:00:02.000
+0.1.0.96	Duration/String4		N NT	Duration				00:00:02:00
+0.1.0.97	Duration/String5		N NT	Duration				00:00:02.000 (00:00:02:00)
+0.1.0.135	BitRate	 bps	N YFY	Bit rate	 b/s			32045
+0.1.0.136	BitRate/String		Y NT	Bit rate				32.0 kb/s
+0.1.0.145	Width	 pixel	N YIY	Width	 pixel			640
+0.1.0.146	Width/String		Y NT	Width				640 pixels
+0.1.0.153	Height	 pixel	N YIY	Height	 pixel			360
+0.1.0.154	Height/String		Y NT	Height				360 pixels
+0.1.0.162	Stored_Height		N YIY	Stored height				368
+0.1.0.163	Sampled_Width		N YIY	Sampled width				640
+0.1.0.164	Sampled_Height		N YIY	Sampled height				360
+0.1.0.165	PixelAspectRatio		N YFY	Pixel aspect ratio				1.000
+0.1.0.171	DisplayAspectRatio		N YFY	Display aspect ratio				1.778
+0.1.0.172	DisplayAspectRatio/String		Y NT	Display aspect ratio				16:9
+0.1.0.189	FrameRate_Mode		N YTY	Frame rate mode				CFR
+0.1.0.190	FrameRate_Mode/String		Y NT	Frame rate mode				Constant
+0.1.0.193	FrameRate	 fps	N YFY	Frame rate	 fps			25.000
+0.1.0.194	FrameRate/String		Y NT	Frame rate				25.000 FPS
+0.1.0.195	FrameRate_Num		N NIY	Frame rate numerator				25
+0.1.0.196	FrameRate_Den		N NIY	Frame rate denominator				1
+0.1.0.209	FrameCount		N YIY	Frame count				50
+0.1.0.215	ColorSpace		Y YTY	Color space				YUV
+0.1.0.216	ChromaSubsampling		N YTY	Chroma subsampling				4:2:0
+0.1.0.217	ChromaSubsampling/String		Y NT	Chroma subsampling				4:2:0
+0.1.0.219	BitDepth	 bit	N YIY	Bit depth	 bit			8
+0.1.0.220	BitDepth/String		Y NT	Bit depth				8 bits
+0.1.0.221	ScanType		N YTY	Scan type				Progressive
+0.1.0.222	ScanType/String		Y NT	Scan type				Progressive
+0.1.0.240	Bits-(Pixel*Frame)		Y NFN	Bits/(Pixel*Frame)				0.006
+0.1.0.241	Delay	 ms	N YFY	Delay	 ms			0
+0.1.0.245	Delay/String3		N NT	Delay				00:00:00.000
+0.1.0.246	Delay/String4		N NT	Delay				00:00:00:00
+0.1.0.247	Delay/String5		N NT	Delay				00:00:00.000 (00:00:00:00)
+0.1.0.250	Delay_Source		N NTY	Delay, origin				Container
+0.1.0.251	Delay_Source/String		N NT	Delay, origin				Container
+0.1.0.278	StreamSize	 byte	N YIY	Stream size	 byte			8011
+0.1.0.279	StreamSize/String		Y NT	Stream size				7.82 KiB (98%)
+0.1.0.280	StreamSize/String1		N NT	Stream size				8 KiB
+0.1.0.281	StreamSize/String2		N NT	Stream size				7.8 KiB
+0.1.0.282	StreamSize/String3		N NT	Stream size				7.82 KiB
+0.1.0.283	StreamSize/String4		N NT	Stream size				7.823 KiB
+0.1.0.284	StreamSize/String5		N NT	Stream size				7.82 KiB (98%)
+0.1.0.285	StreamSize_Proportion		N NT	Proportion of this stream				0.98006
+0.1.0.334	Language		N YTY	Language				en
+0.1.0.335	Language/String		Y NT	Language				English
+0.1.0.336	Language/String1		N NT	Language				English
+0.1.0.337	Language/String2		N NT	Language				en
+0.1.0.338	Language/String3		N NT	Language				eng
+0.1.0.339	Language/String4		N NT	Language				en
+0.1.0.345	Default	Yes	N YTY	Default	Yes			Yes
+0.1.0.346	Default/String		Y NT	Default				Yes
+0.1.0.347	Forced	Yes	N YTY	Forced	Yes			No
+0.1.0.348	Forced/String		Y NT	Forced				No
+0.1.0.355	colour_description_present		N YTY	Color description present				Yes
+0.1.0.356	colour_description_present_Source		N YTY	Color description present (source)				Stream
+0.1.0.359	colour_range		Y YTY	Color range				Limited
+0.1.0.360	colour_range_Source		N YTY	Color range (source)				Stream
+0.1.0.363	colour_primaries		Y YTY	Color primaries				BT.709
+0.1.0.364	colour_primaries_Source		N YTY	Color primaries (source)				Stream
+0.1.0.367	transfer_characteristics		Y YTY	Transfer characteristics				BT.709
+0.1.0.368	transfer_characteristics_Source		N YTY	Transfer characteristics (source)				Stream
+0.1.0.371	matrix_coefficients		Y YTY	Matrix coefficients				BT.709
+0.1.0.372	matrix_coefficients_Source		N YTY	Matrix coefficients (source)				Stream
+0.1.0.399	FrameCount_Source		N NTN	Source frame count				General_Duration
+0.1.0.400	Duration_Source		N NTN	Duration source				General_Duration

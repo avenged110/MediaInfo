@@ -1,0 +1,73 @@
+#!/usr/bin/python3 -I
+# MARK: - build-core
+# Copyright © 2026 avenged110.
+# SPDX-License-Identifier: GPL-3.0-only
+"""Build a stripped core as a dynamic library, without Xcode, for the test harness.
+
+  Tests/build-core CORE_FOLDER OUTPUT_FOLDER
+
+Uses the same Core.xcconfig as the app. Only recompiles files that changed since the last run.
+"""
+import concurrent.futures as cf, hashlib, os, platform, re, subprocess, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+ADAPTERS = ROOT / "Core/Adapters"
+
+
+def settings(core):
+    pairs = {}
+    for f in (ROOT / "Core/Core.xcconfig", core / "Includes.xcconfig"):
+        pairs.update(re.findall(r"^(\w+)\s*=\s*(.*?)\s*$", f.read_text(), re.M))
+    return pairs
+
+
+def build(core, out):
+    core, out = Path(core).resolve(), Path(out).resolve()
+    src, obj, cfg, arch = core / "Source", out / "obj", settings(core), platform.machine()
+    obj.mkdir(parents=True, exist_ok=True)
+    common = ["-arch", arch, "-mmacosx-version-min=15.0", "-O" + cfg["GCC_OPTIMIZATION_LEVEL"], "-w"]
+    common += cfg["CORE_PROTECTIONS"].split()
+    common += ["-D" + d for d in cfg["CORE_DEFINES"].split()]
+    common += ["-I" + str(src / i) for i in cfg["CORE_INCLUDES"].split()] + ["-I" + str(ADAPTERS)]
+    files = sorted(p for p in src.rglob("*") if p.suffix in (".c", ".cc", ".cpp"))
+    # Headers rarely change alone: any header change rebuilds everything.
+    headers = hashlib.sha256(repr(common).encode())
+    # So does another compiler, for example after an update of Xcode.
+    headers.update(subprocess.run(["clang", "--version"], check=True, stdout=subprocess.PIPE).stdout)
+    for h in [*sorted(src.rglob("*.h")), *sorted(ADAPTERS.rglob("*.h"))]:
+        headers.update(h.read_bytes())
+
+    def compile_one(f):
+        key = headers.copy()
+        key.update(f.read_bytes())
+        o = obj / (str(f.relative_to(src)).replace("/", "+") + "." + key.hexdigest()[:16] + ".o")
+        if not o.exists():
+            std = cfg["CORE_C_STANDARD" if f.suffix == ".c" else "CORE_CXX_STANDARD"]
+            part = o.with_suffix(".part")
+            r = subprocess.run(["clang", *common, "-std=" + std, "-c", str(f), "-o", str(part)], stderr=subprocess.PIPE)
+            if r.returncode:
+                return f, r.stderr.decode(errors="replace")[-1500:]
+            part.rename(o)
+        return o, None
+
+    # Largest first, so that no big file is left alone at the end.
+    files.sort(key=lambda f: -f.stat().st_size)
+    with cf.ThreadPoolExecutor(os.cpu_count()) as pool:
+        results = list(pool.map(compile_one, files))
+    errors = [f"{f}\n{e}" for f, e in results if e]
+    if errors:
+        sys.exit("build-core: failed\n" + "\n".join(errors[:5]))
+    objects = {o for o, _ in results}
+    for old in set(obj.glob("*.o")) - objects:
+        old.unlink()
+    lib = out / "libmediainfo.dylib"
+    subprocess.run(["clang++", "-arch", arch, "-mmacosx-version-min=15.0", "-dynamiclib", "-w", "-o", str(lib),
+                    "-install_name", str(lib), *map(str, sorted(objects)), "-lz", "-lcompression"], check=True)
+    return lib
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 3:
+        sys.exit(__doc__)
+    print(build(sys.argv[1], sys.argv[2]))

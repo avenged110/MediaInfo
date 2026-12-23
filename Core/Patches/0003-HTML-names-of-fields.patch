@@ -1,0 +1,31 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: avenged110 <patches@localhost>
+Date: Mon, 21 Dec 2026 16:57:46 -0800
+Subject: [PATCH 3/5] HTML: names of fields were not escaped
+
+The name of a field can come from the file, for example the name of a tag in Matroska. Values were escaped,
+names were not, so a tag named "<script>..." became a script of the exported HTML report and ran when the
+report was opened in a browser. Names are now escaped in the same way as values.
+
+Samples: none
+---
+ MediaInfoLib/Source/MediaInfo/MediaInfo_Inform.cpp | 6 +++++-
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+
+diff --git a/MediaInfoLib/Source/MediaInfo/MediaInfo_Inform.cpp b/MediaInfoLib/Source/MediaInfo/MediaInfo_Inform.cpp
+index 78059c2..67b7f81 100644
+--- a/MediaInfoLib/Source/MediaInfo/MediaInfo_Inform.cpp
++++ b/MediaInfoLib/Source/MediaInfo/MediaInfo_Inform.cpp
+@@ -1240,7 +1240,11 @@ Ztring MediaInfo_Internal::Inform (stream_t StreamKind, size_t StreamPos, bool I
+                         Prefix+=__T("&nbsp;");
+ 
+                     Retour+=__T("      <tr>\n        <td class=\"Prefix\">");
+-                    Retour+=Prefix+Nom.TrimLeft();
++                    Nom.TrimLeft(); //It can come from the file, e.g. the name of a tag
++                    Nom.FindAndReplace(__T("&"), __T("&amp;"), 0, Ztring_Recursive);
++                    Nom.FindAndReplace(__T("<"), __T("&lt;"), 0, Ztring_Recursive);
++                    Nom.FindAndReplace(__T(">"), __T("&gt;"), 0, Ztring_Recursive);
++                    Retour+=Prefix+Nom;
+                     Retour+=__T(" :</td>\n        <td>");
+                     Valeur.FindAndReplace(__T("&"), __T("&amp;"), 0, Ztring_Recursive);
+                     Valeur.FindAndReplace(__T("<"), __T("&lt;"), 0, Ztring_Recursive);

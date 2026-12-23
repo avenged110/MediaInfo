@@ -1,0 +1,27 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: avenged110 <patches@localhost>
+Date: Mon, 21 Dec 2026 17:04:55 -0800
+Subject: [PATCH 7/7] AVI: up to 4 billion useless reads in the Adobe Premiere
+ pixel aspect ratio
+
+The unknown content was read as many times as the size written in the file, also after the end of the data. It
+now stops at the end of the data.
+
+Samples: none
+---
+ MediaInfoLib/Source/MediaInfo/Multiple/File_Riff_Elements.cpp | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/MediaInfoLib/Source/MediaInfo/Multiple/File_Riff_Elements.cpp b/MediaInfoLib/Source/MediaInfo/Multiple/File_Riff_Elements.cpp
+index 9ca22ec..f3a0467 100644
+--- a/MediaInfoLib/Source/MediaInfo/Multiple/File_Riff_Elements.cpp
++++ b/MediaInfoLib/Source/MediaInfo/Multiple/File_Riff_Elements.cpp
+@@ -3078,7 +3078,7 @@ void File_Riff::AVI__PrmA()
+                             Skip_XX(Element_Size-Element_Offset,                    "Unknown");
+                         break;
+         default:
+-                        for (int32u Pos=8; Pos<Size; Pos++)
++                        for (int32u Pos=8; Pos<Size && Element_Offset<Element_Size; Pos++)
+                             Skip_B4(                                                "Unknown");
+     }
+ }

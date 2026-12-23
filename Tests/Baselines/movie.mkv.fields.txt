@@ -1,0 +1,295 @@
+files: 1
+0.0.0.0	Count		N NI	Count				361
+0.0.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.0.0.3	StreamKind		N NT	Kind of stream				General
+0.0.0.4	StreamKind/String		N NT	Kind of stream				General
+0.0.0.5	StreamKindID		N NI	Stream identifier				0
+0.0.0.14	UniqueID		N YTY	Unique ID				5233100606242806050955395731361295
+0.0.0.15	UniqueID/String		Y NT	Unique ID				5233100606242806050955395731361295 (0x102030405060708090A0B0C0D0E0F)
+0.0.0.19	VideoCount		N NIY	Count of video streams				1
+0.0.0.20	AudioCount		N NIY	Count of audio streams				1
+0.0.0.21	TextCount		N NIY	Count of text streams				2
+0.0.0.24	MenuCount		N NIY	Count of menu streams				1
+0.0.0.25	Video_Format_List		N NT	Video formats				AVC
+0.0.0.26	Video_Format_WithHint_List		N NT	Video formats (with hints)				AVC
+0.0.0.27	Video_Codec_List		N NT	Codecs Video		Deprecated		AVC
+0.0.0.28	Video_Language_List		N NT	Video languages				English
+0.0.0.29	Audio_Format_List		N NT	Audio formats				PCM
+0.0.0.30	Audio_Format_WithHint_List		N NT	Audio formats (with hints)				PCM
+0.0.0.31	Audio_Codec_List		N NT	Audio codecs		Deprecated		PCM
+0.0.0.32	Audio_Language_List		N NT	Audio languages				English
+0.0.0.33	Audio_Channels_Total		N NI	Total audio channels				2
+0.0.0.34	Text_Format_List		N NT	Text formats				UTF-8 / UTF-8
+0.0.0.35	Text_Format_WithHint_List		N NT	Text formats (with hints)				UTF-8 / UTF-8
+0.0.0.36	Text_Codec_List		N NT	Text codecs		Deprecated		UTF-8 / UTF-8
+0.0.0.37	Text_Language_List		N NT	Text languages				English / French
+0.0.0.50	CompleteName		Y YT	Complete name				movie.mkv
+0.0.0.52	FileNameExtension		N NT	File name extension				movie.mkv
+0.0.0.53	FileName		N NT	File name				movie
+0.0.0.54	FileExtension		N NTY	File extension				mkv
+0.0.0.60	Format		N YTY	Format				Matroska
+0.0.0.61	Format/String		Y NT	Format				Matroska
+0.0.0.63	Format/Url		N NT	Format/Url				https://matroska.org/downloads/windows.html
+0.0.0.64	Format/Extensions		N NT	Format/Extensions usually used				mkv mk3d mka mks
+0.0.0.65	Format_Commercial		N NT	Commercial name				Matroska
+0.0.0.67	Format_Version		Y YTY	Format version				Version 4
+0.0.0.91	FileSize	 byte	N YTY	File size	 byte			397623
+0.0.0.92	FileSize/String		Y NT	File size				388 KiB
+0.0.0.93	FileSize/String1		N NT	File size				388 KiB
+0.0.0.94	FileSize/String2		N NT	File size				388 KiB
+0.0.0.95	FileSize/String3		N NT	File size				388 KiB
+0.0.0.96	FileSize/String4		N NT	File size				388.3 KiB
+0.0.0.97	Duration	 ms	N YFY	Duration	 ms			2002
+0.0.0.98	Duration/String		Y NT	Duration				2 s 2 ms
+0.0.0.99	Duration/String1		N NT	Duration				2 s 2 ms
+0.0.0.100	Duration/String2		N NT	Duration				2 s 2 ms
+0.0.0.101	Duration/String3		N NT	Duration				00:00:02.002
+0.0.0.102	Duration/String4		N NT	Duration				00:00:02:00
+0.0.0.103	Duration/String5		N NT	Duration				00:00:02.002 (00:00:02:00)
+0.0.0.120	OverallBitRate	 bps	N YFY	Overall bit rate	 b/s			1588903
+0.0.0.121	OverallBitRate/String		Y NT	Overall bit rate				1 589 kb/s
+0.0.0.128	FrameRate	 fps	N YFY	Frame rate	 fps			23.976
+0.0.0.129	FrameRate/String		Y NT	Frame rate				23.976 FPS
+0.0.0.132	FrameCount		N YIY	Frame count				48
+0.0.0.144	StreamSize	 byte	N YIY	Stream size	 byte			7913
+0.0.0.145	StreamSize/String		N NT	Stream size				7.73 KiB (2%)
+0.0.0.146	StreamSize/String1		N NT	Stream size				8 KiB
+0.0.0.147	StreamSize/String2		N NT	Stream size				7.7 KiB
+0.0.0.148	StreamSize/String3		N NT	Stream size				7.73 KiB
+0.0.0.149	StreamSize/String4		N NT	Stream size				7.728 KiB
+0.0.0.150	StreamSize/String5		N NT	Stream size				7.73 KiB (2%)
+0.0.0.151	StreamSize_Proportion		N NT	Proportion of this stream				0.01990
+0.0.0.162	IsStreamable		N YTY	Is streamable				Yes
+0.0.0.176	Title		Y YTY	Title				Test Movie: a “quoted” title
+0.0.0.184	Movie		N YTY	Movie name				Test Movie: a “quoted” title
+0.0.0.273	Released_Date		Y YTY	Released date				2026
+0.0.0.280	File_Created_Date		N YTY	File creation date				2026-01-02 03:04:05 UTC
+0.0.0.281	File_Created_Date_Local		N YTY	File creation date (local)				2026-01-02 03:04:05
+0.0.0.282	File_Modified_Date		N NTY	File last modification date				2026-01-02 03:04:05 UTC
+0.0.0.283	File_Modified_Date_Local		N NTY	File last modification date (local)				2026-01-02 03:04:05
+0.0.0.287	Encoded_Application		N YTY	Writing application				make-samples 1.0
+0.0.0.288	Encoded_Application/String		Y NT	Writing application				make-samples 1.0
+0.0.0.290	Encoded_Application_Name		N YTY	Writing application name				make-samples
+0.0.0.291	Encoded_Application_Version		N YTY	Writing application version				1.0
+0.0.0.293	Encoded_Library		N YTY	Writing library				make-samples
+0.0.0.294	Encoded_Library/String		Y NT	Writing library				make-samples
+0.0.0.360	DIRECTOR		Y NT	DIRECTOR				Test Director
+0.1.0.0	Count		N NI	Count				401
+0.1.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.1.0.3	StreamKind		N NT	Kind of stream				Video
+0.1.0.4	StreamKind/String		N NT	Kind of stream				Video
+0.1.0.5	StreamKindID		N NI	Stream identifier				0
+0.1.0.7	StreamOrder		N YIY	Stream order				0
+0.1.0.10	ID		N YTY	ID				1
+0.1.0.11	ID/String		Y NT	ID				1
+0.1.0.14	UniqueID		N YTY	Unique ID				1001
+0.1.0.18	Format		N YTY	Format				AVC
+0.1.0.19	Format/String		Y NT	Format				AVC
+0.1.0.20	Format/Info		Y NT	Format/Info				Advanced Video Codec
+0.1.0.21	Format/Url		N NT	Format/Url				http://developers.videolan.org/x264.html
+0.1.0.22	Format_Commercial		N NT	Commercial name				AVC
+0.1.0.25	Format_Profile		Y YTY	Format profile				High@L3
+0.1.0.42	Format_Settings		Y NT	Format settings				CABAC / 4 Ref Frames
+0.1.0.52	Format_Settings_CABAC	Yes	N YTY	Format settings, CABAC	Yes			Yes
+0.1.0.53	Format_Settings_CABAC/String		Y NT	Format settings, CABAC				Yes
+0.1.0.54	Format_Settings_RefFrames	 frame	N YIY	Format settings, Reference frames	 frame			4
+0.1.0.55	Format_Settings_RefFrames/String		Y NT	Format settings, Reference frames				4 frames
+0.1.0.65	InternetMediaType		N YT	Internet media type				video/H264
+0.1.0.67	CodecID		Y YTY	Codec ID				V_MPEG4/ISO/AVC
+0.1.0.71	CodecID/Url		N NT	Codec ID/Url				http://ffdshow-tryout.sourceforge.net/
+0.1.0.91	Duration	 ms	N YFY	Duration	 ms			2002
+0.1.0.92	Duration/String		Y NT	Duration				2 s 2 ms
+0.1.0.93	Duration/String1		N NT	Duration				2 s 2 ms
+0.1.0.94	Duration/String2		N NT	Duration				2 s 2 ms
+0.1.0.95	Duration/String3		N NT	Duration				00:00:02.002
+0.1.0.96	Duration/String4		N NT	Duration				00:00:02:00
+0.1.0.97	Duration/String5		N NT	Duration				00:00:02.002 (00:00:02:00)
+0.1.0.135	BitRate	 bps	N YFY	Bit rate	 b/s			21284
+0.1.0.136	BitRate/String		Y NT	Bit rate				21.3 kb/s
+0.1.0.145	Width	 pixel	N YIY	Width	 pixel			640
+0.1.0.146	Width/String		Y NT	Width				640 pixels
+0.1.0.153	Height	 pixel	N YIY	Height	 pixel			360
+0.1.0.154	Height/String		Y NT	Height				360 pixels
+0.1.0.162	Stored_Height		N YIY	Stored height				368
+0.1.0.163	Sampled_Width		N YIY	Sampled width				640
+0.1.0.164	Sampled_Height		N YIY	Sampled height				360
+0.1.0.165	PixelAspectRatio		N YFY	Pixel aspect ratio				1.000
+0.1.0.171	DisplayAspectRatio		N YFY	Display aspect ratio				1.778
+0.1.0.172	DisplayAspectRatio/String		Y NT	Display aspect ratio				16:9
+0.1.0.189	FrameRate_Mode		N YTY	Frame rate mode				CFR
+0.1.0.190	FrameRate_Mode/String		Y NT	Frame rate mode				Constant
+0.1.0.193	FrameRate	 fps	N YFY	Frame rate	 fps			23.976
+0.1.0.194	FrameRate/String		Y NT	Frame rate				23.976 (24000/1001) FPS
+0.1.0.195	FrameRate_Num		N NIY	Frame rate numerator				24000
+0.1.0.196	FrameRate_Den		N NIY	Frame rate denominator				1001
+0.1.0.209	FrameCount		N YIY	Frame count				48
+0.1.0.215	ColorSpace		Y YTY	Color space				YUV
+0.1.0.216	ChromaSubsampling		N YTY	Chroma subsampling				4:2:0
+0.1.0.217	ChromaSubsampling/String		Y NT	Chroma subsampling				4:2:0
+0.1.0.219	BitDepth	 bit	N YIY	Bit depth	 bit			8
+0.1.0.220	BitDepth/String		Y NT	Bit depth				8 bits
+0.1.0.221	ScanType		N YTY	Scan type				Progressive
+0.1.0.222	ScanType/String		Y NT	Scan type				Progressive
+0.1.0.240	Bits-(Pixel*Frame)		Y NFN	Bits/(Pixel*Frame)				0.004
+0.1.0.241	Delay	 ms	N YFY	Delay	 ms			0
+0.1.0.245	Delay/String3		N NT	Delay				00:00:00.000
+0.1.0.246	Delay/String4		N NT	Delay				00:00:00:00
+0.1.0.247	Delay/String5		N NT	Delay				00:00:00.000 (00:00:00:00)
+0.1.0.250	Delay_Source		N NTY	Delay, origin				Container
+0.1.0.251	Delay_Source/String		N NT	Delay, origin				Container
+0.1.0.278	StreamSize	 byte	N YIY	Stream size	 byte			5326
+0.1.0.279	StreamSize/String		Y NT	Stream size				5.20 KiB (1%)
+0.1.0.280	StreamSize/String1		N NT	Stream size				5 KiB
+0.1.0.281	StreamSize/String2		N NT	Stream size				5.2 KiB
+0.1.0.282	StreamSize/String3		N NT	Stream size				5.20 KiB
+0.1.0.283	StreamSize/String4		N NT	Stream size				5.201 KiB
+0.1.0.284	StreamSize/String5		N NT	Stream size				5.20 KiB (1%)
+0.1.0.285	StreamSize_Proportion		N NT	Proportion of this stream				0.01339
+0.1.0.319	Title		Y YTY	Title				Main feature
+0.1.0.334	Language		N YTY	Language				en
+0.1.0.335	Language/String		Y NT	Language				English
+0.1.0.336	Language/String1		N NT	Language				English
+0.1.0.337	Language/String2		N NT	Language				en
+0.1.0.338	Language/String3		N NT	Language				eng
+0.1.0.339	Language/String4		N NT	Language				en
+0.1.0.345	Default	Yes	N YTY	Default	Yes			Yes
+0.1.0.346	Default/String		Y NT	Default				Yes
+0.1.0.347	Forced	Yes	N YTY	Forced	Yes			No
+0.1.0.348	Forced/String		Y NT	Forced				No
+0.1.0.355	colour_description_present		N YTY	Color description present				Yes
+0.1.0.356	colour_description_present_Source		N YTY	Color description present (source)				Container / Stream
+0.1.0.359	colour_range		Y YTY	Color range				Limited
+0.1.0.360	colour_range_Source		N YTY	Color range (source)				Container / Stream
+0.1.0.363	colour_primaries		Y YTY	Color primaries				BT.709
+0.1.0.364	colour_primaries_Source		N YTY	Color primaries (source)				Container / Stream
+0.1.0.367	transfer_characteristics		Y YTY	Transfer characteristics				BT.709
+0.1.0.368	transfer_characteristics_Source		N YTY	Transfer characteristics (source)				Container / Stream
+0.1.0.371	matrix_coefficients		Y YTY	Matrix coefficients				BT.709
+0.1.0.372	matrix_coefficients_Source		N YTY	Matrix coefficients (source)				Container / Stream
+0.1.0.399	FrameCount_Source		N NTN	Source frame count				General_Duration
+0.1.0.400	Duration_Source		N NTN	Duration source				General_Duration
+0.2.0.0	Count		N NI	Count				288
+0.2.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.2.0.3	StreamKind		N NT	Kind of stream				Audio
+0.2.0.4	StreamKind/String		N NT	Kind of stream				Audio
+0.2.0.5	StreamKindID		N NI	Stream identifier				0
+0.2.0.7	StreamOrder		N YIY	Stream order				1
+0.2.0.10	ID		N YTY	ID				2
+0.2.0.11	ID/String		Y NT	ID				2
+0.2.0.14	UniqueID		N YTY	Unique ID				1002
+0.2.0.18	Format		N YTY	Format				PCM
+0.2.0.19	Format/String		Y NT	Format				PCM
+0.2.0.22	Format_Commercial		N NT	Commercial name				PCM
+0.2.0.28	Format_Settings		Y NT	Format settings				Little / Signed
+0.2.0.38	Format_Settings_Endianness		N YTY	Format settings, Endianness				Little
+0.2.0.39	Format_Settings_Sign		N YTY	Format settings, Sign				Signed
+0.2.0.48	CodecID		Y YTY	Codec ID				A_PCM/INT/LIT
+0.2.0.70	Duration	 ms	N YFY	Duration	 ms			2002
+0.2.0.71	Duration/String		Y NT	Duration				2 s 2 ms
+0.2.0.72	Duration/String1		N NT	Duration				2 s 2 ms
+0.2.0.73	Duration/String2		N NT	Duration				2 s 2 ms
+0.2.0.74	Duration/String3		N NT	Duration				00:00:02.002
+0.2.0.76	Duration/String5		N NT	Duration				00:00:02.002
+0.2.0.112	BitRate_Mode		N YTY	Bit rate mode				CBR
+0.2.0.113	BitRate_Mode/String		Y NT	Bit rate mode				Constant
+0.2.0.114	BitRate	 bps	N YFY	Bit rate	 b/s			1536000
+0.2.0.115	BitRate/String		Y NT	Bit rate				1 536 kb/s
+0.2.0.124	Channel(s)	 channel	N YIY	Channel(s)	 channel			2
+0.2.0.125	Channel(s)/String		Y NT	Channel(s)				2 channels
+0.2.0.140	SamplingRate	 Hz	N YFY	Sampling rate	 Hz			48000
+0.2.0.141	SamplingRate/String		Y NT	Sampling rate				48.0 kHz
+0.2.0.142	SamplingCount		N YIY	Samples count				96096
+0.2.0.152	BitDepth	 bit	N YIY	Bit depth	 bit			16
+0.2.0.153	BitDepth/String		Y NT	Bit depth				16 bits
+0.2.0.161	Delay	 ms	N YFY	Delay	 ms			0
+0.2.0.165	Delay/String3		N NT	Delay				00:00:00.000
+0.2.0.167	Delay/String5		N NT	Delay				00:00:00.000
+0.2.0.170	Delay_Source		N NTY	Delay, origin				Container
+0.2.0.171	Delay_Source/String		N NT	Delay, origin				Container
+0.2.0.182	Video_Delay	 ms	N NFY	Delay relative to video	 ms			0
+0.2.0.186	Video_Delay/String3		N NT	Delay relative to video				00:00:00.000
+0.2.0.188	Video_Delay/String5		N NT	Delay relative to video				00:00:00.000
+0.2.0.204	StreamSize	 byte	N YIY	Stream size	 byte			384384
+0.2.0.205	StreamSize/String		Y NT	Stream size				375 KiB (97%)
+0.2.0.206	StreamSize/String1		N NT	Stream size				375 KiB
+0.2.0.207	StreamSize/String2		N NT	Stream size				375 KiB
+0.2.0.208	StreamSize/String3		N NT	Stream size				375 KiB
+0.2.0.209	StreamSize/String4		N NT	Stream size				375.4 KiB
+0.2.0.210	StreamSize/String5		N NT	Stream size				375 KiB (97%)
+0.2.0.211	StreamSize_Proportion		N NT	Proportion of this stream				0.96670
+0.2.0.250	Title		Y YTY	Title				Stereo
+0.2.0.265	Language		N YTY	Language				en
+0.2.0.266	Language/String		Y NT	Language				English
+0.2.0.267	Language/String1		N NT	Language				English
+0.2.0.268	Language/String2		N NT	Language				en
+0.2.0.269	Language/String3		N NT	Language				eng
+0.2.0.270	Language/String4		N NT	Language				en
+0.2.0.276	Default	Yes	N YTY	Default	Yes			Yes
+0.2.0.277	Default/String		Y NT	Default				Yes
+0.2.0.278	Forced	Yes	N YTY	Forced	Yes			No
+0.2.0.279	Forced/String		Y NT	Forced				No
+0.2.0.285	Comment		Y NT	Comment				Audio comment
+0.2.0.286	SamplingCount_Source		N NTN	Source sample count				General_Duration
+0.2.0.287	Duration_Source		N NTN	Duration source				General_Duration
+0.3.0.0	Count		N NI	Count				305
+0.3.0.2	StreamCount		N NI	Count of stream of this kind				2
+0.3.0.3	StreamKind		N NT	Kind of stream				Text
+0.3.0.4	StreamKind/String		N NT	Kind of stream				Text
+0.3.0.5	StreamKindID		N NI	Stream identifier				0
+0.3.0.6	StreamKindPos		N NI	Stream identifier				1
+0.3.0.7	StreamOrder		N YIY	Stream order				2
+0.3.0.10	ID		N YTY	ID				3
+0.3.0.11	ID/String		Y NT	ID				3
+0.3.0.14	UniqueID		N YTY	Unique ID				1003
+0.3.0.18	Format		N YTY	Format				UTF-8
+0.3.0.19	Format/String		Y NT	Format				UTF-8
+0.3.0.22	Format_Commercial		N NT	Commercial name				UTF-8
+0.3.0.33	CodecID		Y YTY	Codec ID				S_TEXT/UTF8
+0.3.0.35	CodecID/Info		Y NT	Codec ID/Info				UTF-8 Plain Text
+0.3.0.253	Title		Y YTY	Title				Signs & Songs
+0.3.0.268	Language		N YTY	Language				en
+0.3.0.269	Language/String		Y NT	Language				English
+0.3.0.270	Language/String1		N NT	Language				English
+0.3.0.271	Language/String2		N NT	Language				en
+0.3.0.272	Language/String3		N NT	Language				eng
+0.3.0.273	Language/String4		N NT	Language				en
+0.3.0.279	Default	Yes	N YTY	Default	Yes			No
+0.3.0.280	Default/String		Y NT	Default				No
+0.3.0.281	Forced	Yes	N YTY	Forced	Yes			Yes
+0.3.0.282	Forced/String		Y NT	Forced				Yes
+0.3.1.0	Count		N NI	Count				305
+0.3.1.2	StreamCount		N NI	Count of stream of this kind				2
+0.3.1.3	StreamKind		N NT	Kind of stream				Text
+0.3.1.4	StreamKind/String		N NT	Kind of stream				Text
+0.3.1.5	StreamKindID		N NI	Stream identifier				1
+0.3.1.6	StreamKindPos		N NI	Stream identifier				2
+0.3.1.7	StreamOrder		N YIY	Stream order				3
+0.3.1.10	ID		N YTY	ID				4
+0.3.1.11	ID/String		Y NT	ID				4
+0.3.1.14	UniqueID		N YTY	Unique ID				1004
+0.3.1.18	Format		N YTY	Format				UTF-8
+0.3.1.19	Format/String		Y NT	Format				UTF-8
+0.3.1.22	Format_Commercial		N NT	Commercial name				UTF-8
+0.3.1.33	CodecID		Y YTY	Codec ID				S_TEXT/UTF8
+0.3.1.35	CodecID/Info		Y NT	Codec ID/Info				UTF-8 Plain Text
+0.3.1.253	Title		Y YTY	Title				Français
+0.3.1.268	Language		N YTY	Language				fr
+0.3.1.269	Language/String		Y NT	Language				French
+0.3.1.270	Language/String1		N NT	Language				French
+0.3.1.271	Language/String2		N NT	Language				fr
+0.3.1.272	Language/String3		N NT	Language				fra
+0.3.1.273	Language/String4		N NT	Language				fr
+0.3.1.279	Default	Yes	N YTY	Default	Yes			No
+0.3.1.280	Default/String		Y NT	Default				No
+0.3.1.281	Forced	Yes	N YTY	Forced	Yes			No
+0.3.1.282	Forced/String		Y NT	Forced				No
+0.6.0.0	Count		N NI	Count				104
+0.6.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.6.0.3	StreamKind		N NT	Kind of stream				Menu
+0.6.0.4	StreamKind/String		N NT	Kind of stream				Menu
+0.6.0.5	StreamKindID		N NI	Stream identifier				0
+0.6.0.99	Chapters_Pos_Begin		N NI	Begin				101
+0.6.0.100	Chapters_Pos_End		N NI	End				104
+0.6.0.101	00:00:00.000		Y NT	00:00:00.000				en:Opening
+0.6.0.102	00:00:00.500		Y NT	00:00:00.500				en:Chapter two
+0.6.0.103	00:00:01.500		Y NT	00:00:01.500				en:Credits

@@ -1,0 +1,81 @@
+files: 1
+0.0.0.0	Count		N NI	Count				360
+0.0.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.0.0.3	StreamKind		N NT	Kind of stream				General
+0.0.0.4	StreamKind/String		N NT	Kind of stream				General
+0.0.0.5	StreamKindID		N NI	Stream identifier				0
+0.0.0.20	AudioCount		N NIY	Count of audio streams				1
+0.0.0.29	Audio_Format_List		N NT	Audio formats				ADPCM
+0.0.0.30	Audio_Format_WithHint_List		N NT	Audio formats (with hints)				ADPCM
+0.0.0.31	Audio_Codec_List		N NT	Audio codecs		Deprecated		ADPCM
+0.0.0.33	Audio_Channels_Total		N NI	Total audio channels				2
+0.0.0.50	CompleteName		Y YT	Complete name				ulaw.au
+0.0.0.52	FileNameExtension		N NT	File name extension				ulaw.au
+0.0.0.53	FileName		N NT	File name				ulaw
+0.0.0.54	FileExtension		N NTY	File extension				au
+0.0.0.60	Format		N YTY	Format				AU
+0.0.0.61	Format/String		Y NT	Format				AU
+0.0.0.62	Format/Info		Y NT	Format/Info				uLaw/AU Audio File
+0.0.0.64	Format/Extensions		N NT	Format/Extensions usually used				au
+0.0.0.65	Format_Commercial		N NT	Commercial name				AU
+0.0.0.74	InternetMediaType		N YT	Internet media type				audio/basic
+0.0.0.91	FileSize	 byte	N YTY	File size	 byte			96028
+0.0.0.92	FileSize/String		Y NT	File size				93.8 KiB
+0.0.0.93	FileSize/String1		N NT	File size				94 KiB
+0.0.0.94	FileSize/String2		N NT	File size				94 KiB
+0.0.0.95	FileSize/String3		N NT	File size				93.8 KiB
+0.0.0.96	FileSize/String4		N NT	File size				93.78 KiB
+0.0.0.97	Duration	 ms	N YFY	Duration	 ms			1000
+0.0.0.98	Duration/String		Y NT	Duration				1 s 0 ms
+0.0.0.99	Duration/String1		N NT	Duration				1 s 0 ms
+0.0.0.100	Duration/String2		N NT	Duration				1 s 0 ms
+0.0.0.101	Duration/String3		N NT	Duration				00:00:01.000
+0.0.0.103	Duration/String5		N NT	Duration				00:00:01.000
+0.0.0.118	OverallBitRate_Mode		N YTY	Overall bit rate mode				CBR
+0.0.0.119	OverallBitRate_Mode/String		Y NT	Overall bit rate mode				Constant
+0.0.0.120	OverallBitRate	 bps	N YFY	Overall bit rate	 b/s			768224
+0.0.0.121	OverallBitRate/String		Y NT	Overall bit rate				768 kb/s
+0.0.0.144	StreamSize	 byte	N YIY	Stream size	 byte			28
+0.0.0.145	StreamSize/String		N NT	Stream size				28.0 Bytes (0%)
+0.0.0.146	StreamSize/String1		N NT	Stream size				28 Bytes
+0.0.0.147	StreamSize/String2		N NT	Stream size				28 Bytes
+0.0.0.148	StreamSize/String3		N NT	Stream size				28.0 Bytes
+0.0.0.149	StreamSize/String4		N NT	Stream size				28.00 Bytes
+0.0.0.150	StreamSize/String5		N NT	Stream size				28.0 Bytes (0%)
+0.0.0.151	StreamSize_Proportion		N NT	Proportion of this stream				0.00029
+0.0.0.280	File_Created_Date		N YTY	File creation date				2026-01-02 03:04:05 UTC
+0.0.0.281	File_Created_Date_Local		N YTY	File creation date (local)				2026-01-02 03:04:05
+0.0.0.282	File_Modified_Date		N NTY	File last modification date				2026-01-02 03:04:05 UTC
+0.0.0.283	File_Modified_Date_Local		N NTY	File last modification date (local)				2026-01-02 03:04:05
+0.2.0.0	Count		N NI	Count				285
+0.2.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.2.0.3	StreamKind		N NT	Kind of stream				Audio
+0.2.0.4	StreamKind/String		N NT	Kind of stream				Audio
+0.2.0.5	StreamKindID		N NI	Stream identifier				0
+0.2.0.18	Format		N YTY	Format				ADPCM
+0.2.0.19	Format/String		Y NT	Format				ADPCM
+0.2.0.22	Format_Commercial		N NT	Commercial name				ADPCM
+0.2.0.48	CodecID		Y YTY	Codec ID				8-bit mu-law
+0.2.0.70	Duration	 ms	N YFY	Duration	 ms			1000
+0.2.0.71	Duration/String		Y NT	Duration				1 s 0 ms
+0.2.0.72	Duration/String1		N NT	Duration				1 s 0 ms
+0.2.0.73	Duration/String2		N NT	Duration				1 s 0 ms
+0.2.0.74	Duration/String3		N NT	Duration				00:00:01.000
+0.2.0.76	Duration/String5		N NT	Duration				00:00:01.000
+0.2.0.112	BitRate_Mode		N YTY	Bit rate mode				CBR
+0.2.0.113	BitRate_Mode/String		Y NT	Bit rate mode				Constant
+0.2.0.114	BitRate	 bps	N YFY	Bit rate	 b/s			768000
+0.2.0.115	BitRate/String		Y NT	Bit rate				768 kb/s
+0.2.0.124	Channel(s)	 channel	N YIY	Channel(s)	 channel			2
+0.2.0.125	Channel(s)/String		Y NT	Channel(s)				2 channels
+0.2.0.140	SamplingRate	 Hz	N YFY	Sampling rate	 Hz			48000
+0.2.0.141	SamplingRate/String		Y NT	Sampling rate				48.0 kHz
+0.2.0.142	SamplingCount		N YIY	Samples count				48000
+0.2.0.204	StreamSize	 byte	N YIY	Stream size	 byte			96000
+0.2.0.205	StreamSize/String		Y NT	Stream size				93.8 KiB (100%)
+0.2.0.206	StreamSize/String1		N NT	Stream size				94 KiB
+0.2.0.207	StreamSize/String2		N NT	Stream size				94 KiB
+0.2.0.208	StreamSize/String3		N NT	Stream size				93.8 KiB
+0.2.0.209	StreamSize/String4		N NT	Stream size				93.75 KiB
+0.2.0.210	StreamSize/String5		N NT	Stream size				93.8 KiB (100%)
+0.2.0.211	StreamSize_Proportion		N NT	Proportion of this stream				0.99971

@@ -1,0 +1,564 @@
+{
+ "h264_23976.mp4": {
+  "General": [
+   {
+    "Format": [
+     "MP4",
+     "MPEG-4"
+    ]
+   }
+  ],
+  "Video": [
+   {
+    "Format": "AVC",
+    "Width": 640,
+    "Height": 360,
+    "FrameRate": "23.976",
+    "FrameCount": 48,
+    "ScanType": "Progressive",
+    "ColorSpace": "YUV",
+    "ChromaSubsampling": "4:2:0",
+    "BitDepth": 8,
+    "Duration": 2002,
+    "DisplayAspectRatio": "1.778",
+    "transfer_characteristics": "BT.709"
+   }
+  ]
+ },
+ "hevc_25.mp4": {
+  "General": [
+   {
+    "Format": [
+     "MP4",
+     "MPEG-4"
+    ]
+   }
+  ],
+  "Video": [
+   {
+    "Format": "HEVC",
+    "Width": 640,
+    "Height": 360,
+    "FrameRate": "25.000",
+    "FrameCount": 50,
+    "BitDepth": 8,
+    "Duration": 2000
+   }
+  ]
+ },
+ "hevc_hdr_30.mov": {
+  "General": [
+   {
+    "Format": [
+     "QuickTime",
+     "MPEG-4"
+    ]
+   }
+  ],
+  "Video": [
+   {
+    "Format": "HEVC",
+    "BitDepth": 10,
+    "FrameRate": "30.000",
+    "FrameCount": 30,
+    "colour_primaries": "BT.2020",
+    "transfer_characteristics": "PQ",
+    "matrix_coefficients": "BT.2020 non-constant",
+    "Duration": 1000
+   }
+  ]
+ },
+ "prores_2997.mov": {
+  "Video": [
+   {
+    "Format": "ProRes",
+    "Format_Profile": "422",
+    "Width": 320,
+    "Height": 180,
+    "FrameRate": "29.970",
+    "FrameCount": 5,
+    "ChromaSubsampling": "4:2:2"
+   }
+  ]
+ },
+ "jpeg_25.mov": {
+  "Video": [
+   {
+    "Format": "JPEG",
+    "Width": 320,
+    "Height": 240,
+    "FrameRate": "25.000",
+    "DisplayAspectRatio": "1.333",
+    "FrameCount": 5
+   }
+  ]
+ },
+ "pcm_44100_16_stereo.wav": {
+  "General": [
+   {
+    "Format": "Wave"
+   }
+  ],
+  "Audio": [
+   {
+    "Format": "PCM",
+    "SamplingRate": 44100,
+    "BitDepth": 16,
+    "BitRate": 1411200,
+    "Duration": 1000,
+    "SamplingCount": 44100,
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "aac.m4a": {
+  "Audio": [
+   {
+    "SamplingRate": 48000,
+    "Format": "AAC",
+    "Compression_Mode": "Lossy",
+    "Format_AdditionalFeatures": "LC",
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "he_aac.m4a": {
+  "Audio": [
+   {
+    "SamplingRate": 48000,
+    "Format": "AAC",
+    "Compression_Mode": "Lossy",
+    "Format_AdditionalFeatures": "LC SBR",
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "aac.aac": {
+  "Audio": [
+   {
+    "SamplingRate": 48000,
+    "Format": "AAC",
+    "Compression_Mode": "Lossy",
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "alac.m4a": {
+  "Audio": [
+   {
+    "SamplingRate": 48000,
+    "Format": "ALAC",
+    "BitDepth": 24,
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "flac.flac": {
+  "Audio": [
+   {
+    "SamplingRate": 48000,
+    "Format": "FLAC",
+    "BitDepth": 24,
+    "Compression_Mode": "Lossless",
+    "Duration": 1000,
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "flac_6ch.flac": {
+  "Audio": [
+   {
+    "SamplingRate": 48000,
+    "Format": "FLAC",
+    "BitDepth": 24,
+    "Channel(s)": 6
+   }
+  ]
+ },
+ "pcm.aiff": {
+  "Audio": [
+   {
+    "SamplingRate": 48000,
+    "Format": "PCM",
+    "BitDepth": 24,
+    "Format_Settings_Endianness": "Big",
+    "Duration": 1000,
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "pcm.caf": {
+  "Audio": [
+   {
+    "SamplingRate": 48000,
+    "Format": "PCM",
+    "BitDepth": 32,
+    "BitRate": 3072000,
+    "Duration": 1000,
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "ulaw.au": {
+  "Audio": [
+   {
+    "SamplingRate": 48000,
+    "Format": "ADPCM",
+    "BitRate": 768000,
+    "Duration": 1000,
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "pcm.au": {
+  "Audio": [
+   {
+    "SamplingRate": 48000,
+    "Format": "PCM",
+    "BitRate": 1536000,
+    "Duration": 1000,
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "opus.caf": {
+  "Audio": [
+   {
+    "SamplingRate": 48000,
+    "Format": [
+     "Opus",
+     "opus"
+    ],
+    "Duration": 1000,
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "pcm.w64": {
+  "Audio": [
+   {
+    "SamplingRate": 48000,
+    "Format": "PCM",
+    "BitDepth": 16,
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "adm_bwf.wav": {
+  "General": [
+   {
+    "Format": "Wave",
+    "Producer": "MediaInfo tests",
+    "Description": "Test tone"
+   }
+  ],
+  "Audio": [
+   {
+    "Format": "PCM",
+    "BitDepth": 24,
+    "SamplingRate": 48000,
+    "Channel(s)": 3
+   }
+  ],
+  "Reports": {
+   "Summary": "1 programs, 2 objects"
+  }
+ },
+ "mp3_id3.mp3": {
+  "General": [
+   {
+    "Format": "MPEG Audio",
+    "Title": "Test Title",
+    "Performer": "Test Artist",
+    "Album": "Test Album",
+    "Track/Position": 3,
+    "Track/Position_Total": 12
+   }
+  ],
+  "Audio": [
+   {
+    "Format": "MPEG Audio",
+    "Format_Profile": "Layer 3",
+    "BitRate": 128000,
+    "SamplingRate": 44100,
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "movie.mkv": {
+  "General": [
+   {
+    "Format": "Matroska",
+    "Title": "Test Movie: a “quoted” title",
+    "Duration": 2002,
+    "VideoCount": 1,
+    "AudioCount": 1,
+    "TextCount": 2,
+    "MenuCount": 1,
+    "DIRECTOR": "Test Director",
+    "Encoded_Application_Name": "make-samples"
+   }
+  ],
+  "Video": [
+   {
+    "Format": "AVC",
+    "Width": 640,
+    "Height": 360,
+    "FrameRate": "23.976",
+    "Title": "Main feature",
+    "Default": "Yes"
+   }
+  ],
+  "Audio": [
+   {
+    "Format": "PCM",
+    "SamplingRate": 48000,
+    "BitDepth": 16,
+    "Language": "en",
+    "Title": "Stereo",
+    "Channel(s)": 2
+   }
+  ],
+  "Text": [
+   {
+    "Format": "UTF-8",
+    "Language": "en",
+    "Forced": "Yes",
+    "Default": "No",
+    "Title": "Signs & Songs"
+   },
+   {
+    "Format": "UTF-8",
+    "Language": "fr",
+    "Forced": "No",
+    "Title": "Français"
+   }
+  ],
+  "Menu": [
+   {
+    "00:00:00.000": "en:Opening",
+    "00:00:00.500": "en:Chapter two",
+    "00:00:01.500": "en:Credits"
+   }
+  ]
+ },
+ "hevc.mkv": {
+  "General": [
+   {
+    "Format": "Matroska"
+   }
+  ],
+  "Video": [
+   {
+    "Format": "HEVC",
+    "Width": 640,
+    "Height": 360,
+    "FrameRate": "25.000"
+   }
+  ]
+ },
+ "flac.mka": {
+  "Audio": [
+   {
+    "Format": "FLAC",
+    "SamplingRate": 48000,
+    "BitDepth": 24,
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "broadcast.ts": {
+  "General": [
+   {
+    "Format": "MPEG-TS",
+    "VideoCount": 1,
+    "AudioCount": 1
+   }
+  ],
+  "Video": [
+   {
+    "Format": "AVC",
+    "Width": 640,
+    "Height": 360,
+    "ID": 256
+   }
+  ],
+  "Audio": [
+   {
+    "Format": "AAC",
+    "SamplingRate": 48000,
+    "ID": 257,
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "mjpeg.avi": {
+  "General": [
+   {
+    "Format": "AVI"
+   }
+  ],
+  "Video": [
+   {
+    "Format": "JPEG",
+    "Width": 320,
+    "Height": 240,
+    "FrameRate": "25.000",
+    "FrameCount": 5
+   }
+  ],
+  "Audio": [
+   {
+    "Format": "PCM",
+    "SamplingRate": 44100,
+    "BitDepth": 16,
+    "Channel(s)": 2
+   }
+  ]
+ },
+ "image.jpg": {
+  "Image": [
+   {
+    "Width": 120,
+    "Height": 80,
+    "Format": "JPEG"
+   }
+  ]
+ },
+ "image.heic": {
+  "Image": [
+   {
+    "Width": 120,
+    "Height": 80
+   }
+  ]
+ },
+ "image.tiff": {
+  "Image": [
+   {
+    "Width": 120,
+    "Height": 80,
+    "Format": "Raw"
+   }
+  ]
+ },
+ "image.gif": {
+  "Image": [
+   {
+    "Width": 120,
+    "Height": 80,
+    "Format": "GIF"
+   }
+  ]
+ },
+ "image.bmp": {
+  "Image": [
+   {
+    "Width": 120,
+    "Height": 80,
+    "Format": "Raw"
+   }
+  ]
+ },
+ "image.jp2": {
+  "Image": [
+   {
+    "Width": 120,
+    "Height": 80,
+    "Format": "JPEG 2000"
+   }
+  ]
+ },
+ "image.psd": {
+  "Image": [
+   {
+    "Width": 120,
+    "Height": 80,
+    "Format": "PSD"
+   }
+  ]
+ },
+ "image.png": {
+  "General": [
+   {
+    "Format": "PNG"
+   }
+  ],
+  "Image": [
+   {
+    "Format": "PNG",
+    "Width": 120,
+    "Height": 80,
+    "BitDepth": 8,
+    "ColorSpace": "RGB"
+   }
+  ]
+ },
+ "image.jxl": {
+  "General": [
+   {
+    "Format": "JPEG XL",
+    "Encoded_Application": "Brotli Editor 9"
+   }
+  ],
+  "Image": [
+   {
+    "Format": "JPEG XL",
+    "Width": 120,
+    "Height": 80
+   }
+  ],
+  "Reports": {
+   "Text": "Brotli Cameras Model 7932"
+  }
+ },
+ "subtitles.srt": {
+  "Text": [
+   {
+    "Format": "SubRip"
+   }
+  ]
+ },
+ "subtitles.vtt": {
+  "Text": [
+   {
+    "Format": "WebVTT"
+   }
+  ]
+ },
+ "subtitles.ttml": {
+  "Text": [
+   {
+    "Format": "TTML"
+   }
+  ]
+ },
+ "captions.scc": {
+  "Text": [
+   {
+    "Format": "EIA-608"
+   }
+  ]
+ },
+ "Ünïcödé – 日本語 😀 (1) & 'quoted'.png": {
+  "Image": [
+   {
+    "Format": "PNG",
+    "Width": 120,
+    "Height": 80
+   }
+  ]
+ },
+ "not_media.bin": {
+  "General": [
+   {
+    "FileSize": 1024
+   }
+  ]
+ },
+ "empty.mp4": {
+  "General": [
+   {}
+  ]
+ }
+}

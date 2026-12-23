@@ -1,0 +1,215 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: avenged110 <patches@localhost>
+Date: Mon, 21 Dec 2026 21:49:22 -0800
+Subject: [PATCH] American English in the texts of reports
+
+Genres and services of broadcasts, sources of pictures and recordings, descriptions of
+codecs, summaries of tracks and three conformance messages were in British English, everything else in American.
+
+Only texts for people. The names of fields, elements and formats (such as colour_primaries or
+audioProgramme) come from the standards and stay as they are, and so do the values that a
+standard asks for.
+
+Samples: adm_bwf.wav
+---
+ .../Source/MediaInfo/Audio/File_Dsdiff.cpp     |  2 +-
+ .../MediaInfo/MediaInfo_Config_Automatic.cpp   | 18 +++++++++---------
+ .../MediaInfo/MediaInfo_Conformance_List.h     |  6 +++---
+ .../Multiple/File_Mpeg_Descriptors.cpp         | 16 ++++++++--------
+ .../Source/MediaInfo/Tag/File_Id3v2.cpp        |  2 +-
+ MediaInfoLib/Source/MediaInfo/Tag/File_Xmp.cpp |  6 +++---
+ 6 files changed, 25 insertions(+), 25 deletions(-)
+
+diff --git a/MediaInfoLib/Source/MediaInfo/Audio/File_Dsdiff.cpp b/MediaInfoLib/Source/MediaInfo/Audio/File_Dsdiff.cpp
+index 32c10fe..588ade0 100644
+--- a/MediaInfoLib/Source/MediaInfo/Audio/File_Dsdiff.cpp
++++ b/MediaInfoLib/Source/MediaInfo/Audio/File_Dsdiff.cpp
+@@ -413,7 +413,7 @@ void File_Dsdiff::DSD__COMT()
+                     switch (cmtRef)
+                     {
+                         case 0 : Fill(Stream_General, 0, General_OriginalSourceForm, __T("DSD recording, ")+comment); break;
+-                        case 1 : Fill(Stream_General, 0, General_OriginalSourceForm, __T("Analogue recording, ")+comment); break;
++                        case 1 : Fill(Stream_General, 0, General_OriginalSourceForm, __T("Analog recording, ")+comment); break;
+                         case 2 : Fill(Stream_General, 0, General_OriginalSourceForm, __T("PCM recording, ")+comment); break;
+                         default: Fill(Stream_General, 0, General_OriginalSourceForm, Ztring::ToZtring(cmtRef)+__T(", ")+comment);
+                     }
+diff --git a/MediaInfoLib/Source/MediaInfo/MediaInfo_Config_Automatic.cpp b/MediaInfoLib/Source/MediaInfo/MediaInfo_Config_Automatic.cpp
+index 476bd8b..7fa879f 100644
+--- a/MediaInfoLib/Source/MediaInfo/MediaInfo_Config_Automatic.cpp
++++ b/MediaInfoLib/Source/MediaInfo/MediaInfo_Config_Automatic.cpp
+@@ -2030,7 +2030,7 @@ void MediaInfo_Config_CodecID_Video_Riff (InfoMap &Info)
+ {
+     Info.Separator_Set(0, __T("\n"));
+     Info.Write(Ztring().From_UTF8(
+-    "0x00000000;RGB;;Basic Windows bitmap format. 1, 4 and 8 bpp versions are palettised. 16, 24 and 32bpp contain raw RGB samples;http://www.fourcc.org/indexrgb.htm\n"
++    "0x00000000;RGB;;Basic Windows bitmap format. 1, 4 and 8 bpp versions are palettized. 16, 24 and 32bpp contain raw RGB samples;http://www.fourcc.org/indexrgb.htm\n"
+     "0x01000000;RLE;;Run length encoded 8bpp RGB image;http://www.fourcc.org/indexrgb.htm\n"
+     "0x02000010;MPEG Video;;;;;;YUV;4:2:0\n"
+     "0x02000000;RLE;;Run length encoded 4bpp RGB image;http://www.fourcc.org/indexrgb.htm\n"
+@@ -2270,7 +2270,7 @@ void MediaInfo_Config_CodecID_Video_Riff (InfoMap &Info)
+     "GPEG;JPEG;Gabest;;http://sourceforge.net/project/showfiles.php?group_id=82303&package_id=84358;;;YUV\n"
+     "GPJM;JPEG;Pinnacle;;;;;YUV\n"
+     "GREY;YUV;;Simple grayscale video;http://www.fourcc.org/indexyuv.htm;;;YUV\n"
+-    "GWLT;MS GWLT;;Microsoft Greyscale WLT DIB\n"
++    "GWLT;MS GWLT;;Microsoft Grayscale WLT DIB\n"
+     "GXVE;ViVD V2;SoftMedia\n"
+     "H260;H.260\n"
+     "H261;H.261\n"
+@@ -2668,8 +2668,8 @@ void MediaInfo_Config_CodecID_Video_Riff (InfoMap &Info)
+     "VP72;VP7;On2\n"
+     "VP80;VP8;;;http://www.webmproject.org;;;YUV;4:2:0\n"
+     "VP90;VP9;;;http://www.webmproject.org\n"
+-    "VQC1;Vector 1;;Vector-quantised 1 (high compression) http://eprints.ecs.soton.ac.uk/archive/00001310/01/VTC97-js.pdf\n"
+-    "VQC2;Vector 2;;Vector-quantised 2 (high robustness against channel errors) http://eprints.ecs.soton.ac.uk/archive/00001310/01/VTC97-js.pdf\n"
++    "VQC1;Vector 1;;Vector-quantized 1 (high compression) http://eprints.ecs.soton.ac.uk/archive/00001310/01/VTC97-js.pdf\n"
++    "VQC2;Vector 2;;Vector-quantized 2 (high robustness against channel errors) http://eprints.ecs.soton.ac.uk/archive/00001310/01/VTC97-js.pdf\n"
+     "VQJP;VQ630;;Dual-mode digital camera\n"
+     "VQS4;VQ110;;DV camera\n"
+     "VR21;YUV;BlckMagic;BlackMagic YUV (Quick Time);;;;YUV\n"
+@@ -3232,7 +3232,7 @@ void MediaInfo_Config_Codec (InfoMap &Info)
+     " JPG;JPEG;4CC;V;JPEG\n"
+     " PNG;PNG;4CC;V;RGB\n"
+     " RAW;RGB;4CC;V;RGB;;Uncompressed;http://www.fourcc.org/indexrgb.htm\n"
+-    " RGB;RGB;4CC;V;RGB;;Uncompressed. Basic Windows bitmap format. 1, 4 and 8 bpp versions are palettised. 16, 24 and 32bpp contain Uncompressed RGB samples.;http://www.fourcc.org/indexrgb.htm\n"
++    " RGB;RGB;4CC;V;RGB;;Uncompressed. Basic Windows bitmap format. 1, 4 and 8 bpp versions are palettized. 16, 24 and 32bpp contain Uncompressed RGB samples.;http://www.fourcc.org/indexrgb.htm\n"
+     " RL4;RGB;4CC;V;RGB;;RLE 4bpp;http://www.fourcc.org/indexrgb.htm\n"
+     " RL8;RGB;4CC;V;RGB;;RLE 8bpp;http://www.fourcc.org/indexrgb.htm\n"
+     "1978;RGB;4CC;V;JPEG;;A.M.Paredes predictor;http://www.pegasusimaging.com/cgi-bin/download2.cgi?LVIDB\n"
+@@ -3449,7 +3449,7 @@ void MediaInfo_Config_Codec (InfoMap &Info)
+     "GPEG;Gabest;4CC;V;JPEG;;JPEG by Gabest (with floating point);http://sourceforge.net/project/showfiles.php?group_id=82303&package_id=84358\n"
+     "GPJM;Pinnacle JPEG;4CC;V;JPEG;;Pinnacle ReelTime JPEG\n"
+     "GREY;YUV;4CC;V;YUV;;Simple grayscale video;http://www.fourcc.org/indexyuv.htm\n"
+-    "GWLT;MS GWLT;4CC;V;;;Microsoft Greyscale WLT DIB\n"
++    "GWLT;MS GWLT;4CC;V;;;Microsoft Grayscale WLT DIB\n"
+     "GXVE;ViVD V2;4CC;V;;;SoftMedia\n"
+     "H260;Intel H.260;4CC;V;;;Intel H.260\n"
+     "H261;Intel H.261;4CC;V;;;Intel H.261\n"
+@@ -3857,8 +3857,8 @@ void MediaInfo_Config_Codec (InfoMap &Info)
+     "VP70;VP7;4CC;V;;;On2 TrueMotion VP7\n"
+     "VP71;VP7;4CC;V;;;On2 TrueMotion VP7\n"
+     "VP72;VP7;4CC;V;;;On2 TrueMotion VP7\n"
+-    "VQC1;Vector 1;4CC;V;;;Vector-quantised 1 (high compression) http://eprints.ecs.soton.ac.uk/archive/00001310/01/VTC97-js.pdf\n"
+-    "VQC2;Vector 2;4CC;V;;;Vector-quantised 2 (high robustness against channel errors) http://eprints.ecs.soton.ac.uk/archive/00001310/01/VTC97-js.pdf\n"
++    "VQC1;Vector 1;4CC;V;;;Vector-quantized 1 (high compression) http://eprints.ecs.soton.ac.uk/archive/00001310/01/VTC97-js.pdf\n"
++    "VQC2;Vector 2;4CC;V;;;Vector-quantized 2 (high robustness against channel errors) http://eprints.ecs.soton.ac.uk/archive/00001310/01/VTC97-js.pdf\n"
+     "VQJP;VQ630;4CC;V;;;Dual-mode digital camera\n"
+     "VQS4;VQ110;4CC;V;;;DV camera\n"
+     "VR21;BlckMagic YUV;4CC;V;YUV;;BlackMagic YUV (Quick Time)\n"
+@@ -6978,7 +6978,7 @@ void MediaInfo_Config_Summary (ZtringListList &Info)
+     Info.Write(Ztring().From_UTF8(
+     "General;[%Format/String%][ (%Format_Profile%)][ (%Format_Commercial_IfAny%)]$if(%Format/String%,$: $)%FileSize/String%[, %Duration/String%]$if(%ConformanceErrors%, \\(%ConformanceErrors% conformance errors\\))$if(%ConformanceWarnings%, \\(%ConformanceWarnings% conformance warnings\\))\n"
+     "Video;[%Language/String%, ][%BitRate/String%$if(%BitRate_Nominal/String%, \\(%BitRate_Nominal/String%\\)), ][%Width%*][%Height%][ (%DisplayAspectRatio/String%), ][$at$ %FrameRate/String%, ][%Format/String%][ (%CodecID/Hint%)][ (%Standard%)]$if(%MuxingMode%, \\(%MuxingMode%\\))$if(%Format_Version%, \\(%Format_Version%\\))$if(%Format_Profile%, \\(%Format_Profile%\\))$if(%Format_Settings%, \\(%Format_Settings%\\))[ (%Format_Commercial_IfAny%)][, %HDR_Format_Commercial%]$if(%ConformanceErrors%, \\(%ConformanceErrors% conformance errors\\))$if(%ConformanceWarnings%, \\(%ConformanceWarnings% conformance warnings\\))\n"
+-    "Audio;[%Language/String%, ][%BitRate/String%$if(%BitRate_Nominal/String%, \\(%BitRate_Nominal/String%\\)), ][%SamplingRate/String%, ][%BitDepth/String%, ][%Channel(s)_Original/String%  / ][%Channel(s)/String%, ][%Format/String%][ (%CodecID/Hint%)]$if(%MuxingMode%, \\(%MuxingMode%\\))$if(%Format_Version%, \\(%Format_Version%\\))$if(%Format_Profile%, \\(%Format_Profile%\\))$if(%Format_Settings%, \\(%Format_Settings%\\))[ (%Format_Commercial_IfAny%)][, %NumberOfProgrammes% programmes][, %NumberOfObjects% objects][, %NumberOfPresentations% presentations][, %NumberOfSubstreams% substreams][ (%AdmProfile_Format% ADM profile)]$if(%ConformanceErrors%, \\(%ConformanceErrors% conformance errors\\))$if(%ConformanceWarnings%, \\(%ConformanceWarnings% conformance warnings\\))\n"
++    "Audio;[%Language/String%, ][%BitRate/String%$if(%BitRate_Nominal/String%, \\(%BitRate_Nominal/String%\\)), ][%SamplingRate/String%, ][%BitDepth/String%, ][%Channel(s)_Original/String%  / ][%Channel(s)/String%, ][%Format/String%][ (%CodecID/Hint%)]$if(%MuxingMode%, \\(%MuxingMode%\\))$if(%Format_Version%, \\(%Format_Version%\\))$if(%Format_Profile%, \\(%Format_Profile%\\))$if(%Format_Settings%, \\(%Format_Settings%\\))[ (%Format_Commercial_IfAny%)][, %NumberOfProgrammes% programs][, %NumberOfObjects% objects][, %NumberOfPresentations% presentations][, %NumberOfSubstreams% substreams][ (%AdmProfile_Format% ADM profile)]$if(%ConformanceErrors%, \\(%ConformanceErrors% conformance errors\\))$if(%ConformanceWarnings%, \\(%ConformanceWarnings% conformance warnings\\))\n"
+     "Text;[%Language/String%, ][%Format/String%][ (%Format_Commercial_IfAny%)]$if(%MuxingMode%, \\(%MuxingMode%\\))$if(%ConformanceErrors%, \\(%ConformanceErrors% conformance errors\\))$if(%ConformanceWarnings%, \\(%ConformanceWarnings% conformance warnings\\))\n"
+     "Image;[%Language/String%, ][%Width%*][%Height%][ (%DisplayAspectRatio/String%)][, %Format/String%]$if(%ConformanceErrors%, \\(%ConformanceErrors% conformance errors\\))$if(%ConformanceWarnings%, \\(%ConformanceWarnings% conformance warnings\\))\n"
+     "Chapters;[%Language/String%, ]%Total% chapters[, %Format/String%][ (%Format_Commercial_IfAny%)]$if(%ConformanceErrors%, \\(%ConformanceErrors% conformance errors\\))$if(%ConformanceWarnings%, \\(%ConformanceWarnings% conformance warnings\\))\n"
+diff --git a/MediaInfoLib/Source/MediaInfo/MediaInfo_Conformance_List.h b/MediaInfoLib/Source/MediaInfo/MediaInfo_Conformance_List.h
+index 8991139..8984102 100644
+--- a/MediaInfoLib/Source/MediaInfo/MediaInfo_Conformance_List.h
++++ b/MediaInfoLib/Source/MediaInfo/MediaInfo_Conformance_List.h
+@@ -696,7 +696,7 @@ CONFORMANCE_MESSAGE(Mxf_TrackKind_NotSupported,
+ CONFORMANCE_MESSAGE(Mxf_ARD_ZDFProfile_NotSupportedContent,                         Conformance_Information,    "MXF MxfProfile",                           "No ARD_ZDF profile is known for this kind of content|actual: {actual}")
+ CONFORMANCE_MESSAGE(Mxf_VideoStream_Missing,                                        Conformance_Error,          "MXF MxfProfile",                           "Video stream is not present")
+ CONFORMANCE_MESSAGE(Mxf_VideoBitstreamField_Wrong,                                  Conformance_Error,          "MXF MxfProfile",                           "Video bitstream field {name} is not permitted|actual: {actual}|expected: {expected}")
+-CONFORMANCE_MESSAGE(Mxf_VideoBitstreamColourDescription_Wrong,                      Conformance_Error,          "MXF MxfProfile",                           "Video bitstream colour description is not HDR (HLG or PQ) with BT.2020 or SDR with BT.709|actual: {actual} and {transfer_characteristics} and {matrix_coefficients}")
++CONFORMANCE_MESSAGE(Mxf_VideoBitstreamColourDescription_Wrong,                      Conformance_Error,          "MXF MxfProfile",                           "Video bitstream color description is not HDR (HLG or PQ) with BT.2020 or SDR with BT.709|actual: {actual} and {transfer_characteristics} and {matrix_coefficients}")
+ CONFORMANCE_MESSAGE(Mxf_VideoStream_WrongFirstPicture,                              Conformance_Error,          "MXF MxfProfile",                           "Video stream does not start with an I picture|actual: {actual}")
+ CONFORMANCE_MESSAGE(Mxf_VideoPictureType_WrongNotI,                                 Conformance_Error,          "MXF MxfProfile",                           "Video picture is not I")
+ CONFORMANCE_MESSAGE(Mxf_VideoSPSPPS_MissingInPicture,                               Conformance_Error,          "MXF MxfProfile",                           "Video SPS or PPS is not present in a picture")
+@@ -1526,7 +1526,7 @@ CONFORMANCE_MESSAGE(Adm_positionOffset_NotPermittedNotTopLevel,
+ CONFORMANCE_MESSAGE(Adm_alternativeValueSet_NotPermittedNotTopLevel,                Conformance_Error,          "audioObject{i} alternativeValueSet",       "alternativeValueSet element is not permitted, this is not a top-level audioObject")
+ CONFORMANCE_MESSAGE(Adm_audioObjectStart_Missing,                                   Conformance_Error,          "audioObject{i} start",                     "start attribute is not present")
+ CONFORMANCE_MESSAGE(Adm_audioObjectStart_NotPermitted,                              Conformance_Error,          "audioObject{i} start",                     "start attribute value is not permitted|actual: \"{actual}\"|expected: \"00:00:00.00000\"")
+-CONFORMANCE_MESSAGE(Adm_audioObjectDuration_MismatchProgramme,                      Conformance_Error,          "audioObject{i} duration",                  "duration attribute value does not match programme start attribute value and end attribute value|actual: \"{duration}\"|expected: \"{expected}\"")
++CONFORMANCE_MESSAGE(Adm_audioObjectDuration_MismatchProgramme,                      Conformance_Error,          "audioObject{i} duration",                  "duration attribute value does not match program start attribute value and end attribute value|actual: \"{duration}\"|expected: \"{expected}\"")
+ CONFORMANCE_MESSAGE(Adm_interact_NotPermitted,                                      Conformance_Error,          "audioObject{i} interact",                  "interact attribute value is not permitted|actual: \"{actual}\"|expected: 0")
+ CONFORMANCE_MESSAGE(Adm_disableDucking_NotPermitted,                                Conformance_Error,          "audioObject{i} disableDucking",            "disableDucking attribute value is not permitted|actual: \"{actual}\"|expected: 1")
+ CONFORMANCE_MESSAGE(Adm_audioObjectIDwwww_NotPermitted,                             Conformance_Error,          "audioObject{i} audioObjectID",             "audioObjectID attribute wwww value is not permitted|actual: \"{actual}\"|expected: {expected}")
+@@ -1657,7 +1657,7 @@ CONFORMANCE_MESSAGE(Adm_audioObjectIDRef_NotRecommendedTimeLimited,
+ CONFORMANCE_MESSAGE(Adm_audioObjectDuration_LessThanMinimum,                        Conformance_Warning,        "{path} duration",                          "duration attribute value in ms is less than the minimum duration|expected: >=100")
+ CONFORMANCE_MESSAGE(Adm_interact_NotRecommendedComplementaryLeader,                 Conformance_Warning,        "{path} interact",                          "interact attribute value is not 1 but this audioObject contains audioComplementaryObjectIDRef")
+ CONFORMANCE_MESSAGE(Adm_interact_NotRecommendedComplementaryMember,                 Conformance_Warning,        "{path} interact",                          "interact attribute value is not 1 but this audioObject is in a complementary group")
+-CONFORMANCE_MESSAGE(Adm_audioObjectImportance_NotRecommendedConstant,               Conformance_Warning,        "{path} importance",                        "importance attribute has the same value for all audioObject elements, no prioritisation is possible")
++CONFORMANCE_MESSAGE(Adm_audioObjectImportance_NotRecommendedConstant,               Conformance_Warning,        "{path} importance",                        "importance attribute has the same value for all audioObject elements, no prioritization is possible")
+ CONFORMANCE_MESSAGE(Adm_dialogue_MismatchAudioContent,                              Conformance_Warning,        "{path} dialogue",                          "dialogue attribute value does not match the dialogue element value of audioContent \"{audioContentID}\"|actual: \"{actual}\"|expected: \"{expected}\"")
+ CONFORMANCE_MESSAGE(Adm_speakerLabel_Duplicate,                                     Conformance_Warning,        "{path} speakerLabel",                      "speakerLabel value is not unique, it is also used by audioChannelFormat \"{audioChannelFormatID}\"|actual: \"{actual}\"")
+ CONFORMANCE_MESSAGE(Adm_LayerAudioObjectCount_NotRecommendedNotLess,                Conformance_Warning,        "{path} GeneralCompliance",                 "Layer {layer} audioObject count is not less than Layer {previous_layer} audioObject count|actual: {actual}|expected: <{expected}")
+diff --git a/MediaInfoLib/Source/MediaInfo/Multiple/File_Mpeg_Descriptors.cpp b/MediaInfoLib/Source/MediaInfo/Multiple/File_Mpeg_Descriptors.cpp
+index 4bb4c89..eb12c81 100644
+--- a/MediaInfoLib/Source/MediaInfo/Multiple/File_Mpeg_Descriptors.cpp
++++ b/MediaInfoLib/Source/MediaInfo/Multiple/File_Mpeg_Descriptors.cpp
+@@ -198,7 +198,7 @@ const char* Mpeg_Descriptors_teletext_type_more(int8u teletext_type)
+     switch (teletext_type)
+     {
+         case 0x03 : return "Additional information page";
+-        case 0x04 : return "Programme schedule page";
++        case 0x04 : return "Program schedule page";
+         case 0x05 : return "For hearing impaired people";
+         default   : return "";
+     }
+@@ -213,7 +213,7 @@ const char* Mpeg_Descriptors_content_nibble_level_1(int8u content_nibble_level_1
+         case 0x02 : return "news/current affairs";
+         case 0x03 : return "show/game show";
+         case 0x04 : return "sports";
+-        case 0x05 : return "children's/youth programmes";
++        case 0x05 : return "children's/youth programs";
+         case 0x06 : return "music/ballet/dance";
+         case 0x07 : return "arts/culture (without music)";
+         case 0x08 : return "social/political issues/economics";
+@@ -310,11 +310,11 @@ const char* Mpeg_Descriptors_content_nibble_level_2_05(int8u content_nibble_leve
+ {
+     switch (content_nibble_level_2)
+     {
+-        case 0x00 : return "children's/youth programmes";
+-        case 0x01 : return "pre-school children's programmes";
+-        case 0x02 : return "entertainment programmes for 6 to 14";
+-        case 0x03 : return "entertainment programmes for 10 to 16";
+-        case 0x04 : return "informational/educational/school programmes";
++        case 0x00 : return "children's/youth programs";
++        case 0x01 : return "pre-school children's programs";
++        case 0x02 : return "entertainment programs for 6 to 14";
++        case 0x03 : return "entertainment programs for 10 to 16";
++        case 0x04 : return "informational/educational/school programs";
+         case 0x05 : return "cartoons/puppets";
+         default   :
+             if (content_nibble_level_2==0x0F)
+@@ -469,7 +469,7 @@ const char* Mpeg_Descriptors_linkage_type(int8u linkage_type)
+     {
+         case 0x00 : return "reserved for future use";
+         case 0x01 : return "information service";
+-        case 0x02 : return "Electronic Programme Guide (EPG) service";
++        case 0x02 : return "Electronic Program Guide (EPG) service";
+         case 0x03 : return "CA replacement service";
+         case 0x04 : return "transport stream containing complete Network/Bouquet SI";
+         case 0x05 : return "service replacement service";
+diff --git a/MediaInfoLib/Source/MediaInfo/Tag/File_Id3v2.cpp b/MediaInfoLib/Source/MediaInfo/Tag/File_Id3v2.cpp
+index cc9e0e2..7269183 100644
+--- a/MediaInfoLib/Source/MediaInfo/Tag/File_Id3v2.cpp
++++ b/MediaInfoLib/Source/MediaInfo/Tag/File_Id3v2.cpp
+@@ -48,7 +48,7 @@ static const char* Id3v2_PictureType_Data[] =
+     "DuringRecording",
+     "DuringPerformance",
+     "ScreenCapture",
+-    "BrightColouredFish",
++    "BrightColoredFish",
+     "Illustration",
+     "PerformerLogo",
+     "PublisherLogo",
+diff --git a/MediaInfoLib/Source/MediaInfo/Tag/File_Xmp.cpp b/MediaInfoLib/Source/MediaInfo/Tag/File_Xmp.cpp
+index a450707..8955710 100644
+--- a/MediaInfoLib/Source/MediaInfo/Tag/File_Xmp.cpp
++++ b/MediaInfoLib/Source/MediaInfo/Tag/File_Xmp.cpp
+@@ -803,9 +803,9 @@ void File_Xmp::Iptc4xmpExt(const string& name, const string& value)
+     static const DigitalSourceType_mapping DigitalSourceTypes[] = {
+         { "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture", "Digital capture sampled from real life" },
+         { "http://cv.iptc.org/newscodes/digitalsourcetype/computationalCapture", "Multi-frame computational capture sampled from real life" },
+-        { "http://cv.iptc.org/newscodes/digitalsourcetype/negativeFilm", "Digitised from a transparent negative" },
+-        { "http://cv.iptc.org/newscodes/digitalsourcetype/positiveFilm", "Digitised from a transparent positive" },
+-        { "http://cv.iptc.org/newscodes/digitalsourcetype/print", "Digitised from a non-transparent medium" },
++        { "http://cv.iptc.org/newscodes/digitalsourcetype/negativeFilm", "Digitized from a transparent negative" },
++        { "http://cv.iptc.org/newscodes/digitalsourcetype/positiveFilm", "Digitized from a transparent positive" },
++        { "http://cv.iptc.org/newscodes/digitalsourcetype/print", "Digitized from a non-transparent medium" },
+         { "http://cv.iptc.org/newscodes/digitalsourcetype/humanEdits", "Human-edited media" },
+         { "http://cv.iptc.org/newscodes/digitalsourcetype/compositeWithTrainedAlgorithmicMedia", "Edited using Generative AI" },
+         { "http://cv.iptc.org/newscodes/digitalsourcetype/algorithmicallyEnhanced", "Algorithmically-altered media" },

@@ -1,0 +1,106 @@
+files: 1
+0.0.0.0	Count		N NI	Count				360
+0.0.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.0.0.3	StreamKind		N NT	Kind of stream				General
+0.0.0.4	StreamKind/String		N NT	Kind of stream				General
+0.0.0.5	StreamKindID		N NI	Stream identifier				0
+0.0.0.14	UniqueID		N YTY	Unique ID				5233100606242806050955395731361295
+0.0.0.15	UniqueID/String		Y NT	Unique ID				5233100606242806050955395731361295 (0x102030405060708090A0B0C0D0E0F)
+0.0.0.20	AudioCount		N NIY	Count of audio streams				1
+0.0.0.29	Audio_Format_List		N NT	Audio formats				FLAC
+0.0.0.30	Audio_Format_WithHint_List		N NT	Audio formats (with hints)				FLAC
+0.0.0.31	Audio_Codec_List		N NT	Audio codecs		Deprecated		FLAC
+0.0.0.32	Audio_Language_List		N NT	Audio languages				English
+0.0.0.33	Audio_Channels_Total		N NI	Total audio channels				2
+0.0.0.50	CompleteName		Y YT	Complete name				flac.mka
+0.0.0.52	FileNameExtension		N NT	File name extension				flac.mka
+0.0.0.53	FileName		N NT	File name				flac
+0.0.0.54	FileExtension		N NTY	File extension				mka
+0.0.0.60	Format		N YTY	Format				Matroska
+0.0.0.61	Format/String		Y NT	Format				Matroska
+0.0.0.63	Format/Url		N NT	Format/Url				https://matroska.org/downloads/windows.html
+0.0.0.64	Format/Extensions		N NT	Format/Extensions usually used				mkv mk3d mka mks
+0.0.0.65	Format_Commercial		N NT	Commercial name				Matroska
+0.0.0.67	Format_Version		Y YTY	Format version				Version 4
+0.0.0.91	FileSize	 byte	N YTY	File size	 byte			20463
+0.0.0.92	FileSize/String		Y NT	File size				20.0 KiB
+0.0.0.93	FileSize/String1		N NT	File size				20 KiB
+0.0.0.94	FileSize/String2		N NT	File size				20 KiB
+0.0.0.95	FileSize/String3		N NT	File size				20.0 KiB
+0.0.0.96	FileSize/String4		N NT	File size				19.98 KiB
+0.0.0.97	Duration	 ms	N YFY	Duration	 ms			1000
+0.0.0.98	Duration/String		Y NT	Duration				1 s 0 ms
+0.0.0.99	Duration/String1		N NT	Duration				1 s 0 ms
+0.0.0.100	Duration/String2		N NT	Duration				1 s 0 ms
+0.0.0.101	Duration/String3		N NT	Duration				00:00:01.000
+0.0.0.103	Duration/String5		N NT	Duration				00:00:01.000
+0.0.0.118	OverallBitRate_Mode		N YTY	Overall bit rate mode				VBR
+0.0.0.119	OverallBitRate_Mode/String		Y NT	Overall bit rate mode				Variable
+0.0.0.120	OverallBitRate	 bps	N YFY	Overall bit rate	 b/s			163704
+0.0.0.121	OverallBitRate/String		Y NT	Overall bit rate				164 kb/s
+0.0.0.162	IsStreamable		N YTY	Is streamable				Yes
+0.0.0.280	File_Created_Date		N YTY	File creation date				2026-01-02 03:04:05 UTC
+0.0.0.281	File_Created_Date_Local		N YTY	File creation date (local)				2026-01-02 03:04:05
+0.0.0.282	File_Modified_Date		N NTY	File last modification date				2026-01-02 03:04:05 UTC
+0.0.0.283	File_Modified_Date_Local		N NTY	File last modification date (local)				2026-01-02 03:04:05
+0.0.0.287	Encoded_Application		N YTY	Writing application				make-samples 1.0
+0.0.0.288	Encoded_Application/String		Y NT	Writing application				make-samples 1.0
+0.0.0.290	Encoded_Application_Name		N YTY	Writing application name				make-samples
+0.0.0.291	Encoded_Application_Version		N YTY	Writing application version				1.0
+0.0.0.293	Encoded_Library		N YTY	Writing library				make-samples
+0.0.0.294	Encoded_Library/String		Y NT	Writing library				make-samples
+0.2.0.0	Count		N NI	Count				288
+0.2.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.2.0.3	StreamKind		N NT	Kind of stream				Audio
+0.2.0.4	StreamKind/String		N NT	Kind of stream				Audio
+0.2.0.5	StreamKindID		N NI	Stream identifier				0
+0.2.0.7	StreamOrder		N YIY	Stream order				0
+0.2.0.10	ID		N YTY	ID				1
+0.2.0.11	ID/String		Y NT	ID				1
+0.2.0.14	UniqueID		N YTY	Unique ID				1001
+0.2.0.18	Format		N YTY	Format				FLAC
+0.2.0.19	Format/String		Y NT	Format				FLAC
+0.2.0.20	Format/Info		Y NT	Format/Info				Free Lossless Audio Codec
+0.2.0.21	Format/Url		N NT	Format/Url				https://xiph.org/flac/
+0.2.0.22	Format_Commercial		N NT	Commercial name				FLAC
+0.2.0.45	InternetMediaType		N YT	Internet media type				audio/x-flac
+0.2.0.48	CodecID		Y YTY	Codec ID				A_FLAC
+0.2.0.52	CodecID/Url		N NT	Codec ID/Url				https://xiph.org/flac
+0.2.0.70	Duration	 ms	N YFY	Duration	 ms			1000
+0.2.0.71	Duration/String		Y NT	Duration				1 s 0 ms
+0.2.0.72	Duration/String1		N NT	Duration				1 s 0 ms
+0.2.0.73	Duration/String2		N NT	Duration				1 s 0 ms
+0.2.0.74	Duration/String3		N NT	Duration				00:00:01.000
+0.2.0.76	Duration/String5		N NT	Duration				00:00:01.000
+0.2.0.112	BitRate_Mode		N YTY	Bit rate mode				VBR
+0.2.0.113	BitRate_Mode/String		Y NT	Bit rate mode				Variable
+0.2.0.124	Channel(s)	 channel	N YIY	Channel(s)	 channel			2
+0.2.0.125	Channel(s)/String		Y NT	Channel(s)				2 channels
+0.2.0.130	ChannelPositions		N YTY	Channel positions				Front: L R
+0.2.0.132	ChannelPositions/String2		N NT	Channel positions				2/0/0
+0.2.0.136	ChannelLayout		Y YTY	Channel layout				L R
+0.2.0.140	SamplingRate	 Hz	N YFY	Sampling rate	 Hz			48000
+0.2.0.141	SamplingRate/String		Y NT	Sampling rate				48.0 kHz
+0.2.0.142	SamplingCount		N YIY	Samples count				48000
+0.2.0.152	BitDepth	 bit	N YIY	Bit depth	 bit			24
+0.2.0.153	BitDepth/String		Y NT	Bit depth				24 bits
+0.2.0.158	Compression_Mode		N YTY	Compression mode				Lossless
+0.2.0.159	Compression_Mode/String		Y NT	Compression mode				Lossless
+0.2.0.161	Delay	 ms	N YFY	Delay	 ms			0
+0.2.0.165	Delay/String3		N NT	Delay				00:00:00.000
+0.2.0.167	Delay/String5		N NT	Delay				00:00:00.000
+0.2.0.170	Delay_Source		N NTY	Delay, origin				Container
+0.2.0.171	Delay_Source/String		N NT	Delay, origin				Container
+0.2.0.265	Language		N YTY	Language				en
+0.2.0.266	Language/String		Y NT	Language				English
+0.2.0.267	Language/String1		N NT	Language				English
+0.2.0.268	Language/String2		N NT	Language				en
+0.2.0.269	Language/String3		N NT	Language				eng
+0.2.0.270	Language/String4		N NT	Language				en
+0.2.0.276	Default	Yes	N YTY	Default	Yes			Yes
+0.2.0.277	Default/String		Y NT	Default				Yes
+0.2.0.278	Forced	Yes	N YTY	Forced	Yes			No
+0.2.0.279	Forced/String		Y NT	Forced				No
+0.2.0.285	MD5_Unencoded		Y NT	MD5 of the unencoded content				69EA98A4F58C61C359CB6D18E0E96420
+0.2.0.286	SamplingCount_Source		N NTN	Source sample count				General_Duration
+0.2.0.287	Duration_Source		N NTN	Duration source				General_Duration

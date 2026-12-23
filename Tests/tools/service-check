@@ -1,0 +1,55 @@
+#!/bin/zsh
+# MARK: - service-check
+# Copyright © 2026 avenged110.
+# SPDX-License-Identifier: GPL-3.0-only
+#
+# For a Mac on which "Analyze with MediaInfo" opens the app without the file. Needs nothing but this script:
+#
+#   zsh service-check /path/to/a/video.mkv
+#
+# Changes no settings. It opens MediaInfo, once by the service itself, once by you with the shortcut.
+
+[[ -f "$1" ]] || { echo "Usage: zsh service-check /path/to/a/video"; exit 1 }
+file="${1:A}" service="${2:-Analyze with MediaInfo}" app="${3:-MediaInfo}"
+pbs=/System/Library/CoreServices/pbs
+
+copies() {
+    ps -Axo pid=,comm= | grep "/$app.app/Contents/MacOS/$app\$" | while read -r pid program; do
+        bundle="${program%/Contents/MacOS/*}"
+        echo "  running: process $pid, build $(plutil -extract CFBundleVersion raw "$bundle/Contents/Info.plist"), $bundle"
+    done
+}
+if [[ -n "$(copies)" ]]; then echo "Quit $app first, then run this again:"; copies; exit 1; fi
+
+echo "== This Mac"; sw_vers; uname -m
+echo "== Copies of the app"
+{ mdfind "kMDItemFSName == '$app.app'"; ls -d /Applications/$app.app 2>/dev/null } | sort -u | while read -r copy; do
+    echo "$copy: build $(plutil -extract CFBundleVersion raw "$copy/Contents/Info.plist"), $(plutil -extract CFBundleIdentifier raw "$copy/Contents/Info.plist"), quarantine: $(xattr -p com.apple.quarantine "$copy" 2>/dev/null || echo none)"
+done
+echo "== What macOS knows about the service"
+$pbs -dump_pboard 2>/dev/null | awk -v name="$service" '/^ *\{$/ { block = "" } { block = block $0 "\n" } /^    \},?$/ { if (index(block, name)) print block }'
+echo "== Settings of services with this name or shortcut"
+defaults export pbs - 2>/dev/null | plutil -extract NSServicesStatus xml1 -o - - 2>/dev/null | grep -A14 -E "$service" | grep -vE "^--|</?dict>"
+echo "== Shortcuts of apps that have Option-Command-period"
+defaults find NSUserKeyEquivalents 2>/dev/null | grep -E '"?@~\.|~@\.' || echo none
+
+echo; echo "== Test 1: the service without Finder and without the shortcut"
+osascript -l JavaScript - "$service" "$file" <<'J'
+ObjC.import("AppKit")
+function run(a) {
+    const board = $.NSPasteboard.pasteboardWithName("service-check")
+    board.clearContents
+    board.writeObjects($([$.NSURL.fileURLWithPath(a[1])]))
+    return "macOS says: " + ($.NSPerformService(a[0], board) ? "delivered" : "NOT delivered")
+}
+J
+sleep 2; copies
+read "seen?Did $app open with the file? Type yes or no, then Return: "; echo "  answer: $seen"
+echo "Now quit $app, then press Return."; read
+start=$(date "+%Y-%m-%d %H:%M:%S")
+echo "== Test 2: select the same file in Finder and press the shortcut. When $app has opened, come back and press Return."; read
+copies
+read "seen?Did $app open with the file? Type yes or no, then Return: "; echo "  answer: $seen"
+echo "== What macOS logged meanwhile"
+/usr/bin/log show --start "$start" --info --style compact --predicate "(process == \"Finder\" OR process == \"pbs\" OR process == \"$app\" OR process == \"tccd\" OR process == \"sandboxd\" OR process == \"kernel\") AND (eventMessage CONTAINS[c] \"NSService\" OR eventMessage CONTAINS[c] \"fetch_services\" OR eventMessage CONTAINS[c] \"analyzeService\" OR eventMessage CONTAINS[c] \"service provider\" OR (eventMessage CONTAINS \"$app\" AND (eventMessage CONTAINS[c] \"deny\" OR eventMessage CONTAINS[c] \"error\" OR eventMessage CONTAINS[c] \"translocat\")))" 2>/dev/null | cut -c1-260 | tail -40
+echo "== Done. Please copy everything above."

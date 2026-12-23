@@ -1,0 +1,621 @@
+═══ Text ═══
+files: 1
+General
+Complete name                            : image.tiff
+Format                                   : TIFF
+Format/Info                              : Tag Image File Format
+File size                                : 31.4 KiB
+
+Image
+Format                                   : Raw
+Format settings                          : Big
+Width                                    : 120 pixels
+Height                                   : 80 pixels
+Color space                              : RGB
+Bit depth                                : 8 bits
+Compression mode                         : Lossless
+Color range                              : Full
+Color primaries                          : BT.709
+Transfer characteristics                 : sRGB/sYCC
+Matrix coefficients                      : Identity
+ColorSpace_ICC                           : RGB
+colour_primaries_ICC_Description         : sRGB IEC61966-2.1
+
+═══ Text complete ═══
+files: 1
+General
+Count                                    : 360
+Count of stream of this kind             : 1
+Kind of stream                           : General
+Kind of stream                           : General
+Stream identifier                        : 0
+Count of image streams                   : 1
+Image_Format_List                        : Raw
+Image_Format_WithHint_List               : Raw
+Codecs Image                             : Raw
+Complete name                            : image.tiff
+File name extension                      : image.tiff
+File name                                : image
+File extension                           : tiff
+Format                                   : TIFF
+Format                                   : TIFF
+Format/Info                              : Tag Image File Format
+Format/Extensions usually used           : 3fr arw cr2 dcr erf exif kdc mef mos nef nrw pef sr2 srf srw tiff tif
+Commercial name                          : TIFF
+Internet media type                      : image/tiff
+File size                                : 32192
+File size                                : 31.4 KiB
+File size                                : 31 KiB
+File size                                : 31 KiB
+File size                                : 31.4 KiB
+File size                                : 31.44 KiB
+File creation date                       : 2026-01-02 03:04:05 UTC
+File creation date (local)               : 2026-01-02 03:04:05
+File last modification date              : 2026-01-02 03:04:05 UTC
+File last modification date (local)      : 2026-01-02 03:04:05
+
+Image
+Count                                    : 185
+Count of stream of this kind             : 1
+Kind of stream                           : Image
+Kind of stream                           : Image
+Stream identifier                        : 0
+Format                                   : Raw
+Format                                   : Raw
+Commercial name                          : Raw
+Format settings                          : Big
+Format settings, Endianness              : Big
+Width                                    : 120
+Width                                    : 120 pixels
+Height                                   : 80
+Height                                   : 80 pixels
+Rotation                                 : 0
+Color space                              : RGB
+Bit depth                                : 8
+Bit depth                                : 8 bits
+Compression mode                         : Lossless
+Compression mode                         : Lossless
+Color description present                : Yes
+Color range                              : Full
+Color primaries                          : BT.709
+Transfer characteristics                 : sRGB/sYCC
+Matrix coefficients                      : Identity
+Density_Unit                             : dpi
+ColorSpace_ICC                           : RGB
+colour_primaries_ICC_Description         : sRGB IEC61966-2.1
+
+═══ HTML ═══
+files: 1
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediaInfo</title>
+    <style>
+      :root { color-scheme: var(--color-scheme, light); }
+      @media (prefers-color-scheme: dark) {
+        :root { --color-scheme: dark; --border-color: blue; }
+      }
+      table { width: 100%; padding: 2px; border-spacing: 2px; border:1px solid var(--border-color, navy); margin-bottom: 18px; }
+      td.Prefix { width: 25vw; min-width: 150px; max-width: 500px; font-style: italic; }
+      h2 { margin-top: 0px; }
+      .cover-image {
+        height: 100px;
+        width: auto;
+        cursor: pointer;
+      }
+      .overlay-sheet {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+        cursor: pointer;
+      }
+      .overlay-image {
+        max-width: 90vw;
+        max-height: 90vh;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <td colspan="2"><h2>General</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Complete name :</td>
+        <td>image.tiff</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>TIFF</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format/Info :</td>
+        <td>Tag Image File Format</td>
+      </tr>
+      <tr>
+        <td class="Prefix">File size :</td>
+        <td>31.4 KiB</td>
+      </tr>
+    </table>
+    <table>
+      <tr>
+        <td colspan="2"><h2>Image</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>Raw</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format settings :</td>
+        <td>Big</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Width :</td>
+        <td>120 pixels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Height :</td>
+        <td>80 pixels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color space :</td>
+        <td>RGB</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit depth :</td>
+        <td>8 bits</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Compression mode :</td>
+        <td>Lossless</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color range :</td>
+        <td>Full</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color primaries :</td>
+        <td>BT.709</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Transfer characteristics :</td>
+        <td>sRGB/sYCC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Matrix coefficients :</td>
+        <td>Identity</td>
+      </tr>
+      <tr>
+        <td class="Prefix">ColorSpace_ICC :</td>
+        <td>RGB</td>
+      </tr>
+      <tr>
+        <td class="Prefix">colour_primaries_ICC_Description :</td>
+        <td>sRGB IEC61966-2.1</td>
+      </tr>
+    </table>
+    <div id="overlaySheet" class="overlay-sheet">
+      <img id="overlayImg" class="overlay-image" alt="Cover image" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+    </div>
+    <script>
+      document.addEventListener('click', function(event) {
+        const target = event.target;
+        const overlaySheet = document.getElementById('overlaySheet');
+        const overlayImg = document.getElementById('overlayImg');
+        if (target.classList.contains('cover-image')) {
+          overlayImg.src = target.src;
+          overlaySheet.style.display = 'flex';
+        }
+        else {
+          overlaySheet.style.display = 'none';
+        }
+      });
+    </script>
+  </body>
+</html>
+
+═══ Summary ═══
+files: 1
+TIFF: 31.4 KiB120*80, Raw
+
+═══ XML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="image.tiff">
+<track type="General">
+<ImageCount>1</ImageCount>
+<FileExtension>tiff</FileExtension>
+<Format>TIFF</Format>
+<FileSize>32192</FileSize>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Image">
+<Format>Raw</Format>
+<Format_Settings_Endianness>Big</Format_Settings_Endianness>
+<Width>120</Width>
+<Height>80</Height>
+<Rotation>0</Rotation>
+<ColorSpace>RGB</ColorSpace>
+<BitDepth>8</BitDepth>
+<Compression_Mode>Lossless</Compression_Mode>
+<colour_description_present>Yes</colour_description_present>
+<colour_range>Full</colour_range>
+<colour_primaries>BT.709</colour_primaries>
+<transfer_characteristics>sRGB/sYCC</transfer_characteristics>
+<matrix_coefficients>Identity</matrix_coefficients>
+<extra>
+<Density_Unit>dpi</Density_Unit>
+<ColorSpace_ICC>RGB</ColorSpace_ICC>
+<colour_primaries_ICC_Description>sRGB IEC61966-2.1</colour_primaries_ICC_Description>
+</extra>
+</track>
+</media>
+</MediaInfo>
+
+═══ MIXML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="image.tiff">
+<track type="General">
+<ImageCount>1</ImageCount>
+<FileExtension>tiff</FileExtension>
+<Format>TIFF</Format>
+<FileSize>32192</FileSize>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Image">
+<Format>Raw</Format>
+<Format_Settings_Endianness>Big</Format_Settings_Endianness>
+<Width>120</Width>
+<Height>80</Height>
+<Rotation>0</Rotation>
+<ColorSpace>RGB</ColorSpace>
+<BitDepth>8</BitDepth>
+<Compression_Mode>Lossless</Compression_Mode>
+<colour_description_present>Yes</colour_description_present>
+<colour_range>Full</colour_range>
+<colour_primaries>BT.709</colour_primaries>
+<transfer_characteristics>sRGB/sYCC</transfer_characteristics>
+<matrix_coefficients>Identity</matrix_coefficients>
+<extra>
+<Density_Unit>dpi</Density_Unit>
+<ColorSpace_ICC>RGB</ColorSpace_ICC>
+<colour_primaries_ICC_Description>sRGB IEC61966-2.1</colour_primaries_ICC_Description>
+</extra>
+</track>
+</media>
+</MediaInfo>
+
+═══ JSON ═══
+files: 1
+{
+"creatingLibrary":{"name":"MediaInfoLib","version":"@VERSION","url":"https://mediaarea.net/MediaInfo"},
+"media":{"@ref":"image.tiff","track":[{"@type":"General","ImageCount":"1",
+"FileExtension":"tiff",
+"Format":"TIFF",
+"FileSize":"32192",
+"File_Created_Date":"2026-01-02 03:04:05 UTC",
+"File_Created_Date_Local":"2026-01-02 03:04:05",
+"File_Modified_Date":"2026-01-02 03:04:05 UTC",
+"File_Modified_Date_Local":"2026-01-02 03:04:05"},{"@type":"Image","Format":"Raw",
+"Format_Settings_Endianness":"Big",
+"Width":"120",
+"Height":"80",
+"Rotation":"0",
+"ColorSpace":"RGB",
+"BitDepth":"8",
+"Compression_Mode":"Lossless",
+"colour_description_present":"Yes",
+"colour_range":"Full",
+"colour_primaries":"BT.709",
+"transfer_characteristics":"sRGB/sYCC",
+"matrix_coefficients":"Identity",
+"extra":{"Density_Unit":"dpi","ColorSpace_ICC":"RGB","colour_primaries_ICC_Description":"sRGB IEC61966-2.1"}}]}
+}
+
+═══ CSV ═══
+files: 1
+General
+Complete name,image.tiff
+Format,TIFF
+Format/Info,Tag Image File Format
+File size,31.4 KiB
+
+Image
+Format,Raw
+Format settings,Big
+Width,120 pixels
+Height,80 pixels
+Color space,RGB
+Bit depth,8 bits
+Compression mode,Lossless
+Color range,Full
+Color primaries,BT.709
+Transfer characteristics,sRGB/sYCC
+Matrix coefficients,Identity
+ColorSpace_ICC,RGB
+colour_primaries_ICC_Description,sRGB IEC61966-2.1
+
+═══ EBUCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<ebucore:ebuCoreMain xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ebucore="urn:ebu:metadata-schema:ebucore" xmlns:xalan="http://xml.apache.org/xalan" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:ebu:metadata-schema:ebucore https://www.ebu.ch/metadata/schemas/EBUCore/20171009/ebucore.xsd" version="1.8" writingLibraryName="MediaInfoLib" writingLibraryVersion="@VERSION" dateLastModified="@TIME" timeLastModified="@TIME">
+	<ebucore:coreMetadata>
+		<ebucore:format>
+			<ebucore:containerFormat containerFormatName="TIFF">
+				<ebucore:containerEncoding formatLabel="TIFF" />
+			</ebucore:containerFormat>
+			<ebucore:fileSize>32192</ebucore:fileSize>
+			<ebucore:fileName>image.tiff</ebucore:fileName>
+			<ebucore:locator>image.tiff</ebucore:locator>
+		</ebucore:format>
+	</ebucore:coreMetadata>
+</ebucore:ebuCoreMain>
+
+═══ EBUCore JSON ═══
+files: 1
+{
+	"ebucore:ebuCoreMain": {
+		"@version": "1.8",
+		"@writingLibraryName": "MediaInfoLib",
+		"@writingLibraryVersion": "@VERSION",
+		"@dateLastModified": "@TIME",
+		"@timeLastModified": "@TIME",
+		"ebucore:coreMetadata": [
+			{
+				"ebucore:format": [
+					{
+						"ebucore:containerFormat": [
+							{
+								"@containerFormatName": "TIFF",
+								"ebucore:containerEncoding": [
+									{
+										"@formatLabel": "TIFF"
+									}
+								]
+							}
+						],
+						"ebucore:fileSize": [
+							{
+								"#value": "32192"
+							}
+						],
+						"ebucore:fileName": [
+							{
+								"#value": "image.tiff"
+							}
+						],
+						"ebucore:locator": [
+							{
+								"#value": "image.tiff"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}
+
+═══ FIMS ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated by MediaInfoLib - v@VERSION -->
+<!-- Based on EBUCore -->
+<!-- Preliminary version (not for production) -->
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<bms:bmContent xmlns:desc="http://description.fims.tv" xmlns:tim="http://baseTime.fims.tv"
+    xmlns:bms="http://base.fims.tv" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://base.fims.tv https://mediaarea.net/temp/baseMediaService-V1_3_0.xsd">
+	<bms:resourceID/>
+	<bms:bmContentFormats>
+		<bms:bmContentFormat>
+			<bms:resourceID/>
+			<bms:resourceCreationDate>Z</bms:resourceCreationDate>
+			<bms:bmEssenceLocators>
+				<bms:bmEssenceLocator xsi:type="bms:EssencePlaceholderLocatorType">
+					<bms:resourceID/>
+					<bms:locatorInfo>image.tiff</bms:locatorInfo>
+				</bms:bmEssenceLocator>
+			</bms:bmEssenceLocators>
+			<bms:formatCollection>
+				<bms:containerFormat>
+					<bms:resourceID/>
+					<bms:containerFormat formatLabel="TIFF"/>
+				</bms:containerFormat>
+			</bms:formatCollection>
+			<bms:packageSize>32192</bms:packageSize>
+		</bms:bmContentFormat>
+	</bms:bmContentFormats>
+	<bms:descriptions>
+		<bms:description>
+			<bms:resourceID/>
+			<desc:bmContentDescription>
+			</desc:bmContentDescription>
+		</bms:description>
+	</bms:descriptions>
+</bms:bmContent>
+
+═══ MPEG-7 ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mpeg7:Mpeg7 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mpeg:mpeg7:schema:2004" xmlns:mpeg7="urn:mpeg:mpeg7:schema:2004" xsi:schemaLocation="urn:mpeg:mpeg7:schema:2004 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-7_schema_files/mpeg7-v2.xsd">
+	<mpeg7:DescriptionMetadata>
+		<mpeg7:PrivateIdentifier>image.tiff</mpeg7:PrivateIdentifier>
+		<mpeg7:CreationTime>@TIME</mpeg7:CreationTime>
+		<mpeg7:Instrument>
+			<mpeg7:Tool>
+				<mpeg7:Name>MediaInfoLib - v@VERSION</mpeg7:Name>
+			</mpeg7:Tool>
+		</mpeg7:Instrument>
+	</mpeg7:DescriptionMetadata>
+	<mpeg7:Description xsi:type="ContentEntityType">
+		<mpeg7:MultimediaContent xsi:type="ImageType">
+			<mpeg7:Image>
+				<mpeg7:MediaInformation>
+					<mpeg7:MediaProfile>
+						<mpeg7:MediaFormat>
+							<mpeg7:Content href="urn:mpeg:mpeg7:cs:ContentCS:2001:4.1">
+								<mpeg7:Name xml:lang="en">Image</mpeg7:Name>
+							</mpeg7:Content>
+							<mpeg7:FileFormat href="urn:mpeg:mpeg7:cs:FileFormatCS:2001:18">
+								<mpeg7:Name xml:lang="en">tiff</mpeg7:Name>
+							</mpeg7:FileFormat>
+							<mpeg7:FileSize>32192</mpeg7:FileSize>
+						</mpeg7:MediaFormat>
+					</mpeg7:MediaProfile>
+				</mpeg7:MediaInformation>
+			</mpeg7:Image>
+		</mpeg7:MultimediaContent>
+	</mpeg7:Description>
+</mpeg7:Mpeg7>
+
+═══ PBCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<pbcoreInstantiationDocument xsi:schemaLocation="http://www.pbcore.org/PBCore/PBCoreNamespace.html https://raw.githubusercontent.com/WGBH/PBCore_2.1/master/pbcore-2.1.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.pbcore.org/PBCore/PBCoreNamespace.html">
+	<instantiationIdentifier source="File Name">image.tiff</instantiationIdentifier>
+	<instantiationDate dateType="file modification">2026-01-02T03:04:05Z</instantiationDate>
+	<instantiationDigital>image/tiff</instantiationDigital>
+	<instantiationStandard>TIFF</instantiationStandard>
+	<instantiationLocation>image.tiff</instantiationLocation>
+	<instantiationMediaType>Static Image</instantiationMediaType>
+	<instantiationFileSize unitsOfMeasure="byte">32192</instantiationFileSize>
+	<instantiationTracks>1</instantiationTracks>
+	<instantiationEssenceTrack>
+		<essenceTrackType>Image</essenceTrackType>
+		<essenceTrackIdentifier source="StreamKindID (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackEncoding annotation="endianness:Big compression_mode:Lossless">Raw</essenceTrackEncoding>
+		<essenceTrackBitDepth>8</essenceTrackBitDepth>
+		<essenceTrackFrameSize>120x80</essenceTrackFrameSize>
+		<essenceTrackAnnotation annotationType="Rotation">0</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="ColorSpace">RGB</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_description_present">Yes</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_range">Full</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_primaries">BT.709</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="transfer_characteristics">sRGB/sYCC</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="matrix_coefficients">Identity</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="ColorSpace_ICC">RGB</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_primaries_ICC_Description">sRGB IEC61966-2.1</essenceTrackAnnotation>
+	</instantiationEssenceTrack>
+	<instantiationAnnotation annotationType="Image_Codec_List">Raw</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Format/Info">Tag Image File Format</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date">2026-01-02 03:04:05 UTC</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date_Local">2026-01-02 03:04:05</instantiationAnnotation>
+</pbcoreInstantiationDocument>
+
+═══ NISO ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mix:mix xmlns:mix="http://www.loc.gov/mix/v20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/mix/v20 http://www.loc.gov/standards/mix/mix20/mix20.xsd">
+	<mix:BasicDigitalObjectInformation>
+		<mix:ObjectIdentifier>
+			<mix:objectIdentifierType>MediaInfo</mix:objectIdentifierType>
+			<mix:objectIdentifierValue>image.tiff</mix:objectIdentifierValue>
+		</mix:ObjectIdentifier>
+		<mix:fileSize>32192</mix:fileSize>
+		<mix:FormatDesignation>
+			<mix:formatName>image/tiff</mix:formatName>
+		</mix:FormatDesignation>
+		<mix:byteOrder>big endian</mix:byteOrder>
+		<mix:Compression>
+			<mix:compressionScheme>Uncompressed</mix:compressionScheme>
+		</mix:Compression>
+	</mix:BasicDigitalObjectInformation>
+	<mix:BasicImageInformation>
+		<mix:BasicImageCharacteristics>
+			<mix:imageWidth>120</mix:imageWidth>
+			<mix:imageHeight>80</mix:imageHeight>
+			<mix:PhotometricInterpretation>
+				<mix:colorSpace>RGB</mix:colorSpace>
+				<mix:ReferenceBlackWhite>
+					<mix:Component>
+						<mix:componentPhotometricInterpretation>R</mix:componentPhotometricInterpretation>
+						<mix:footroom>
+							<mix:numerator>0</mix:numerator>
+						</mix:footroom>
+						<mix:headroom>
+							<mix:numerator>255</mix:numerator>
+						</mix:headroom>
+					</mix:Component>
+					<mix:Component>
+						<mix:componentPhotometricInterpretation>G</mix:componentPhotometricInterpretation>
+						<mix:footroom>
+							<mix:numerator>0</mix:numerator>
+						</mix:footroom>
+						<mix:headroom>
+							<mix:numerator>255</mix:numerator>
+						</mix:headroom>
+					</mix:Component>
+					<mix:Component>
+						<mix:componentPhotometricInterpretation>B</mix:componentPhotometricInterpretation>
+						<mix:footroom>
+							<mix:numerator>0</mix:numerator>
+						</mix:footroom>
+						<mix:headroom>
+							<mix:numerator>255</mix:numerator>
+						</mix:headroom>
+					</mix:Component>
+				</mix:ReferenceBlackWhite>
+			</mix:PhotometricInterpretation>
+		</mix:BasicImageCharacteristics>
+	</mix:BasicImageInformation>
+	<mix:ImageAssessmentMetadata>
+		<mix:ImageColorEncoding>
+			<mix:BitsPerSample>
+				<mix:bitsPerSampleValue>8</mix:bitsPerSampleValue>
+				<mix:bitsPerSampleValue>8</mix:bitsPerSampleValue>
+				<mix:bitsPerSampleValue>8</mix:bitsPerSampleValue>
+				<mix:bitsPerSampleUnit>integer</mix:bitsPerSampleUnit>
+			</mix:BitsPerSample>
+			<mix:samplesPerPixel>3</mix:samplesPerPixel>
+		</mix:ImageColorEncoding>
+	</mix:ImageAssessmentMetadata>
+</mix:mix>
+
+═══ revtmd ═══
+files: 1
+reVTMD is disabled due to its non-free licensing.
+
+═══ Graph ═══
+files: 1
+graph {
+    color="#1565c0"
+    fontcolor="#1565c0"
+    labelloc=t
+    label=<<b>image.tiff</b>>
+    message [shape=plaintext, fontcolor="#1565c0", label=<<b>Graphs are currently available for AC-4, MPEG-H, Dolby ED2, IAB and ADM formats.</b>>]
+}
+

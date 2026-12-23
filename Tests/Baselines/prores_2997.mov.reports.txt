@@ -1,0 +1,1180 @@
+═══ Text ═══
+files: 1
+General
+Complete name                            : prores_2997.mov
+Format                                   : QuickTime
+Format/Info                              : Original Apple specifications
+Codec ID                                 : qt   0000.00 (qt  )
+File size                                : 21.3 KiB
+Duration                                 : 167 ms
+Overall bit rate mode                    : Constant
+Overall bit rate                         : 1 046 kb/s
+Frame rate                               : 29.970 FPS
+Encoded date                             : 2026-12-21 06:22:55 UTC
+Tagged date                              : 2026-12-21 06:22:55 UTC
+Writing library                          : Apple QuickTime
+
+Video
+ID                                       : 1
+Format                                   : ProRes
+Format version                           : Version 0
+Format profile                           : 422
+Codec ID                                 : apcn
+Duration                                 : 167 ms
+Bit rate mode                            : Constant
+Bit rate                                 : 1 007 kb/s
+Width                                    : 320 pixels
+Height                                   : 180 pixels
+Display aspect ratio                     : 16:9
+Frame rate mode                          : Constant
+Frame rate                               : 29.970 (30000/1001) FPS
+Color space                              : YUV
+Chroma subsampling                       : 4:2:2
+Scan type                                : Progressive
+Bits/(Pixel*Frame)                       : 0.584
+Stream size                              : 20.5 KiB (96%)
+Title                                    : Core Media Video
+Writing library                          : Apple
+Encoded date                             : 2026-12-21 06:22:55 UTC
+Tagged date                              : 2026-12-21 06:22:55 UTC
+Color primaries                          : BT.709
+Transfer characteristics                 : BT.709
+Matrix coefficients                      : BT.709
+
+═══ Text complete ═══
+files: 1
+General
+Count                                    : 360
+Count of stream of this kind             : 1
+Kind of stream                           : General
+Kind of stream                           : General
+Stream identifier                        : 0
+Count of video streams                   : 1
+Video formats                            : ProRes
+Video formats (with hints)               : ProRes
+Codecs Video                             : ProRes
+Complete name                            : prores_2997.mov
+File name extension                      : prores_2997.mov
+File name                                : prores_2997
+File extension                           : mov
+Format                                   : QuickTime
+Format                                   : QuickTime
+Format/Info                              : Original Apple specifications
+Format/Url                               : http://www.apple.com/quicktime/download/standalone.html
+Format/Extensions usually used           : braw mov qt mqv qti qtif
+Commercial name                          : QuickTime
+Internet media type                      : video/quicktime
+Codec ID                                 : qt  
+Codec ID                                 : qt   0000.00 (qt  )
+Codec ID/Url                             : http://www.apple.com/quicktime/download/standalone.html
+CodecID_Version                          : 0000.00
+CodecID_Compatible                       : qt  
+File size                                : 21827
+File size                                : 21.3 KiB
+File size                                : 21 KiB
+File size                                : 21 KiB
+File size                                : 21.3 KiB
+File size                                : 21.32 KiB
+Duration                                 : 167
+Duration                                 : 167 ms
+Duration                                 : 167 ms
+Duration                                 : 167 ms
+Duration                                 : 00:00:00.167
+Duration                                 : 00:00:00;05
+Duration                                 : 00:00:00.167 (00:00:00;05)
+Overall bit rate mode                    : CBR
+Overall bit rate mode                    : Constant
+Overall bit rate                         : 1045605
+Overall bit rate                         : 1 046 kb/s
+Frame rate                               : 29.970
+Frame rate                               : 29.970 FPS
+Frame count                              : 5
+Stream size                              : 819
+Stream size                              : 819 Bytes (4%)
+Stream size                              : 819 Bytes
+Stream size                              : 819 Bytes
+Stream size                              : 819 Bytes
+Stream size                              : 819.0 Bytes
+Stream size                              : 819 Bytes (4%)
+Proportion of this stream                : 0.03752
+HeaderSize                               : 28
+DataSize                                 : 21016
+FooterSize                               : 783
+Is streamable                            : No
+Encoded date                             : 2026-12-21 06:22:55 UTC
+Tagged date                              : 2026-12-21 06:22:55 UTC
+File creation date                       : 2026-01-02 03:04:05 UTC
+File creation date (local)               : 2026-01-02 03:04:05
+File last modification date              : 2026-01-02 03:04:05 UTC
+File last modification date (local)      : 2026-01-02 03:04:05
+Writing library                          : Apple QuickTime
+Writing library                          : Apple QuickTime
+Encoded_Library_CompanyName              : Apple
+Writing library name                     : QuickTime
+
+Video
+Count                                    : 399
+Count of stream of this kind             : 1
+Kind of stream                           : Video
+Kind of stream                           : Video
+Stream identifier                        : 0
+Stream order                             : 0
+ID                                       : 1
+ID                                       : 1
+Format                                   : ProRes
+Format                                   : ProRes
+Commercial name                          : ProRes
+Format version                           : Version 0
+Format profile                           : 422
+Codec ID                                 : apcn
+Codec ID/Url                             : http://www.apple.com/quicktime/download/standalone.html
+Duration                                 : 167
+Duration                                 : 167 ms
+Duration                                 : 167 ms
+Duration                                 : 167 ms
+Duration                                 : 00:00:00.167
+Duration                                 : 00:00:00;05
+Duration                                 : 00:00:00.167 (00:00:00;05)
+Bit rate mode                            : CBR
+Bit rate mode                            : Constant
+Bit rate                                 : 1007376
+Bit rate                                 : 1 007 kb/s
+Width                                    : 320
+Width                                    : 320 pixels
+Height                                   : 180
+Height                                   : 180 pixels
+Sampled width                            : 320
+Sampled height                           : 180
+Pixel aspect ratio                       : 1.000
+Display aspect ratio                     : 1.778
+Display aspect ratio                     : 16:9
+Rotation                                 : 0.000
+Frame rate mode                          : CFR
+Frame rate mode                          : Constant
+Frame rate                               : 29.970
+Frame rate                               : 29.970 (30000/1001) FPS
+Frame rate numerator                     : 30000
+Frame rate denominator                   : 1001
+Frame count                              : 5
+Color space                              : YUV
+Chroma subsampling                       : 4:2:2
+Chroma subsampling                       : 4:2:2
+Scan type                                : Progressive
+Scan type                                : Progressive
+Bits/(Pixel*Frame)                       : 0.584
+Stream size                              : 21008
+Stream size                              : 20.5 KiB (96%)
+Stream size                              : 21 KiB
+Stream size                              : 21 KiB
+Stream size                              : 20.5 KiB
+Stream size                              : 20.52 KiB
+Stream size                              : 20.5 KiB (96%)
+Proportion of this stream                : 0.96248
+Title                                    : Core Media Video
+Writing library                          : Apple
+Writing library                          : Apple
+Encoded date                             : 2026-12-21 06:22:55 UTC
+Tagged date                              : 2026-12-21 06:22:55 UTC
+Color description present                : Yes
+Color description present (source)       : Container / Stream
+Color primaries                          : BT.709
+Color primaries (source)                 : Container / Stream
+Transfer characteristics                 : BT.709
+Transfer characteristics (source)        : Container / Stream
+Matrix coefficients                      : BT.709
+Matrix coefficients (source)             : Container / Stream
+
+═══ HTML ═══
+files: 1
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediaInfo</title>
+    <style>
+      :root { color-scheme: var(--color-scheme, light); }
+      @media (prefers-color-scheme: dark) {
+        :root { --color-scheme: dark; --border-color: blue; }
+      }
+      table { width: 100%; padding: 2px; border-spacing: 2px; border:1px solid var(--border-color, navy); margin-bottom: 18px; }
+      td.Prefix { width: 25vw; min-width: 150px; max-width: 500px; font-style: italic; }
+      h2 { margin-top: 0px; }
+      .cover-image {
+        height: 100px;
+        width: auto;
+        cursor: pointer;
+      }
+      .overlay-sheet {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+        cursor: pointer;
+      }
+      .overlay-image {
+        max-width: 90vw;
+        max-height: 90vh;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <td colspan="2"><h2>General</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Complete name :</td>
+        <td>prores_2997.mov</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>QuickTime</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format/Info :</td>
+        <td>Original Apple specifications</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID :</td>
+        <td>qt &nbsp; 0000.00 (qt &nbsp;)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">File size :</td>
+        <td>21.3 KiB</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>167 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate mode :</td>
+        <td>Constant</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate :</td>
+        <td>1 046 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate :</td>
+        <td>29.970 FPS</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Encoded date :</td>
+        <td>2026-12-21 06:22:55 UTC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Tagged date :</td>
+        <td>2026-12-21 06:22:55 UTC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Writing library :</td>
+        <td>Apple QuickTime</td>
+      </tr>
+    </table>
+    <table>
+      <tr>
+        <td colspan="2"><h2>Video</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">ID :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>ProRes</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format version :</td>
+        <td>Version 0</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format profile :</td>
+        <td>422</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID :</td>
+        <td>apcn</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>167 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit rate mode :</td>
+        <td>Constant</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit rate :</td>
+        <td>1 007 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Width :</td>
+        <td>320 pixels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Height :</td>
+        <td>180 pixels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Display aspect ratio :</td>
+        <td>16:9</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate mode :</td>
+        <td>Constant</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate :</td>
+        <td>29.970 (30000/1001) FPS</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color space :</td>
+        <td>YUV</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Chroma subsampling :</td>
+        <td>4:2:2</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Scan type :</td>
+        <td>Progressive</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bits/(Pixel*Frame) :</td>
+        <td>0.584</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Stream size :</td>
+        <td>20.5 KiB (96%)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Title :</td>
+        <td>Core Media Video</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Writing library :</td>
+        <td>Apple</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Encoded date :</td>
+        <td>2026-12-21 06:22:55 UTC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Tagged date :</td>
+        <td>2026-12-21 06:22:55 UTC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color primaries :</td>
+        <td>BT.709</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Transfer characteristics :</td>
+        <td>BT.709</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Matrix coefficients :</td>
+        <td>BT.709</td>
+      </tr>
+    </table>
+    <div id="overlaySheet" class="overlay-sheet">
+      <img id="overlayImg" class="overlay-image" alt="Cover image" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+    </div>
+    <script>
+      document.addEventListener('click', function(event) {
+        const target = event.target;
+        const overlaySheet = document.getElementById('overlaySheet');
+        const overlayImg = document.getElementById('overlayImg');
+        if (target.classList.contains('cover-image')) {
+          overlayImg.src = target.src;
+          overlaySheet.style.display = 'flex';
+        }
+        else {
+          overlaySheet.style.display = 'none';
+        }
+      });
+    </script>
+  </body>
+</html>
+
+═══ Summary ═══
+files: 1
+QuickTime: 21.3 KiB, 167 ms1 007 kb/s, 320*180 (16:9), at 29.970 (30000/1001) FPS, ProRes (Version 0) (422)
+
+═══ XML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="prores_2997.mov">
+<track type="General">
+<VideoCount>1</VideoCount>
+<FileExtension>mov</FileExtension>
+<Format>QuickTime</Format>
+<CodecID>qt  </CodecID>
+<CodecID_Version>0000.00</CodecID_Version>
+<CodecID_Compatible>qt  </CodecID_Compatible>
+<FileSize>21827</FileSize>
+<Duration>0.167</Duration>
+<OverallBitRate_Mode>CBR</OverallBitRate_Mode>
+<OverallBitRate>1045605</OverallBitRate>
+<FrameRate>29.970</FrameRate>
+<FrameCount>5</FrameCount>
+<StreamSize>819</StreamSize>
+<HeaderSize>28</HeaderSize>
+<DataSize>21016</DataSize>
+<FooterSize>783</FooterSize>
+<IsStreamable>No</IsStreamable>
+<Encoded_Date>2026-12-21 06:22:55 UTC</Encoded_Date>
+<Tagged_Date>2026-12-21 06:22:55 UTC</Tagged_Date>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+<Encoded_Library>Apple QuickTime</Encoded_Library>
+<Encoded_Library_CompanyName>Apple</Encoded_Library_CompanyName>
+<Encoded_Library_Name>QuickTime</Encoded_Library_Name>
+</track>
+<track type="Video">
+<StreamOrder>0</StreamOrder>
+<ID>1</ID>
+<Format>ProRes</Format>
+<Format_Version>0</Format_Version>
+<Format_Profile>422</Format_Profile>
+<CodecID>apcn</CodecID>
+<Duration>0.167</Duration>
+<BitRate_Mode>CBR</BitRate_Mode>
+<BitRate>1007376</BitRate>
+<Width>320</Width>
+<Height>180</Height>
+<Sampled_Width>320</Sampled_Width>
+<Sampled_Height>180</Sampled_Height>
+<PixelAspectRatio>1.000</PixelAspectRatio>
+<DisplayAspectRatio>1.778</DisplayAspectRatio>
+<Rotation>0.000</Rotation>
+<FrameRate_Mode>CFR</FrameRate_Mode>
+<FrameRate>29.970</FrameRate>
+<FrameRate_Num>30000</FrameRate_Num>
+<FrameRate_Den>1001</FrameRate_Den>
+<FrameCount>5</FrameCount>
+<ColorSpace>YUV</ColorSpace>
+<ChromaSubsampling>4:2:2</ChromaSubsampling>
+<ScanType>Progressive</ScanType>
+<StreamSize>21008</StreamSize>
+<Title>Core Media Video</Title>
+<Encoded_Library>Apple</Encoded_Library>
+<Encoded_Date>2026-12-21 06:22:55 UTC</Encoded_Date>
+<Tagged_Date>2026-12-21 06:22:55 UTC</Tagged_Date>
+<colour_description_present>Yes</colour_description_present>
+<colour_description_present_Source>Container / Stream</colour_description_present_Source>
+<colour_primaries>BT.709</colour_primaries>
+<colour_primaries_Source>Container / Stream</colour_primaries_Source>
+<transfer_characteristics>BT.709</transfer_characteristics>
+<transfer_characteristics_Source>Container / Stream</transfer_characteristics_Source>
+<matrix_coefficients>BT.709</matrix_coefficients>
+<matrix_coefficients_Source>Container / Stream</matrix_coefficients_Source>
+</track>
+</media>
+</MediaInfo>
+
+═══ MIXML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="prores_2997.mov">
+<track type="General">
+<VideoCount>1</VideoCount>
+<FileExtension>mov</FileExtension>
+<Format>QuickTime</Format>
+<CodecID>qt  </CodecID>
+<CodecID_Version>0000.00</CodecID_Version>
+<CodecID_Compatible>qt  </CodecID_Compatible>
+<FileSize>21827</FileSize>
+<Duration>0.167</Duration>
+<OverallBitRate_Mode>CBR</OverallBitRate_Mode>
+<OverallBitRate>1045605</OverallBitRate>
+<FrameRate>29.970</FrameRate>
+<FrameCount>5</FrameCount>
+<StreamSize>819</StreamSize>
+<HeaderSize>28</HeaderSize>
+<DataSize>21016</DataSize>
+<FooterSize>783</FooterSize>
+<IsStreamable>No</IsStreamable>
+<Encoded_Date>2026-12-21 06:22:55 UTC</Encoded_Date>
+<Tagged_Date>2026-12-21 06:22:55 UTC</Tagged_Date>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+<Encoded_Library>Apple QuickTime</Encoded_Library>
+<Encoded_Library_CompanyName>Apple</Encoded_Library_CompanyName>
+<Encoded_Library_Name>QuickTime</Encoded_Library_Name>
+</track>
+<track type="Video">
+<StreamOrder>0</StreamOrder>
+<ID>1</ID>
+<Format>ProRes</Format>
+<Format_Version>0</Format_Version>
+<Format_Profile>422</Format_Profile>
+<CodecID>apcn</CodecID>
+<Duration>0.167</Duration>
+<BitRate_Mode>CBR</BitRate_Mode>
+<BitRate>1007376</BitRate>
+<Width>320</Width>
+<Height>180</Height>
+<Sampled_Width>320</Sampled_Width>
+<Sampled_Height>180</Sampled_Height>
+<PixelAspectRatio>1.000</PixelAspectRatio>
+<DisplayAspectRatio>1.778</DisplayAspectRatio>
+<Rotation>0.000</Rotation>
+<FrameRate_Mode>CFR</FrameRate_Mode>
+<FrameRate>29.970</FrameRate>
+<FrameRate_Num>30000</FrameRate_Num>
+<FrameRate_Den>1001</FrameRate_Den>
+<FrameCount>5</FrameCount>
+<ColorSpace>YUV</ColorSpace>
+<ChromaSubsampling>4:2:2</ChromaSubsampling>
+<ScanType>Progressive</ScanType>
+<StreamSize>21008</StreamSize>
+<Title>Core Media Video</Title>
+<Encoded_Library>Apple</Encoded_Library>
+<Encoded_Date>2026-12-21 06:22:55 UTC</Encoded_Date>
+<Tagged_Date>2026-12-21 06:22:55 UTC</Tagged_Date>
+<colour_description_present>Yes</colour_description_present>
+<colour_description_present_Source>Container / Stream</colour_description_present_Source>
+<colour_primaries>BT.709</colour_primaries>
+<colour_primaries_Source>Container / Stream</colour_primaries_Source>
+<transfer_characteristics>BT.709</transfer_characteristics>
+<transfer_characteristics_Source>Container / Stream</transfer_characteristics_Source>
+<matrix_coefficients>BT.709</matrix_coefficients>
+<matrix_coefficients_Source>Container / Stream</matrix_coefficients_Source>
+</track>
+</media>
+</MediaInfo>
+
+═══ JSON ═══
+files: 1
+{
+"creatingLibrary":{"name":"MediaInfoLib","version":"@VERSION","url":"https://mediaarea.net/MediaInfo"},
+"media":{"@ref":"prores_2997.mov","track":[{"@type":"General","VideoCount":"1",
+"FileExtension":"mov",
+"Format":"QuickTime",
+"CodecID":"qt  ",
+"CodecID_Version":"0000.00",
+"CodecID_Compatible":"qt  ",
+"FileSize":"21827",
+"Duration":"0.167",
+"OverallBitRate_Mode":"CBR",
+"OverallBitRate":"1045605",
+"FrameRate":"29.970",
+"FrameCount":"5",
+"StreamSize":"819",
+"HeaderSize":"28",
+"DataSize":"21016",
+"FooterSize":"783",
+"IsStreamable":"No",
+"Encoded_Date":"2026-12-21 06:22:55 UTC",
+"Tagged_Date":"2026-12-21 06:22:55 UTC",
+"File_Created_Date":"2026-01-02 03:04:05 UTC",
+"File_Created_Date_Local":"2026-01-02 03:04:05",
+"File_Modified_Date":"2026-01-02 03:04:05 UTC",
+"File_Modified_Date_Local":"2026-01-02 03:04:05",
+"Encoded_Library":"Apple QuickTime",
+"Encoded_Library_CompanyName":"Apple",
+"Encoded_Library_Name":"QuickTime"},{"@type":"Video","StreamOrder":"0",
+"ID":"1",
+"Format":"ProRes",
+"Format_Version":"0",
+"Format_Profile":"422",
+"CodecID":"apcn",
+"Duration":"0.167",
+"BitRate_Mode":"CBR",
+"BitRate":"1007376",
+"Width":"320",
+"Height":"180",
+"Sampled_Width":"320",
+"Sampled_Height":"180",
+"PixelAspectRatio":"1.000",
+"DisplayAspectRatio":"1.778",
+"Rotation":"0.000",
+"FrameRate_Mode":"CFR",
+"FrameRate":"29.970",
+"FrameRate_Num":"30000",
+"FrameRate_Den":"1001",
+"FrameCount":"5",
+"ColorSpace":"YUV",
+"ChromaSubsampling":"4:2:2",
+"ScanType":"Progressive",
+"StreamSize":"21008",
+"Title":"Core Media Video",
+"Encoded_Library":"Apple",
+"Encoded_Date":"2026-12-21 06:22:55 UTC",
+"Tagged_Date":"2026-12-21 06:22:55 UTC",
+"colour_description_present":"Yes",
+"colour_description_present_Source":"Container / Stream",
+"colour_primaries":"BT.709",
+"colour_primaries_Source":"Container / Stream",
+"transfer_characteristics":"BT.709",
+"transfer_characteristics_Source":"Container / Stream",
+"matrix_coefficients":"BT.709",
+"matrix_coefficients_Source":"Container / Stream"}]}
+}
+
+═══ CSV ═══
+files: 1
+General
+Complete name,prores_2997.mov
+Format,QuickTime
+Format/Info,Original Apple specifications
+Codec ID,qt   0000.00 (qt  )
+File size,21.3 KiB
+Duration,167 ms
+Overall bit rate mode,Constant
+Overall bit rate,1 046 kb/s
+Frame rate,29.970 FPS
+Encoded date,2026-12-21 06:22:55 UTC
+Tagged date,2026-12-21 06:22:55 UTC
+Writing library,Apple QuickTime
+
+Video
+ID,1
+Format,ProRes
+Format version,Version 0
+Format profile,422
+Codec ID,apcn
+Duration,167 ms
+Bit rate mode,Constant
+Bit rate,1 007 kb/s
+Width,320 pixels
+Height,180 pixels
+Display aspect ratio,16:9
+Frame rate mode,Constant
+Frame rate,29.970 (30000/1001) FPS
+Color space,YUV
+Chroma subsampling,4:2:2
+Scan type,Progressive
+Bits/(Pixel*Frame),0.584
+Stream size,20.5 KiB (96%)
+Title,Core Media Video
+Writing library,Apple
+Encoded date,2026-12-21 06:22:55 UTC
+Tagged date,2026-12-21 06:22:55 UTC
+Color primaries,BT.709
+Transfer characteristics,BT.709
+Matrix coefficients,BT.709
+
+═══ EBUCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<ebucore:ebuCoreMain xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ebucore="urn:ebu:metadata-schema:ebucore" xmlns:xalan="http://xml.apache.org/xalan" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:ebu:metadata-schema:ebucore https://www.ebu.ch/metadata/schemas/EBUCore/20171009/ebucore.xsd" version="1.8" writingLibraryName="MediaInfoLib" writingLibraryVersion="@VERSION" dateLastModified="@TIME" timeLastModified="@TIME">
+	<ebucore:coreMetadata>
+		<ebucore:format>
+			<ebucore:videoFormat videoFormatName="ProRes" videoFormatVersionId="0">
+				<ebucore:width unit="pixel">320</ebucore:width>
+				<ebucore:height unit="pixel">180</ebucore:height>
+				<ebucore:frameRate factorNumerator="1000" factorDenominator="1001">30</ebucore:frameRate>
+				<ebucore:aspectRatio typeLabel="display">
+					<ebucore:factorNumerator>16</ebucore:factorNumerator>
+					<ebucore:factorDenominator>9</ebucore:factorDenominator>
+				</ebucore:aspectRatio>
+				<ebucore:videoEncoding typeLabel="422" />
+				<ebucore:codec>
+					<ebucore:codecIdentifier>
+						<dc:identifier>apcn</dc:identifier>
+					</ebucore:codecIdentifier>
+				</ebucore:codec>
+				<ebucore:bitRate>1007376</ebucore:bitRate>
+				<ebucore:bitRateMode>constant</ebucore:bitRateMode>
+				<ebucore:scanningFormat>progressive</ebucore:scanningFormat>
+				<ebucore:videoTrack trackId="1" trackName="Core Media Video" />
+				<ebucore:technicalAttributeString typeLabel="ColorSpace">YUV</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="ChromaSubsampling">4:2:2</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="colour_primaries">BT.709</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="transfer_characteristics">BT.709</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="matrix_coefficients">BT.709</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="WritingLibrary">Apple</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeInteger typeLabel="StreamSize" unit="byte">21008</ebucore:technicalAttributeInteger>
+			</ebucore:videoFormat>
+			<ebucore:containerFormat containerFormatName="QuickTime">
+				<ebucore:containerEncoding formatLabel="QuickTime" />
+				<ebucore:codec>
+					<ebucore:codecIdentifier>
+						<dc:identifier>qt  </dc:identifier>
+					</ebucore:codecIdentifier>
+				</ebucore:codec>
+				<ebucore:technicalAttributeString typeLabel="WritingLibrary">Apple QuickTime</ebucore:technicalAttributeString>
+			</ebucore:containerFormat>
+			<ebucore:duration>
+				<ebucore:normalPlayTime>PT0.167S</ebucore:normalPlayTime>
+			</ebucore:duration>
+			<ebucore:fileSize>21827</ebucore:fileSize>
+			<ebucore:fileName>prores_2997.mov</ebucore:fileName>
+			<ebucore:locator>prores_2997.mov</ebucore:locator>
+			<ebucore:technicalAttributeInteger typeLabel="OverallBitRate" unit="bps">1045605</ebucore:technicalAttributeInteger>
+			<ebucore:dateCreated startDate="2026-12-21" startTime="06:22:55" />
+			<ebucore:dateModified startDate="2026-12-21" startTime="06:22:55" />
+		</ebucore:format>
+	</ebucore:coreMetadata>
+</ebucore:ebuCoreMain>
+
+═══ EBUCore JSON ═══
+files: 1
+{
+	"ebucore:ebuCoreMain": {
+		"@version": "1.8",
+		"@writingLibraryName": "MediaInfoLib",
+		"@writingLibraryVersion": "@VERSION",
+		"@dateLastModified": "@TIME",
+		"@timeLastModified": "@TIME",
+		"ebucore:coreMetadata": [
+			{
+				"ebucore:format": [
+					{
+						"ebucore:videoFormat": [
+							{
+								"@videoFormatName": "ProRes",
+								"@videoFormatVersionId": "0",
+								"ebucore:width": [
+									{
+										"@unit": "pixel",
+										"#value": "320"
+									}
+								],
+								"ebucore:height": [
+									{
+										"@unit": "pixel",
+										"#value": "180"
+									}
+								],
+								"ebucore:frameRate": [
+									{
+										"@factorNumerator": "1000",
+										"@factorDenominator": "1001",
+										"#value": "30"
+									}
+								],
+								"ebucore:aspectRatio": [
+									{
+										"@typeLabel": "display",
+										"ebucore:factorNumerator": [
+											{
+												"#value": "16"
+											}
+										],
+										"ebucore:factorDenominator": [
+											{
+												"#value": "9"
+											}
+										]
+									}
+								],
+								"ebucore:videoEncoding": [
+									{
+										"@typeLabel": "422"
+									}
+								],
+								"ebucore:codec": [
+									{
+										"ebucore:codecIdentifier": [
+											{
+												"dc:identifier": [
+													{
+														"#value": "apcn"
+													}
+												]
+											}
+										]
+									}
+								],
+								"ebucore:bitRate": [
+									{
+										"#value": "1007376"
+									}
+								],
+								"ebucore:bitRateMode": [
+									{
+										"#value": "constant"
+									}
+								],
+								"ebucore:scanningFormat": [
+									{
+										"#value": "progressive"
+									}
+								],
+								"ebucore:videoTrack": [
+									{
+										"@trackId": "1",
+										"@trackName": "Core Media Video"
+									}
+								],
+								"ebucore:technicalAttributeString": [
+									{
+										"@typeLabel": "ColorSpace",
+										"#value": "YUV"
+									},
+									{
+										"@typeLabel": "ChromaSubsampling",
+										"#value": "4:2:2"
+									},
+									{
+										"@typeLabel": "colour_primaries",
+										"#value": "BT.709"
+									},
+									{
+										"@typeLabel": "transfer_characteristics",
+										"#value": "BT.709"
+									},
+									{
+										"@typeLabel": "matrix_coefficients",
+										"#value": "BT.709"
+									},
+									{
+										"@typeLabel": "WritingLibrary",
+										"#value": "Apple"
+									}
+								],
+								"ebucore:technicalAttributeInteger": [
+									{
+										"@typeLabel": "StreamSize",
+										"@unit": "byte",
+										"#value": "21008"
+									}
+								]
+							}
+						],
+						"ebucore:containerFormat": [
+							{
+								"@containerFormatName": "QuickTime",
+								"ebucore:containerEncoding": [
+									{
+										"@formatLabel": "QuickTime"
+									}
+								],
+								"ebucore:codec": [
+									{
+										"ebucore:codecIdentifier": [
+											{
+												"dc:identifier": [
+													{
+														"#value": "qt  "
+													}
+												]
+											}
+										]
+									}
+								],
+								"ebucore:technicalAttributeString": [
+									{
+										"@typeLabel": "WritingLibrary",
+										"#value": "Apple QuickTime"
+									}
+								]
+							}
+						],
+						"ebucore:duration": [
+							{
+								"ebucore:normalPlayTime": [
+									{
+										"#value": "PT0.167S"
+									}
+								]
+							}
+						],
+						"ebucore:fileSize": [
+							{
+								"#value": "21827"
+							}
+						],
+						"ebucore:fileName": [
+							{
+								"#value": "prores_2997.mov"
+							}
+						],
+						"ebucore:locator": [
+							{
+								"#value": "prores_2997.mov"
+							}
+						],
+						"ebucore:technicalAttributeInteger": [
+							{
+								"@typeLabel": "OverallBitRate",
+								"@unit": "bps",
+								"#value": "1045605"
+							}
+						],
+						"ebucore:dateCreated": [
+							{
+								"@startDate": "2026-12-21",
+								"@startTime": "06:22:55"
+							}
+						],
+						"ebucore:dateModified": [
+							{
+								"@startDate": "2026-12-21",
+								"@startTime": "06:22:55"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}
+
+═══ FIMS ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated by MediaInfoLib - v@VERSION -->
+<!-- Based on EBUCore -->
+<!-- Preliminary version (not for production) -->
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<bms:bmContent xmlns:desc="http://description.fims.tv" xmlns:tim="http://baseTime.fims.tv"
+    xmlns:bms="http://base.fims.tv" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://base.fims.tv https://mediaarea.net/temp/baseMediaService-V1_3_0.xsd">
+	<bms:resourceID/>
+	<bms:bmContentFormats>
+		<bms:bmContentFormat>
+			<bms:resourceID/>
+			<bms:resourceModifiedDate>2026-12-21T06:22:55ZZ</bms:resourceModifiedDate>
+			<bms:bmEssenceLocators>
+				<bms:bmEssenceLocator xsi:type="bms:EssencePlaceholderLocatorType">
+					<bms:resourceID/>
+					<bms:locatorInfo>prores_2997.mov</bms:locatorInfo>
+				</bms:bmEssenceLocator>
+			</bms:bmEssenceLocators>
+			<bms:formatCollection>
+				<bms:videoFormat> <!-- videoFormatVersionId="Version 0" -->
+					<bms:resourceID/>
+					<bms:technicalAttribute formatLabel="string" typeLabel="ColorSpace">YUV</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="ChromaSubsampling">4:2:2</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="colour_primaries">BT.709</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="transfer_characteristics">BT.709</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="matrix_coefficients">BT.709</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="integer" typeLabel="StreamSize" unit="byte">21008</bms:technicalAttribute>
+					<bms:displayWidth unit="pixel">320</bms:displayWidth>
+					<bms:displayHeight unit="pixel">180</bms:displayHeight>
+					<bms:frameRate numerator="30000" denominator="1001">30</bms:frameRate>
+					<bms:aspectRatio numerator="16" denominator="9">2</bms:aspectRatio>
+					<bms:videoEncoding typeLabel="422">
+						<bms:family>ProRes</bms:family>
+						<!-- <bms:identifier>apcn</dc:identifier> -->
+					</bms:videoEncoding>
+					<bms:videoTrack trackName="Core Media Video"/> <!-- trackId="1" -->
+					<bms:bitRate>1007376</bms:bitRate>
+					<bms:bitRateMode>constant</bms:bitRateMode>
+					<bms:scanningFormat>progressive</bms:scanningFormat>
+				</bms:videoFormat>
+				<bms:containerFormat>
+					<bms:resourceID/>
+					<bms:technicalAttribute formatLabel="string" typeLabel="WritingLibrary">Apple QuickTime</bms:technicalAttribute>
+					<bms:containerFormat formatLabel="QuickTime"/>
+				</bms:containerFormat>
+			</bms:formatCollection>
+			<bms:duration>
+				<tim:normalPlayTime>PT0.167S</tim:normalPlayTime>
+			</bms:duration>
+			<bms:packageSize>21827</bms:packageSize>
+		</bms:bmContentFormat>
+	</bms:bmContentFormats>
+	<bms:descriptions>
+		<bms:description>
+			<bms:resourceID/>
+			<desc:bmContentDescription>
+			</desc:bmContentDescription>
+		</bms:description>
+	</bms:descriptions>
+</bms:bmContent>
+
+═══ MPEG-7 ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mpeg7:Mpeg7 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mpeg:mpeg7:schema:2004" xmlns:mpeg7="urn:mpeg:mpeg7:schema:2004" xsi:schemaLocation="urn:mpeg:mpeg7:schema:2004 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-7_schema_files/mpeg7-v2.xsd">
+	<mpeg7:DescriptionMetadata>
+		<mpeg7:PrivateIdentifier>prores_2997.mov</mpeg7:PrivateIdentifier>
+		<mpeg7:CreationTime>@TIME</mpeg7:CreationTime>
+		<mpeg7:Instrument>
+			<mpeg7:Tool>
+				<mpeg7:Name>MediaInfoLib - v@VERSION</mpeg7:Name>
+			</mpeg7:Tool>
+		</mpeg7:Instrument>
+	</mpeg7:DescriptionMetadata>
+	<mpeg7:Description xsi:type="ContentEntityType">
+		<mpeg7:MultimediaContent xsi:type="VideoType">
+			<mpeg7:Video>
+				<mpeg7:MediaInformation>
+					<mpeg7:MediaProfile>
+						<mpeg7:MediaFormat>
+							<mpeg7:Content href="urn:mpeg:mpeg7:cs:ContentCS:2001:4.2">
+								<mpeg7:Name xml:lang="en">Video</mpeg7:Name>
+							</mpeg7:Content>
+							<mpeg7:FileFormat href="urn:mpeg:mpeg7:cs:FileFormatCS:2001:16">
+								<mpeg7:Name xml:lang="en">quicktime</mpeg7:Name>
+							</mpeg7:FileFormat>
+							<mpeg7:FileSize>21827</mpeg7:FileSize>
+							<mpeg7:BitRate variable="false">1045605</mpeg7:BitRate>
+							<mpeg7:VisualCoding>
+								<!-- StreamID: 1 -->
+								<mpeg7:Format href="urn:x-mpeg7-mediainfo:cs:VisualCodingFormatCS:2009:54" colorDomain="color">
+									<mpeg7:Name xml:lang="en">ProRes</mpeg7:Name>
+									<mpeg7:Term termID="54.3">
+										<mpeg7:Name xml:lang="en">ProRes 422</mpeg7:Name>
+									</mpeg7:Term>
+								</mpeg7:Format>
+								<mpeg7:Pixel aspectRatio="1.000" />
+								<mpeg7:Frame aspectRatio="1.778" height="180" width="320" rate="29.970" structure="progressive" />
+								<mpeg7:ColorSampling> <!-- YUV 4:2:2 Interlaced -->
+									<mpeg7:Lattice height="720" width="486" />
+									<mpeg7:Field temporalOrder="0" positionalOrder="0">
+										<mpeg7:Component>
+											<mpeg7:Name>Luminance</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="0.0" />
+											<mpeg7:Period horizontal="1.0" vertical="2.0" />
+										</mpeg7:Component>
+										<mpeg7:Component>
+											<mpeg7:Name>ChrominanceBlueDifference</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="0.5" />
+											<mpeg7:Period horizontal="2.0" vertical="4.0" />
+										</mpeg7:Component>
+										<mpeg7:Component>
+											<mpeg7:Name>ChrominanceRedDifference</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="0.5" />
+											<mpeg7:Period horizontal="2.0" vertical="4.0" />
+										</mpeg7:Component>
+									</mpeg7:Field>
+									<mpeg7:Field temporalOrder="1" positionalOrder="1">
+										<mpeg7:Component>
+											<mpeg7:Name>Luminance</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="1.0" />
+											<mpeg7:Period horizontal="1.0" vertical="2.0" />
+										</mpeg7:Component>
+										<mpeg7:Component>
+											<mpeg7:Name>ChrominanceBlueDifference</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="2.5" />
+											<mpeg7:Period horizontal="2.0" vertical="4.0" />
+										</mpeg7:Component>
+										<mpeg7:Component>
+											<mpeg7:Name>ChrominanceRedDifference</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="2.5" />
+											<mpeg7:Period horizontal="4.0" vertical="2.0" />
+										</mpeg7:Component>
+									</mpeg7:Field>
+								</mpeg7:ColorSampling>
+							</mpeg7:VisualCoding>
+						</mpeg7:MediaFormat>
+					</mpeg7:MediaProfile>
+				</mpeg7:MediaInformation>
+				<mpeg7:CreationInformation>
+					<mpeg7:Creation>
+						<mpeg7:Title>prores_2997.mov</mpeg7:Title>
+						<mpeg7:CreationCoordinates>
+							<mpeg7:Date>
+								<!-- Encoded date -->
+								<mpeg7:TimePoint>2026-12-21T06:22:55+00:00</mpeg7:TimePoint>
+							</mpeg7:Date>
+						</mpeg7:CreationCoordinates>
+						<mpeg7:CreationTool>
+							<mpeg7:Tool>
+								<!-- Writing library -->
+								<mpeg7:Name>Apple QuickTime</mpeg7:Name>
+							</mpeg7:Tool>
+						</mpeg7:CreationTool>
+					</mpeg7:Creation>
+				</mpeg7:CreationInformation>
+				<mpeg7:MediaTime>
+					<mpeg7:MediaTimePoint>T00:00:00</mpeg7:MediaTimePoint>
+					<mpeg7:MediaDuration>PT0H0M0S5N30F</mpeg7:MediaDuration>
+				</mpeg7:MediaTime>
+			</mpeg7:Video>
+		</mpeg7:MultimediaContent>
+	</mpeg7:Description>
+</mpeg7:Mpeg7>
+
+═══ PBCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<pbcoreInstantiationDocument xsi:schemaLocation="http://www.pbcore.org/PBCore/PBCoreNamespace.html https://raw.githubusercontent.com/WGBH/PBCore_2.1/master/pbcore-2.1.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.pbcore.org/PBCore/PBCoreNamespace.html">
+	<instantiationIdentifier source="File Name">prores_2997.mov</instantiationIdentifier>
+	<instantiationDate dateType="file modification">2026-01-02T03:04:05Z</instantiationDate>
+	<instantiationDate dateType="encoded">2026-12-21T06:22:55Z</instantiationDate>
+	<instantiationDate dateType="tagged">2026-12-21T06:22:55Z</instantiationDate>
+	<instantiationDigital>video/quicktime</instantiationDigital>
+	<instantiationStandard>QuickTime</instantiationStandard>
+	<instantiationLocation>prores_2997.mov</instantiationLocation>
+	<instantiationMediaType>Moving Image</instantiationMediaType>
+	<instantiationFileSize unitsOfMeasure="byte">21827</instantiationFileSize>
+	<instantiationDuration>00:00:00;05</instantiationDuration>
+	<instantiationDataRate unitsOfMeasure="bit/second" annotation="CBR">1045605</instantiationDataRate>
+	<instantiationTracks>1</instantiationTracks>
+	<instantiationEssenceTrack>
+		<essenceTrackType>Video</essenceTrackType>
+		<essenceTrackIdentifier source="ID">1</essenceTrackIdentifier>
+		<essenceTrackIdentifier source="StreamKindID (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackIdentifier source="StreamOrder (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackEncoding source="codecid" ref="apcn" version="Version 0" annotation="profile:422">ProRes</essenceTrackEncoding>
+		<essenceTrackDataRate unitsOfMeasure="bit/second" annotation="CBR">1007376</essenceTrackDataRate>
+		<essenceTrackFrameRate annotation="rational_frame_rate:30000/1001 interlacement:Progressive">29.970</essenceTrackFrameRate>
+		<essenceTrackFrameSize>320x180</essenceTrackFrameSize>
+		<essenceTrackAspectRatio>1.778</essenceTrackAspectRatio>
+		<essenceTrackDuration>00:00:00;05</essenceTrackDuration>
+		<essenceTrackAnnotation annotationType="Rotation">0.000</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="FrameCount">5</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="ColorSpace">YUV</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="ChromaSubsampling">4:2:2</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="StreamSize">21008</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Title">Core Media Video</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_description_present">Yes</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_description_present_Source">Container / Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_primaries">BT.709</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_primaries_Source">Container / Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="transfer_characteristics">BT.709</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="transfer_characteristics_Source">Container / Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="matrix_coefficients">BT.709</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="matrix_coefficients_Source">Container / Stream</essenceTrackAnnotation>
+	</instantiationEssenceTrack>
+	<instantiationAnnotation annotationType="Format/Info">Original Apple specifications</instantiationAnnotation>
+	<instantiationAnnotation annotationType="FrameCount">5</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date">2026-01-02 03:04:05 UTC</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date_Local">2026-01-02 03:04:05</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Encoded_Library">Apple QuickTime</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Encoded_Library_CompanyName">Apple</instantiationAnnotation>
+</pbcoreInstantiationDocument>
+
+═══ NISO ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mix:mix xmlns:mix="http://www.loc.gov/mix/v20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/mix/v20 http://www.loc.gov/standards/mix/mix20/mix20.xsd" />
+
+═══ revtmd ═══
+files: 1
+reVTMD is disabled due to its non-free licensing.
+
+═══ Graph ═══
+files: 1
+graph {
+    color="#1565c0"
+    fontcolor="#1565c0"
+    labelloc=t
+    label=<<b>prores_2997.mov</b>>
+    message [shape=plaintext, fontcolor="#1565c0", label=<<b>Graphs are currently available for AC-4, MPEG-H, Dolby ED2, IAB and ADM formats.</b>>]
+}
+

@@ -1,0 +1,143 @@
+files: 1
+0.0.0.0	Count		N NI	Count				360
+0.0.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.0.0.3	StreamKind		N NT	Kind of stream				General
+0.0.0.4	StreamKind/String		N NT	Kind of stream				General
+0.0.0.5	StreamKindID		N NI	Stream identifier				0
+0.0.0.19	VideoCount		N NIY	Count of video streams				1
+0.0.0.25	Video_Format_List		N NT	Video formats				HEVC
+0.0.0.26	Video_Format_WithHint_List		N NT	Video formats (with hints)				HEVC
+0.0.0.27	Video_Codec_List		N NT	Codecs Video		Deprecated		HEVC
+0.0.0.50	CompleteName		Y YT	Complete name				hevc_hdr_30.mov
+0.0.0.52	FileNameExtension		N NT	File name extension				hevc_hdr_30.mov
+0.0.0.53	FileName		N NT	File name				hevc_hdr_30
+0.0.0.54	FileExtension		N NTY	File extension				mov
+0.0.0.60	Format		N YTY	Format				QuickTime
+0.0.0.61	Format/String		Y NT	Format				QuickTime
+0.0.0.62	Format/Info		Y NT	Format/Info				Original Apple specifications
+0.0.0.63	Format/Url		N NT	Format/Url				http://www.apple.com/quicktime/download/standalone.html
+0.0.0.64	Format/Extensions		N NT	Format/Extensions usually used				braw mov qt mqv qti qtif
+0.0.0.65	Format_Commercial		N NT	Commercial name				QuickTime
+0.0.0.74	InternetMediaType		N YT	Internet media type				video/quicktime
+0.0.0.75	CodecID		N YTY	Codec ID				qt  
+0.0.0.76	CodecID/String		Y NT	Codec ID				qt   0000.00 (qt  )
+0.0.0.79	CodecID/Url		N NT	Codec ID/Url				http://www.apple.com/quicktime/download/standalone.html
+0.0.0.81	CodecID_Version		N YTY	CodecID_Version				0000.00
+0.0.0.82	CodecID_Compatible		N YTY	CodecID_Compatible				qt  
+0.0.0.91	FileSize	 byte	N YTY	File size	 byte			5400
+0.0.0.92	FileSize/String		Y NT	File size				5.27 KiB
+0.0.0.93	FileSize/String1		N NT	File size				5 KiB
+0.0.0.94	FileSize/String2		N NT	File size				5.3 KiB
+0.0.0.95	FileSize/String3		N NT	File size				5.27 KiB
+0.0.0.96	FileSize/String4		N NT	File size				5.273 KiB
+0.0.0.97	Duration	 ms	N YFY	Duration	 ms			1000
+0.0.0.98	Duration/String		Y NT	Duration				1 s 0 ms
+0.0.0.99	Duration/String1		N NT	Duration				1 s 0 ms
+0.0.0.100	Duration/String2		N NT	Duration				1 s 0 ms
+0.0.0.101	Duration/String3		N NT	Duration				00:00:01.000
+0.0.0.102	Duration/String4		N NT	Duration				00:00:01:00
+0.0.0.103	Duration/String5		N NT	Duration				00:00:01.000 (00:00:01:00)
+0.0.0.120	OverallBitRate	 bps	N YFY	Overall bit rate	 b/s			43200
+0.0.0.121	OverallBitRate/String		Y NT	Overall bit rate				43.2 kb/s
+0.0.0.128	FrameRate	 fps	N YFY	Frame rate	 fps			30.000
+0.0.0.129	FrameRate/String		Y NT	Frame rate				30.000 FPS
+0.0.0.132	FrameCount		N YIY	Frame count				30
+0.0.0.144	StreamSize	 byte	N YIY	Stream size	 byte			1455
+0.0.0.145	StreamSize/String		N NT	Stream size				1.42 KiB (27%)
+0.0.0.146	StreamSize/String1		N NT	Stream size				1 KiB
+0.0.0.147	StreamSize/String2		N NT	Stream size				1.4 KiB
+0.0.0.148	StreamSize/String3		N NT	Stream size				1.42 KiB
+0.0.0.149	StreamSize/String4		N NT	Stream size				1.421 KiB
+0.0.0.150	StreamSize/String5		N NT	Stream size				1.42 KiB (27%)
+0.0.0.151	StreamSize_Proportion		N NT	Proportion of this stream				0.26944
+0.0.0.159	HeaderSize		N YIY	HeaderSize				28
+0.0.0.160	DataSize		N YIY	DataSize				3953
+0.0.0.161	FooterSize		N YIY	FooterSize				1419
+0.0.0.162	IsStreamable		N YTY	Is streamable				No
+0.0.0.276	Encoded_Date		Y YTY	Encoded date				2026-12-21 06:22:55 UTC
+0.0.0.277	Tagged_Date		Y YTY	Tagged date				2026-12-21 06:22:55 UTC
+0.0.0.280	File_Created_Date		N YTY	File creation date				2026-01-02 03:04:05 UTC
+0.0.0.281	File_Created_Date_Local		N YTY	File creation date (local)				2026-01-02 03:04:05
+0.0.0.282	File_Modified_Date		N NTY	File last modification date				2026-01-02 03:04:05 UTC
+0.0.0.283	File_Modified_Date_Local		N NTY	File last modification date (local)				2026-01-02 03:04:05
+0.0.0.293	Encoded_Library		N YTY	Writing library				Apple QuickTime
+0.0.0.294	Encoded_Library/String		Y NT	Writing library				Apple QuickTime
+0.0.0.295	Encoded_Library_CompanyName		N YTY	Encoded_Library_CompanyName				Apple
+0.0.0.296	Encoded_Library_Name		N YTY	Writing library name				QuickTime
+0.1.0.0	Count		N NI	Count				400
+0.1.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.1.0.3	StreamKind		N NT	Kind of stream				Video
+0.1.0.4	StreamKind/String		N NT	Kind of stream				Video
+0.1.0.5	StreamKindID		N NI	Stream identifier				0
+0.1.0.7	StreamOrder		N YIY	Stream order				0
+0.1.0.10	ID		N YTY	ID				1
+0.1.0.11	ID/String		Y NT	ID				1
+0.1.0.18	Format		N YTY	Format				HEVC
+0.1.0.19	Format/String		Y NT	Format				HEVC
+0.1.0.20	Format/Info		Y NT	Format/Info				High Efficiency Video Coding
+0.1.0.21	Format/Url		N NT	Format/Url				http://www.itu.int
+0.1.0.22	Format_Commercial		N NT	Commercial name				HEVC
+0.1.0.25	Format_Profile		Y YTY	Format profile				Main 10@L4@Main
+0.1.0.65	InternetMediaType		N YT	Internet media type				video/H265
+0.1.0.67	CodecID		Y YTY	Codec ID				hvc1
+0.1.0.69	CodecID/Info		Y NT	Codec ID/Info				High Efficiency Video Coding
+0.1.0.71	CodecID/Url		N NT	Codec ID/Url				http://www.itu.int/
+0.1.0.91	Duration	 ms	N YFY	Duration	 ms			1000
+0.1.0.92	Duration/String		Y NT	Duration				1 s 0 ms
+0.1.0.93	Duration/String1		N NT	Duration				1 s 0 ms
+0.1.0.94	Duration/String2		N NT	Duration				1 s 0 ms
+0.1.0.95	Duration/String3		N NT	Duration				00:00:01.000
+0.1.0.96	Duration/String4		N NT	Duration				00:00:01:00
+0.1.0.97	Duration/String5		N NT	Duration				00:00:01.000 (00:00:01:00)
+0.1.0.135	BitRate	 bps	N YFY	Bit rate	 b/s			31560
+0.1.0.136	BitRate/String		Y NT	Bit rate				31.6 kb/s
+0.1.0.145	Width	 pixel	N YIY	Width	 pixel			640
+0.1.0.146	Width/String		Y NT	Width				640 pixels
+0.1.0.153	Height	 pixel	N YIY	Height	 pixel			360
+0.1.0.154	Height/String		Y NT	Height				360 pixels
+0.1.0.162	Stored_Height		N YIY	Stored height				368
+0.1.0.163	Sampled_Width		N YIY	Sampled width				640
+0.1.0.164	Sampled_Height		N YIY	Sampled height				360
+0.1.0.165	PixelAspectRatio		N YFY	Pixel aspect ratio				1.000
+0.1.0.171	DisplayAspectRatio		N YFY	Display aspect ratio				1.778
+0.1.0.172	DisplayAspectRatio/String		Y NT	Display aspect ratio				16:9
+0.1.0.186	Rotation		N YTY	Rotation				0.000
+0.1.0.189	FrameRate_Mode		N YTY	Frame rate mode				CFR
+0.1.0.190	FrameRate_Mode/String		Y NT	Frame rate mode				Constant
+0.1.0.193	FrameRate	 fps	N YFY	Frame rate	 fps			30.000
+0.1.0.194	FrameRate/String		Y NT	Frame rate				30.000 FPS
+0.1.0.195	FrameRate_Num		N NIY	Frame rate numerator				30
+0.1.0.196	FrameRate_Den		N NIY	Frame rate denominator				1
+0.1.0.209	FrameCount		N YIY	Frame count				30
+0.1.0.215	ColorSpace		Y YTY	Color space				YUV
+0.1.0.216	ChromaSubsampling		N YTY	Chroma subsampling				4:2:0
+0.1.0.217	ChromaSubsampling/String		Y NT	Chroma subsampling				4:2:0
+0.1.0.219	BitDepth	 bit	N YIY	Bit depth	 bit			10
+0.1.0.220	BitDepth/String		Y NT	Bit depth				10 bits
+0.1.0.221	ScanType		N YTY	Scan type				Progressive
+0.1.0.222	ScanType/String		Y NT	Scan type				Progressive
+0.1.0.240	Bits-(Pixel*Frame)		Y NFN	Bits/(Pixel*Frame)				0.005
+0.1.0.278	StreamSize	 byte	N YIY	Stream size	 byte			3945
+0.1.0.279	StreamSize/String		Y NT	Stream size				3.85 KiB (73%)
+0.1.0.280	StreamSize/String1		N NT	Stream size				4 KiB
+0.1.0.281	StreamSize/String2		N NT	Stream size				3.9 KiB
+0.1.0.282	StreamSize/String3		N NT	Stream size				3.85 KiB
+0.1.0.283	StreamSize/String4		N NT	Stream size				3.853 KiB
+0.1.0.284	StreamSize/String5		N NT	Stream size				3.85 KiB (73%)
+0.1.0.285	StreamSize_Proportion		N NT	Proportion of this stream				0.73056
+0.1.0.319	Title		Y YTY	Title				Core Media Video
+0.1.0.326	Encoded_Library		N YTY	Writing library				HEVC
+0.1.0.327	Encoded_Library/String		Y NT	Writing library				HEVC
+0.1.0.351	Encoded_Date		Y YTY	Encoded date				2026-12-21 06:22:55 UTC
+0.1.0.352	Tagged_Date		Y YTY	Tagged date				2026-12-21 06:22:55 UTC
+0.1.0.355	colour_description_present		N YTY	Color description present				Yes
+0.1.0.356	colour_description_present_Source		N YTY	Color description present (source)				Container / Stream
+0.1.0.359	colour_range		Y YTY	Color range				Limited
+0.1.0.360	colour_range_Source		N YTY	Color range (source)				Stream
+0.1.0.363	colour_primaries		Y YTY	Color primaries				BT.2020
+0.1.0.364	colour_primaries_Source		N YTY	Color primaries (source)				Container / Stream
+0.1.0.367	transfer_characteristics		Y YTY	Transfer characteristics				PQ
+0.1.0.368	transfer_characteristics_Source		N YTY	Transfer characteristics (source)				Container / Stream
+0.1.0.371	matrix_coefficients		Y YTY	Matrix coefficients				BT.2020 non-constant
+0.1.0.372	matrix_coefficients_Source		N YTY	Matrix coefficients (source)				Container / Stream
+0.1.0.399	CodecConfigurationBox		Y NT	Codec configuration box				hvcC

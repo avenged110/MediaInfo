@@ -1,0 +1,8 @@
+MediaInfoLib 26.12 and ZenLib 0.4.42 by MediaArea.net SARL, https://mediaarea.net
+
+This is not the original distribution. Core/update-core removed the files and the preprocessor
+branches macOS does not use. The code that remains is unchanged, except for these files, which are
+our own: MediaInfoLib/Source/ThirdParty/base64/base64.h.
+Changed by avenged110, 2026, with the patches in Core/Patches: 0001-CAF-size-of-the-audio-data.patch, 0002-AU-duration-and-bit-rate.patch, 0003-HTML-names-of-fields.patch, 0004-ADM-text-of-an-error.patch, 0005-Headers-no-element-open.patch, 0006-DVD-table-of-chapters.patch, 0007-AVI-Premiere-aspect-ratio.patch, 0008-Merge-of-streams.patch, 0009-American-English.patch, 0010-List-an-option-to-reverse-the-order-of-the-files.patch.
+Do not edit anything here: the next import
+replaces this folder. See LICENSE and License.txt in each folder, and the notice in each file.

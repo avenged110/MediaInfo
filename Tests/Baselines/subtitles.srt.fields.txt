@@ -1,0 +1,83 @@
+files: 1
+0.0.0.0	Count		N NI	Count				360
+0.0.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.0.0.3	StreamKind		N NT	Kind of stream				General
+0.0.0.4	StreamKind/String		N NT	Kind of stream				General
+0.0.0.5	StreamKindID		N NI	Stream identifier				0
+0.0.0.21	TextCount		N NIY	Count of text streams				1
+0.0.0.34	Text_Format_List		N NT	Text formats				SubRip
+0.0.0.35	Text_Format_WithHint_List		N NT	Text formats (with hints)				SubRip
+0.0.0.36	Text_Codec_List		N NT	Text codecs		Deprecated		SubRip
+0.0.0.50	CompleteName		Y YT	Complete name				subtitles.srt
+0.0.0.52	FileNameExtension		N NT	File name extension				subtitles.srt
+0.0.0.53	FileName		N NT	File name				subtitles
+0.0.0.54	FileExtension		N NTY	File extension				srt
+0.0.0.60	Format		N YTY	Format				SubRip
+0.0.0.61	Format/String		Y NT	Format				SubRip
+0.0.0.63	Format/Url		N NT	Format/Url				http://ffdshow.sourceforge.net/tikiwiki/tiki-index.php?page=Getting+ffdshow
+0.0.0.64	Format/Extensions		N NT	Format/Extensions usually used				srt
+0.0.0.65	Format_Commercial		N NT	Commercial name				SubRip
+0.0.0.91	FileSize	 byte	N YTY	File size	 byte			82
+0.0.0.92	FileSize/String		Y NT	File size				82.0 Bytes
+0.0.0.93	FileSize/String1		N NT	File size				82 Bytes
+0.0.0.94	FileSize/String2		N NT	File size				82 Bytes
+0.0.0.95	FileSize/String3		N NT	File size				82.0 Bytes
+0.0.0.96	FileSize/String4		N NT	File size				82.00 Bytes
+0.0.0.97	Duration	 ms	N YFY	Duration	 ms			3000
+0.0.0.98	Duration/String		Y NT	Duration				3 s 0 ms
+0.0.0.99	Duration/String1		N NT	Duration				3 s 0 ms
+0.0.0.100	Duration/String2		N NT	Duration				3 s 0 ms
+0.0.0.101	Duration/String3		N NT	Duration				00:00:03.000
+0.0.0.103	Duration/String5		N NT	Duration				00:00:03.000
+0.0.0.120	OverallBitRate	 bps	N YFY	Overall bit rate	 b/s			219
+0.0.0.121	OverallBitRate/String		Y NT	Overall bit rate				219 b/s
+0.0.0.144	StreamSize	 byte	N YIY	Stream size	 byte			82
+0.0.0.145	StreamSize/String		N NT	Stream size				82.0 Bytes (100%)
+0.0.0.146	StreamSize/String1		N NT	Stream size				82 Bytes
+0.0.0.147	StreamSize/String2		N NT	Stream size				82 Bytes
+0.0.0.148	StreamSize/String3		N NT	Stream size				82.0 Bytes
+0.0.0.149	StreamSize/String4		N NT	Stream size				82.00 Bytes
+0.0.0.150	StreamSize/String5		N NT	Stream size				82.0 Bytes (100%)
+0.0.0.151	StreamSize_Proportion		N NT	Proportion of this stream				1.00000
+0.0.0.280	File_Created_Date		N YTY	File creation date				2026-01-02 03:04:05 UTC
+0.0.0.281	File_Created_Date_Local		N YTY	File creation date (local)				2026-01-02 03:04:05
+0.0.0.282	File_Modified_Date		N NTY	File last modification date				2026-01-02 03:04:05 UTC
+0.0.0.283	File_Modified_Date_Local		N NTY	File last modification date (local)				2026-01-02 03:04:05
+0.3.0.0	Count		N NI	Count				305
+0.3.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.3.0.3	StreamKind		N NT	Kind of stream				Text
+0.3.0.4	StreamKind/String		N NT	Kind of stream				Text
+0.3.0.5	StreamKindID		N NI	Stream identifier				0
+0.3.0.18	Format		N YTY	Format				SubRip
+0.3.0.19	Format/String		Y NT	Format				SubRip
+0.3.0.21	Format/Url		N NT	Format/Url				http://ffdshow.sourceforge.net/tikiwiki/tiki-index.php?page=Getting+ffdshow
+0.3.0.22	Format_Commercial		N NT	Commercial name				SubRip
+0.3.0.44	Duration	 ms	N YFY	Duration	 ms			3000
+0.3.0.45	Duration/String		Y NT	Duration				3 s 0 ms
+0.3.0.46	Duration/String1		N NT	Duration				3 s 0 ms
+0.3.0.47	Duration/String2		N NT	Duration				3 s 0 ms
+0.3.0.48	Duration/String3		N NT	Duration				00:00:03.000
+0.3.0.50	Duration/String5		N NT	Duration				00:00:03.000
+0.3.0.65	Duration_Start	 ms	N YFY	Start time	 ms			1000
+0.3.0.66	Duration_Start/String		Y NT	Start time				1 s 0 ms
+0.3.0.67	Duration_Start/String1		N NT	Start time				1 s 0 ms
+0.3.0.68	Duration_Start/String2		N NT	Start time				1 s 0 ms
+0.3.0.69	Duration_Start/String3		N NT	Start time				00:00:01.000
+0.3.0.71	Duration_Start/String5		N NT	Start time				00:00:01.000
+0.3.0.72	Duration_End	 ms	N YFY	End time	 ms			4000
+0.3.0.73	Duration_End/String		Y NT	End time				4 s 0 ms
+0.3.0.74	Duration_End/String1		N NT	End time				4 s 0 ms
+0.3.0.75	Duration_End/String2		N NT	End time				4 s 0 ms
+0.3.0.76	Duration_End/String3		N NT	End time				00:00:04.000
+0.3.0.78	Duration_End/String5		N NT	End time				00:00:04.000
+0.3.0.169	Compression_Mode		N YTY	Compression mode				Lossless
+0.3.0.170	Compression_Mode/String		Y NT	Compression mode				Lossless
+0.3.0.289	Events_Total		Y YTY	Count of events				2
+0.3.0.290	Events_MinDuration	 ms	N YFY	Minimum duration per event	 ms			1000
+0.3.0.291	Events_MinDuration/String		Y NT	Minimum duration per event				1 s 0 ms
+0.3.0.292	Events_MinDuration/String1		N NT	Minimum duration per event				1 s 0 ms
+0.3.0.293	Events_MinDuration/String2		N NT	Minimum duration per event				1 s 0 ms
+0.3.0.294	Events_MinDuration/String3		N NT	Minimum duration per event				00:00:01.000
+0.3.0.296	Events_MinDuration/String5		N NT	Minimum duration per event				00:00:01.000
+0.3.0.300	Lines_Count		Y YTY	Count of lines				3
+0.3.0.301	Lines_MaxCountPerEvent		Y YTY	Maximum count of lines per event				2

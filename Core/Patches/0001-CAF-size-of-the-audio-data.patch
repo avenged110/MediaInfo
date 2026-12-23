@@ -1,0 +1,40 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: avenged110 <patches@localhost>
+Date: Mon, 21 Dec 2026 01:36:41 -0800
+Subject: [PATCH 1/2] CAF: size of the audio data limited to the first buffer
+
+The duration and the stream size of uncompressed audio were computed from the part of the "data" chunk
+that was already in the buffer (about 60 KB), not from the chunk: 1 second was shown as 160 ms.
+
+Samples: pcm.caf
+---
+ MediaInfoLib/Source/MediaInfo/Audio/File_Caf.cpp | 11 +++++++----
+ 1 file changed, 7 insertions(+), 4 deletions(-)
+
+diff --git a/MediaInfoLib/Source/MediaInfo/Audio/File_Caf.cpp b/MediaInfoLib/Source/MediaInfo/Audio/File_Caf.cpp
+index ff8e9a3..bf5b84f 100644
+--- a/MediaInfoLib/Source/MediaInfo/Audio/File_Caf.cpp
++++ b/MediaInfoLib/Source/MediaInfo/Audio/File_Caf.cpp
+@@ -158,15 +158,18 @@ void File_Caf::Data_Parse()
+ //---------------------------------------------------------------------------
+ void File_Caf::data()
+ {
++    //The chunk is not waited for: Element_Size is only what the buffer has, the size of the chunk is needed
++    const int64u Size=Element_TotalSize_Get();
++
+     //Parsing
+-    Skip_XX(Element_Size,                                       "Data");
++    Skip_XX(Size,                                               "Data");
+ 
+-    Fill(Stream_Audio, 0, Retrieve(Stream_Audio, 0, Audio_Source_Duration).empty()?Audio_StreamSize:Audio_Source_StreamSize, Element_Size);
++    Fill(Stream_Audio, 0, Retrieve(Stream_Audio, 0, Audio_Source_Duration).empty()?Audio_StreamSize:Audio_Source_StreamSize, Size);
+ 
+     //TODO: put this code in the common section Streams_Finish_StreamOnly()
+     int64u BitRate=Retrieve(Stream_Audio, 0, "BitRate").To_int64u();
+-    if (BitRate && Element_Size && Retrieve(Stream_Audio, 0, Audio_Source_Duration).empty() && Retrieve(Stream_Audio, 0, Audio_Duration).empty())
+-        Fill(Stream_Audio, 0, Audio_Duration, Element_Size*8*1000/BitRate);
++    if (BitRate && Size && Retrieve(Stream_Audio, 0, Audio_Source_Duration).empty() && Retrieve(Stream_Audio, 0, Audio_Duration).empty())
++        Fill(Stream_Audio, 0, Audio_Duration, Size*8*1000/BitRate);
+ }
+ 
+ //---------------------------------------------------------------------------

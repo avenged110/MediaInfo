@@ -1,0 +1,1158 @@
+═══ Text ═══
+files: 1
+General
+Unique ID                                : 5233100606242806050955395731361295 (0x102030405060708090A0B0C0D0E0F)
+Complete name                            : hevc.mkv
+Format                                   : Matroska
+Format version                           : Version 4
+File size                                : 7.98 KiB
+Duration                                 : 2 s 0 ms
+Overall bit rate                         : 32.7 kb/s
+Frame rate                               : 25.000 FPS
+Writing application                      : make-samples 1.0
+Writing library                          : make-samples
+
+Video
+ID                                       : 1
+Format                                   : HEVC
+Format/Info                              : High Efficiency Video Coding
+Format profile                           : Main@L4@Main
+Codec ID                                 : V_MPEGH/ISO/HEVC
+Duration                                 : 2 s 0 ms
+Bit rate                                 : 32.0 kb/s
+Width                                    : 640 pixels
+Height                                   : 360 pixels
+Display aspect ratio                     : 16:9
+Frame rate mode                          : Constant
+Frame rate                               : 25.000 FPS
+Color space                              : YUV
+Chroma subsampling                       : 4:2:0
+Bit depth                                : 8 bits
+Scan type                                : Progressive
+Bits/(Pixel*Frame)                       : 0.006
+Stream size                              : 7.82 KiB (98%)
+Language                                 : English
+Default                                  : Yes
+Forced                                   : No
+Color range                              : Limited
+Color primaries                          : BT.709
+Transfer characteristics                 : BT.709
+Matrix coefficients                      : BT.709
+
+═══ Text complete ═══
+files: 1
+General
+Count                                    : 360
+Count of stream of this kind             : 1
+Kind of stream                           : General
+Kind of stream                           : General
+Stream identifier                        : 0
+Unique ID                                : 5233100606242806050955395731361295
+Unique ID                                : 5233100606242806050955395731361295 (0x102030405060708090A0B0C0D0E0F)
+Count of video streams                   : 1
+Video formats                            : HEVC
+Video formats (with hints)               : HEVC
+Codecs Video                             : HEVC
+Video languages                          : English
+Complete name                            : hevc.mkv
+File name extension                      : hevc.mkv
+File name                                : hevc
+File extension                           : mkv
+Format                                   : Matroska
+Format                                   : Matroska
+Format/Url                               : https://matroska.org/downloads/windows.html
+Format/Extensions usually used           : mkv mk3d mka mks
+Commercial name                          : Matroska
+Format version                           : Version 4
+File size                                : 8174
+File size                                : 7.98 KiB
+File size                                : 8 KiB
+File size                                : 8.0 KiB
+File size                                : 7.98 KiB
+File size                                : 7.982 KiB
+Duration                                 : 2000
+Duration                                 : 2 s 0 ms
+Duration                                 : 2 s 0 ms
+Duration                                 : 2 s 0 ms
+Duration                                 : 00:00:02.000
+Duration                                 : 00:00:02:00
+Duration                                 : 00:00:02.000 (00:00:02:00)
+Overall bit rate                         : 32696
+Overall bit rate                         : 32.7 kb/s
+Frame rate                               : 25.000
+Frame rate                               : 25.000 FPS
+Frame count                              : 50
+Stream size                              : 163
+Stream size                              : 163 Bytes (2%)
+Stream size                              : 163 Bytes
+Stream size                              : 163 Bytes
+Stream size                              : 163 Bytes
+Stream size                              : 163.0 Bytes
+Stream size                              : 163 Bytes (2%)
+Proportion of this stream                : 0.01994
+Is streamable                            : Yes
+File creation date                       : 2026-01-02 03:04:05 UTC
+File creation date (local)               : 2026-01-02 03:04:05
+File last modification date              : 2026-01-02 03:04:05 UTC
+File last modification date (local)      : 2026-01-02 03:04:05
+Writing application                      : make-samples 1.0
+Writing application                      : make-samples 1.0
+Writing application name                 : make-samples
+Writing application version              : 1.0
+Writing library                          : make-samples
+Writing library                          : make-samples
+
+Video
+Count                                    : 401
+Count of stream of this kind             : 1
+Kind of stream                           : Video
+Kind of stream                           : Video
+Stream identifier                        : 0
+Stream order                             : 0
+ID                                       : 1
+ID                                       : 1
+Unique ID                                : 1001
+Format                                   : HEVC
+Format                                   : HEVC
+Format/Info                              : High Efficiency Video Coding
+Format/Url                               : http://www.itu.int
+Commercial name                          : HEVC
+Format profile                           : Main@L4@Main
+Internet media type                      : video/H265
+Codec ID                                 : V_MPEGH/ISO/HEVC
+Duration                                 : 2000
+Duration                                 : 2 s 0 ms
+Duration                                 : 2 s 0 ms
+Duration                                 : 2 s 0 ms
+Duration                                 : 00:00:02.000
+Duration                                 : 00:00:02:00
+Duration                                 : 00:00:02.000 (00:00:02:00)
+Bit rate                                 : 32045
+Bit rate                                 : 32.0 kb/s
+Width                                    : 640
+Width                                    : 640 pixels
+Height                                   : 360
+Height                                   : 360 pixels
+Stored height                            : 368
+Sampled width                            : 640
+Sampled height                           : 360
+Pixel aspect ratio                       : 1.000
+Display aspect ratio                     : 1.778
+Display aspect ratio                     : 16:9
+Frame rate mode                          : CFR
+Frame rate mode                          : Constant
+Frame rate                               : 25.000
+Frame rate                               : 25.000 FPS
+Frame rate numerator                     : 25
+Frame rate denominator                   : 1
+Frame count                              : 50
+Color space                              : YUV
+Chroma subsampling                       : 4:2:0
+Chroma subsampling                       : 4:2:0
+Bit depth                                : 8
+Bit depth                                : 8 bits
+Scan type                                : Progressive
+Scan type                                : Progressive
+Bits/(Pixel*Frame)                       : 0.006
+Delay                                    : 0
+Delay                                    : 00:00:00.000
+Delay                                    : 00:00:00:00
+Delay                                    : 00:00:00.000 (00:00:00:00)
+Delay, origin                            : Container
+Delay, origin                            : Container
+Stream size                              : 8011
+Stream size                              : 7.82 KiB (98%)
+Stream size                              : 8 KiB
+Stream size                              : 7.8 KiB
+Stream size                              : 7.82 KiB
+Stream size                              : 7.823 KiB
+Stream size                              : 7.82 KiB (98%)
+Proportion of this stream                : 0.98006
+Language                                 : en
+Language                                 : English
+Language                                 : English
+Language                                 : en
+Language                                 : eng
+Language                                 : en
+Default                                  : Yes
+Default                                  : Yes
+Forced                                   : No
+Forced                                   : No
+Color description present                : Yes
+Color description present (source)       : Stream
+Color range                              : Limited
+Color range (source)                     : Stream
+Color primaries                          : BT.709
+Color primaries (source)                 : Stream
+Transfer characteristics                 : BT.709
+Transfer characteristics (source)        : Stream
+Matrix coefficients                      : BT.709
+Matrix coefficients (source)             : Stream
+Source frame count                       : General_Duration
+Duration source                          : General_Duration
+
+═══ HTML ═══
+files: 1
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediaInfo</title>
+    <style>
+      :root { color-scheme: var(--color-scheme, light); }
+      @media (prefers-color-scheme: dark) {
+        :root { --color-scheme: dark; --border-color: blue; }
+      }
+      table { width: 100%; padding: 2px; border-spacing: 2px; border:1px solid var(--border-color, navy); margin-bottom: 18px; }
+      td.Prefix { width: 25vw; min-width: 150px; max-width: 500px; font-style: italic; }
+      h2 { margin-top: 0px; }
+      .cover-image {
+        height: 100px;
+        width: auto;
+        cursor: pointer;
+      }
+      .overlay-sheet {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+        cursor: pointer;
+      }
+      .overlay-image {
+        max-width: 90vw;
+        max-height: 90vh;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <td colspan="2"><h2>General</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Unique ID :</td>
+        <td>5233100606242806050955395731361295 (0x102030405060708090A0B0C0D0E0F)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Complete name :</td>
+        <td>hevc.mkv</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>Matroska</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format version :</td>
+        <td>Version 4</td>
+      </tr>
+      <tr>
+        <td class="Prefix">File size :</td>
+        <td>7.98 KiB</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>2 s 0 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate :</td>
+        <td>32.7 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate :</td>
+        <td>25.000 FPS</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Writing application :</td>
+        <td>make-samples 1.0</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Writing library :</td>
+        <td>make-samples</td>
+      </tr>
+    </table>
+    <table>
+      <tr>
+        <td colspan="2"><h2>Video</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">ID :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>HEVC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format/Info :</td>
+        <td>High Efficiency Video Coding</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format profile :</td>
+        <td>Main@L4@Main</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID :</td>
+        <td>V_MPEGH/ISO/HEVC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>2 s 0 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit rate :</td>
+        <td>32.0 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Width :</td>
+        <td>640 pixels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Height :</td>
+        <td>360 pixels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Display aspect ratio :</td>
+        <td>16:9</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate mode :</td>
+        <td>Constant</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate :</td>
+        <td>25.000 FPS</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color space :</td>
+        <td>YUV</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Chroma subsampling :</td>
+        <td>4:2:0</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit depth :</td>
+        <td>8 bits</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Scan type :</td>
+        <td>Progressive</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bits/(Pixel*Frame) :</td>
+        <td>0.006</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Stream size :</td>
+        <td>7.82 KiB (98%)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Language :</td>
+        <td>English</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Default :</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Forced :</td>
+        <td>No</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color range :</td>
+        <td>Limited</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Color primaries :</td>
+        <td>BT.709</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Transfer characteristics :</td>
+        <td>BT.709</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Matrix coefficients :</td>
+        <td>BT.709</td>
+      </tr>
+    </table>
+    <div id="overlaySheet" class="overlay-sheet">
+      <img id="overlayImg" class="overlay-image" alt="Cover image" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+    </div>
+    <script>
+      document.addEventListener('click', function(event) {
+        const target = event.target;
+        const overlaySheet = document.getElementById('overlaySheet');
+        const overlayImg = document.getElementById('overlayImg');
+        if (target.classList.contains('cover-image')) {
+          overlayImg.src = target.src;
+          overlaySheet.style.display = 'flex';
+        }
+        else {
+          overlaySheet.style.display = 'none';
+        }
+      });
+    </script>
+  </body>
+</html>
+
+═══ Summary ═══
+files: 1
+Matroska: 7.98 KiB, 2 s 0 msEnglish, 32.0 kb/s, 640*360 (16:9), at 25.000 FPS, HEVC (Main@L4@Main)
+
+═══ XML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="hevc.mkv">
+<track type="General">
+<UniqueID>5233100606242806050955395731361295</UniqueID>
+<VideoCount>1</VideoCount>
+<FileExtension>mkv</FileExtension>
+<Format>Matroska</Format>
+<Format_Version>4</Format_Version>
+<FileSize>8174</FileSize>
+<Duration>2.000</Duration>
+<OverallBitRate>32696</OverallBitRate>
+<FrameRate>25.000</FrameRate>
+<FrameCount>50</FrameCount>
+<StreamSize>163</StreamSize>
+<IsStreamable>Yes</IsStreamable>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+<Encoded_Application>make-samples 1.0</Encoded_Application>
+<Encoded_Application_Name>make-samples</Encoded_Application_Name>
+<Encoded_Application_Version>1.0</Encoded_Application_Version>
+<Encoded_Library>make-samples</Encoded_Library>
+</track>
+<track type="Video">
+<StreamOrder>0</StreamOrder>
+<ID>1</ID>
+<UniqueID>1001</UniqueID>
+<Format>HEVC</Format>
+<Format_Profile>Main</Format_Profile>
+<Format_Level>4</Format_Level>
+<Format_Tier>Main</Format_Tier>
+<CodecID>V_MPEGH/ISO/HEVC</CodecID>
+<Duration>2.000</Duration>
+<BitRate>32045</BitRate>
+<Width>640</Width>
+<Height>360</Height>
+<Stored_Height>368</Stored_Height>
+<Sampled_Width>640</Sampled_Width>
+<Sampled_Height>360</Sampled_Height>
+<PixelAspectRatio>1.000</PixelAspectRatio>
+<DisplayAspectRatio>1.778</DisplayAspectRatio>
+<FrameRate_Mode>CFR</FrameRate_Mode>
+<FrameRate>25.000</FrameRate>
+<FrameRate_Num>25</FrameRate_Num>
+<FrameRate_Den>1</FrameRate_Den>
+<FrameCount>50</FrameCount>
+<ColorSpace>YUV</ColorSpace>
+<ChromaSubsampling>4:2:0</ChromaSubsampling>
+<BitDepth>8</BitDepth>
+<ScanType>Progressive</ScanType>
+<Delay>0.000</Delay>
+<Delay_Source>Container</Delay_Source>
+<StreamSize>8011</StreamSize>
+<Language>en</Language>
+<Default>Yes</Default>
+<Forced>No</Forced>
+<colour_description_present>Yes</colour_description_present>
+<colour_description_present_Source>Stream</colour_description_present_Source>
+<colour_range>Limited</colour_range>
+<colour_range_Source>Stream</colour_range_Source>
+<colour_primaries>BT.709</colour_primaries>
+<colour_primaries_Source>Stream</colour_primaries_Source>
+<transfer_characteristics>BT.709</transfer_characteristics>
+<transfer_characteristics_Source>Stream</transfer_characteristics_Source>
+<matrix_coefficients>BT.709</matrix_coefficients>
+<matrix_coefficients_Source>Stream</matrix_coefficients_Source>
+</track>
+</media>
+</MediaInfo>
+
+═══ MIXML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="hevc.mkv">
+<track type="General">
+<UniqueID>5233100606242806050955395731361295</UniqueID>
+<VideoCount>1</VideoCount>
+<FileExtension>mkv</FileExtension>
+<Format>Matroska</Format>
+<Format_Version>4</Format_Version>
+<FileSize>8174</FileSize>
+<Duration>2.000</Duration>
+<OverallBitRate>32696</OverallBitRate>
+<FrameRate>25.000</FrameRate>
+<FrameCount>50</FrameCount>
+<StreamSize>163</StreamSize>
+<IsStreamable>Yes</IsStreamable>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+<Encoded_Application>make-samples 1.0</Encoded_Application>
+<Encoded_Application_Name>make-samples</Encoded_Application_Name>
+<Encoded_Application_Version>1.0</Encoded_Application_Version>
+<Encoded_Library>make-samples</Encoded_Library>
+</track>
+<track type="Video">
+<StreamOrder>0</StreamOrder>
+<ID>1</ID>
+<UniqueID>1001</UniqueID>
+<Format>HEVC</Format>
+<Format_Profile>Main</Format_Profile>
+<Format_Level>4</Format_Level>
+<Format_Tier>Main</Format_Tier>
+<CodecID>V_MPEGH/ISO/HEVC</CodecID>
+<Duration>2.000</Duration>
+<BitRate>32045</BitRate>
+<Width>640</Width>
+<Height>360</Height>
+<Stored_Height>368</Stored_Height>
+<Sampled_Width>640</Sampled_Width>
+<Sampled_Height>360</Sampled_Height>
+<PixelAspectRatio>1.000</PixelAspectRatio>
+<DisplayAspectRatio>1.778</DisplayAspectRatio>
+<FrameRate_Mode>CFR</FrameRate_Mode>
+<FrameRate>25.000</FrameRate>
+<FrameRate_Num>25</FrameRate_Num>
+<FrameRate_Den>1</FrameRate_Den>
+<FrameCount>50</FrameCount>
+<ColorSpace>YUV</ColorSpace>
+<ChromaSubsampling>4:2:0</ChromaSubsampling>
+<BitDepth>8</BitDepth>
+<ScanType>Progressive</ScanType>
+<Delay>0.000</Delay>
+<Delay_Source>Container</Delay_Source>
+<StreamSize>8011</StreamSize>
+<Language>en</Language>
+<Default>Yes</Default>
+<Forced>No</Forced>
+<colour_description_present>Yes</colour_description_present>
+<colour_description_present_Source>Stream</colour_description_present_Source>
+<colour_range>Limited</colour_range>
+<colour_range_Source>Stream</colour_range_Source>
+<colour_primaries>BT.709</colour_primaries>
+<colour_primaries_Source>Stream</colour_primaries_Source>
+<transfer_characteristics>BT.709</transfer_characteristics>
+<transfer_characteristics_Source>Stream</transfer_characteristics_Source>
+<matrix_coefficients>BT.709</matrix_coefficients>
+<matrix_coefficients_Source>Stream</matrix_coefficients_Source>
+</track>
+</media>
+</MediaInfo>
+
+═══ JSON ═══
+files: 1
+{
+"creatingLibrary":{"name":"MediaInfoLib","version":"@VERSION","url":"https://mediaarea.net/MediaInfo"},
+"media":{"@ref":"hevc.mkv","track":[{"@type":"General","UniqueID":"5233100606242806050955395731361295",
+"VideoCount":"1",
+"FileExtension":"mkv",
+"Format":"Matroska",
+"Format_Version":"4",
+"FileSize":"8174",
+"Duration":"2.000",
+"OverallBitRate":"32696",
+"FrameRate":"25.000",
+"FrameCount":"50",
+"StreamSize":"163",
+"IsStreamable":"Yes",
+"File_Created_Date":"2026-01-02 03:04:05 UTC",
+"File_Created_Date_Local":"2026-01-02 03:04:05",
+"File_Modified_Date":"2026-01-02 03:04:05 UTC",
+"File_Modified_Date_Local":"2026-01-02 03:04:05",
+"Encoded_Application":"make-samples 1.0",
+"Encoded_Application_Name":"make-samples",
+"Encoded_Application_Version":"1.0",
+"Encoded_Library":"make-samples"},{"@type":"Video","StreamOrder":"0",
+"ID":"1",
+"UniqueID":"1001",
+"Format":"HEVC",
+"Format_Profile":"Main",
+"Format_Level":"4",
+"Format_Tier":"Main",
+"CodecID":"V_MPEGH/ISO/HEVC",
+"Duration":"2.000",
+"BitRate":"32045",
+"Width":"640",
+"Height":"360",
+"Stored_Height":"368",
+"Sampled_Width":"640",
+"Sampled_Height":"360",
+"PixelAspectRatio":"1.000",
+"DisplayAspectRatio":"1.778",
+"FrameRate_Mode":"CFR",
+"FrameRate":"25.000",
+"FrameRate_Num":"25",
+"FrameRate_Den":"1",
+"FrameCount":"50",
+"ColorSpace":"YUV",
+"ChromaSubsampling":"4:2:0",
+"BitDepth":"8",
+"ScanType":"Progressive",
+"Delay":"0.000",
+"Delay_Source":"Container",
+"StreamSize":"8011",
+"Language":"en",
+"Default":"Yes",
+"Forced":"No",
+"colour_description_present":"Yes",
+"colour_description_present_Source":"Stream",
+"colour_range":"Limited",
+"colour_range_Source":"Stream",
+"colour_primaries":"BT.709",
+"colour_primaries_Source":"Stream",
+"transfer_characteristics":"BT.709",
+"transfer_characteristics_Source":"Stream",
+"matrix_coefficients":"BT.709",
+"matrix_coefficients_Source":"Stream"}]}
+}
+
+═══ CSV ═══
+files: 1
+General
+Unique ID,5233100606242806050955395731361295 (0x102030405060708090A0B0C0D0E0F)
+Complete name,hevc.mkv
+Format,Matroska
+Format version,Version 4
+File size,7.98 KiB
+Duration,2 s 0 ms
+Overall bit rate,32.7 kb/s
+Frame rate,25.000 FPS
+Writing application,make-samples 1.0
+Writing library,make-samples
+
+Video
+ID,1
+Format,HEVC
+Format/Info,High Efficiency Video Coding
+Format profile,Main@L4@Main
+Codec ID,V_MPEGH/ISO/HEVC
+Duration,2 s 0 ms
+Bit rate,32.0 kb/s
+Width,640 pixels
+Height,360 pixels
+Display aspect ratio,16:9
+Frame rate mode,Constant
+Frame rate,25.000 FPS
+Color space,YUV
+Chroma subsampling,4:2:0
+Bit depth,8 bits
+Scan type,Progressive
+Bits/(Pixel*Frame),0.006
+Stream size,7.82 KiB (98%)
+Language,English
+Default,Yes
+Forced,No
+Color range,Limited
+Color primaries,BT.709
+Transfer characteristics,BT.709
+Matrix coefficients,BT.709
+
+═══ EBUCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<ebucore:ebuCoreMain xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ebucore="urn:ebu:metadata-schema:ebucore" xmlns:xalan="http://xml.apache.org/xalan" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:ebu:metadata-schema:ebucore https://www.ebu.ch/metadata/schemas/EBUCore/20171009/ebucore.xsd" version="1.8" writingLibraryName="MediaInfoLib" writingLibraryVersion="@VERSION" dateLastModified="@TIME" timeLastModified="@TIME">
+	<ebucore:coreMetadata>
+		<ebucore:format>
+			<ebucore:videoFormat videoFormatName="HEVC">
+				<ebucore:width unit="pixel">640</ebucore:width>
+				<ebucore:height unit="pixel">360</ebucore:height>
+				<ebucore:frameRate>25</ebucore:frameRate>
+				<ebucore:aspectRatio typeLabel="display">
+					<ebucore:factorNumerator>16</ebucore:factorNumerator>
+					<ebucore:factorDenominator>9</ebucore:factorDenominator>
+				</ebucore:aspectRatio>
+				<ebucore:videoEncoding typeLabel="Main@L4@Main" />
+				<ebucore:codec>
+					<ebucore:codecIdentifier>
+						<dc:identifier>V_MPEGH/ISO/HEVC</dc:identifier>
+					</ebucore:codecIdentifier>
+				</ebucore:codec>
+				<ebucore:bitRate>32045</ebucore:bitRate>
+				<ebucore:scanningFormat>progressive</ebucore:scanningFormat>
+				<ebucore:videoTrack trackId="1" />
+				<ebucore:technicalAttributeString typeLabel="ColorSpace">YUV</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="ChromaSubsampling">4:2:0</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="colour_primaries">BT.709</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="transfer_characteristics">BT.709</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="matrix_coefficients">BT.709</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="colour_range">Limited</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="Default">Yes</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="Forced">No</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeInteger typeLabel="BitDepth" unit="bit">8</ebucore:technicalAttributeInteger>
+				<ebucore:technicalAttributeInteger typeLabel="StreamSize" unit="byte">8011</ebucore:technicalAttributeInteger>
+			</ebucore:videoFormat>
+			<ebucore:containerFormat containerFormatName="Matroska" containerFormatVersionId="4" containerFormatId="5233100606242806050955395731361295">
+				<ebucore:containerEncoding formatLabel="Matroska" />
+				<ebucore:technicalAttributeString typeLabel="WritingApplication">make-samples 1.0</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="WritingLibrary">make-samples</ebucore:technicalAttributeString>
+			</ebucore:containerFormat>
+			<ebucore:duration>
+				<ebucore:normalPlayTime>PT2.000S</ebucore:normalPlayTime>
+			</ebucore:duration>
+			<ebucore:fileSize>8174</ebucore:fileSize>
+			<ebucore:fileName>hevc.mkv</ebucore:fileName>
+			<ebucore:locator>hevc.mkv</ebucore:locator>
+			<ebucore:technicalAttributeInteger typeLabel="OverallBitRate" unit="bps">32696</ebucore:technicalAttributeInteger>
+		</ebucore:format>
+	</ebucore:coreMetadata>
+</ebucore:ebuCoreMain>
+
+═══ EBUCore JSON ═══
+files: 1
+{
+	"ebucore:ebuCoreMain": {
+		"@version": "1.8",
+		"@writingLibraryName": "MediaInfoLib",
+		"@writingLibraryVersion": "@VERSION",
+		"@dateLastModified": "@TIME",
+		"@timeLastModified": "@TIME",
+		"ebucore:coreMetadata": [
+			{
+				"ebucore:format": [
+					{
+						"ebucore:videoFormat": [
+							{
+								"@videoFormatName": "HEVC",
+								"ebucore:width": [
+									{
+										"@unit": "pixel",
+										"#value": "640"
+									}
+								],
+								"ebucore:height": [
+									{
+										"@unit": "pixel",
+										"#value": "360"
+									}
+								],
+								"ebucore:frameRate": [
+									{
+										"#value": "25"
+									}
+								],
+								"ebucore:aspectRatio": [
+									{
+										"@typeLabel": "display",
+										"ebucore:factorNumerator": [
+											{
+												"#value": "16"
+											}
+										],
+										"ebucore:factorDenominator": [
+											{
+												"#value": "9"
+											}
+										]
+									}
+								],
+								"ebucore:videoEncoding": [
+									{
+										"@typeLabel": "Main@L4@Main"
+									}
+								],
+								"ebucore:codec": [
+									{
+										"ebucore:codecIdentifier": [
+											{
+												"dc:identifier": [
+													{
+														"#value": "V_MPEGH/ISO/HEVC"
+													}
+												]
+											}
+										]
+									}
+								],
+								"ebucore:bitRate": [
+									{
+										"#value": "32045"
+									}
+								],
+								"ebucore:scanningFormat": [
+									{
+										"#value": "progressive"
+									}
+								],
+								"ebucore:videoTrack": [
+									{
+										"@trackId": "1"
+									}
+								],
+								"ebucore:technicalAttributeString": [
+									{
+										"@typeLabel": "ColorSpace",
+										"#value": "YUV"
+									},
+									{
+										"@typeLabel": "ChromaSubsampling",
+										"#value": "4:2:0"
+									},
+									{
+										"@typeLabel": "colour_primaries",
+										"#value": "BT.709"
+									},
+									{
+										"@typeLabel": "transfer_characteristics",
+										"#value": "BT.709"
+									},
+									{
+										"@typeLabel": "matrix_coefficients",
+										"#value": "BT.709"
+									},
+									{
+										"@typeLabel": "colour_range",
+										"#value": "Limited"
+									},
+									{
+										"@typeLabel": "Default",
+										"#value": "Yes"
+									},
+									{
+										"@typeLabel": "Forced",
+										"#value": "No"
+									}
+								],
+								"ebucore:technicalAttributeInteger": [
+									{
+										"@typeLabel": "BitDepth",
+										"@unit": "bit",
+										"#value": "8"
+									},
+									{
+										"@typeLabel": "StreamSize",
+										"@unit": "byte",
+										"#value": "8011"
+									}
+								]
+							}
+						],
+						"ebucore:containerFormat": [
+							{
+								"@containerFormatName": "Matroska",
+								"@containerFormatVersionId": "4",
+								"@containerFormatId": "5233100606242806050955395731361295",
+								"ebucore:containerEncoding": [
+									{
+										"@formatLabel": "Matroska"
+									}
+								],
+								"ebucore:technicalAttributeString": [
+									{
+										"@typeLabel": "WritingApplication",
+										"#value": "make-samples 1.0"
+									},
+									{
+										"@typeLabel": "WritingLibrary",
+										"#value": "make-samples"
+									}
+								]
+							}
+						],
+						"ebucore:duration": [
+							{
+								"ebucore:normalPlayTime": [
+									{
+										"#value": "PT2.000S"
+									}
+								]
+							}
+						],
+						"ebucore:fileSize": [
+							{
+								"#value": "8174"
+							}
+						],
+						"ebucore:fileName": [
+							{
+								"#value": "hevc.mkv"
+							}
+						],
+						"ebucore:locator": [
+							{
+								"#value": "hevc.mkv"
+							}
+						],
+						"ebucore:technicalAttributeInteger": [
+							{
+								"@typeLabel": "OverallBitRate",
+								"@unit": "bps",
+								"#value": "32696"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}
+
+═══ FIMS ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated by MediaInfoLib - v@VERSION -->
+<!-- Based on EBUCore -->
+<!-- Preliminary version (not for production) -->
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<bms:bmContent xmlns:desc="http://description.fims.tv" xmlns:tim="http://baseTime.fims.tv"
+    xmlns:bms="http://base.fims.tv" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://base.fims.tv https://mediaarea.net/temp/baseMediaService-V1_3_0.xsd">
+	<bms:resourceID/>
+	<bms:bmContentFormats>
+		<bms:bmContentFormat>
+			<bms:resourceID/>
+			<bms:resourceCreationDate>Z</bms:resourceCreationDate>
+			<bms:bmEssenceLocators>
+				<bms:bmEssenceLocator xsi:type="bms:EssencePlaceholderLocatorType">
+					<bms:resourceID/>
+					<bms:locatorInfo>hevc.mkv</bms:locatorInfo>
+				</bms:bmEssenceLocator>
+			</bms:bmEssenceLocators>
+			<bms:formatCollection>
+				<bms:videoFormat>
+					<bms:resourceID/>
+					<bms:technicalAttribute formatLabel="string" typeLabel="ColorSpace">YUV</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="ChromaSubsampling">4:2:0</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="colour_primaries">BT.709</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="transfer_characteristics">BT.709</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="matrix_coefficients">BT.709</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="colour_range">Limited</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="integer" typeLabel="StreamSize" unit="byte">8011</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="integer" typeLabel="BitDepth" unit="bit">8</bms:technicalAttribute>
+					<bms:displayWidth unit="pixel">640</bms:displayWidth>
+					<bms:displayHeight unit="pixel">360</bms:displayHeight>
+					<bms:frameRate numerator="25000" denominator="1000">25</bms:frameRate>
+					<bms:aspectRatio numerator="16" denominator="9">2</bms:aspectRatio>
+					<bms:videoEncoding typeLabel="Main@L4@Main">
+						<bms:family>HEVC</bms:family>
+						<!-- <bms:identifier>V_MPEGH/ISO/HEVC</dc:identifier> -->
+					</bms:videoEncoding>
+					<bms:videoTrack/> <!-- trackId="1" -->
+					<bms:bitRate>32045</bms:bitRate>
+					<bms:scanningFormat>progressive</bms:scanningFormat>
+				</bms:videoFormat>
+				<bms:containerFormat>
+					<bms:resourceID/>
+					<bms:technicalAttribute formatLabel="string" typeLabel="WritingApplication">make-samples 1.0</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="WritingLibrary">make-samples</bms:technicalAttribute>
+					<bms:containerFormat formatLabel="Matroska"/>
+				</bms:containerFormat>
+			</bms:formatCollection>
+			<bms:duration>
+				<tim:normalPlayTime>PT2.000S</tim:normalPlayTime>
+			</bms:duration>
+			<bms:packageSize>8174</bms:packageSize>
+		</bms:bmContentFormat>
+	</bms:bmContentFormats>
+	<bms:descriptions>
+		<bms:description>
+			<bms:resourceID/>
+			<desc:bmContentDescription>
+			</desc:bmContentDescription>
+		</bms:description>
+	</bms:descriptions>
+</bms:bmContent>
+
+═══ MPEG-7 ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mpeg7:Mpeg7 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mpeg:mpeg7:schema:2004" xmlns:mpeg7="urn:mpeg:mpeg7:schema:2004" xsi:schemaLocation="urn:mpeg:mpeg7:schema:2004 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-7_schema_files/mpeg7-v2.xsd">
+	<mpeg7:DescriptionMetadata>
+		<mpeg7:PrivateIdentifier>hevc.mkv</mpeg7:PrivateIdentifier>
+		<mpeg7:CreationTime>@TIME</mpeg7:CreationTime>
+		<mpeg7:Instrument>
+			<mpeg7:Tool>
+				<mpeg7:Name>MediaInfoLib - v@VERSION</mpeg7:Name>
+			</mpeg7:Tool>
+		</mpeg7:Instrument>
+	</mpeg7:DescriptionMetadata>
+	<mpeg7:Description xsi:type="ContentEntityType">
+		<mpeg7:MultimediaContent xsi:type="VideoType">
+			<mpeg7:Video>
+				<mpeg7:MediaInformation>
+					<mpeg7:MediaProfile>
+						<mpeg7:MediaFormat>
+							<mpeg7:Content href="urn:mpeg:mpeg7:cs:ContentCS:2001:4.2">
+								<mpeg7:Name xml:lang="en">Video</mpeg7:Name>
+							</mpeg7:Content>
+							<mpeg7:FileFormat href="urn:x-mpeg7-mediainfo:cs:FileFormatCS:2009:unknown">
+								<mpeg7:Name xml:lang="en">Matroska</mpeg7:Name>
+							</mpeg7:FileFormat>
+							<mpeg7:FileSize>8174</mpeg7:FileSize>
+							<mpeg7:BitRate>32696</mpeg7:BitRate>
+							<mpeg7:VisualCoding>
+								<!-- StreamID: 1 -->
+								<mpeg7:Format href="urn:x-mpeg7-mediainfo:cs:VisualCodingFormatCS:2009:51" colorDomain="color">
+									<mpeg7:Name xml:lang="en">HEVC</mpeg7:Name>
+								</mpeg7:Format>
+								<mpeg7:Pixel aspectRatio="1.000" bitsPer="8" />
+								<mpeg7:Frame aspectRatio="1.778" height="360" width="640" rate="25.000" structure="progressive" />
+								<mpeg7:ColorSampling> <!-- YUV 4:2:0 Interlaced -->
+									<mpeg7:Lattice height="720" width="486" />
+									<mpeg7:Field temporalOrder="0" positionalOrder="0">
+										<mpeg7:Component>
+											<mpeg7:Name>Luminance</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="0.0" />
+											<mpeg7:Period horizontal="1.0" vertical="2.0" />
+										</mpeg7:Component>
+										<mpeg7:Component>
+											<mpeg7:Name>ChrominanceBlueDifference</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="0.5" />
+											<mpeg7:Period horizontal="2.0" vertical="4.0" />
+										</mpeg7:Component>
+										<mpeg7:Component>
+											<mpeg7:Name>ChrominanceRedDifference</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="0.5" />
+											<mpeg7:Period horizontal="2.0" vertical="4.0" />
+										</mpeg7:Component>
+									</mpeg7:Field>
+									<mpeg7:Field temporalOrder="1" positionalOrder="1">
+										<mpeg7:Component>
+											<mpeg7:Name>Luminance</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="1.0" />
+											<mpeg7:Period horizontal="1.0" vertical="2.0" />
+										</mpeg7:Component>
+										<mpeg7:Component>
+											<mpeg7:Name>ChrominanceBlueDifference</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="2.5" />
+											<mpeg7:Period horizontal="2.0" vertical="4.0" />
+										</mpeg7:Component>
+										<mpeg7:Component>
+											<mpeg7:Name>ChrominanceRedDifference</mpeg7:Name>
+											<mpeg7:Offset horizontal="0.0" vertical="2.5" />
+											<mpeg7:Period horizontal="4.0" vertical="2.0" />
+										</mpeg7:Component>
+									</mpeg7:Field>
+								</mpeg7:ColorSampling>
+							</mpeg7:VisualCoding>
+						</mpeg7:MediaFormat>
+					</mpeg7:MediaProfile>
+				</mpeg7:MediaInformation>
+				<mpeg7:CreationInformation>
+					<mpeg7:Creation>
+						<mpeg7:Title>hevc.mkv</mpeg7:Title>
+						<mpeg7:CreationTool>
+							<mpeg7:Tool>
+								<!-- Writing application -->
+								<mpeg7:Name>make-samples 1.0</mpeg7:Name>
+							</mpeg7:Tool>
+						</mpeg7:CreationTool>
+					</mpeg7:Creation>
+					<mpeg7:Classification>
+						<!-- visual 1 language: en -->
+					</mpeg7:Classification>
+				</mpeg7:CreationInformation>
+				<mpeg7:MediaTime>
+					<mpeg7:MediaTimePoint>T00:00:00:0F1000</mpeg7:MediaTimePoint>
+					<mpeg7:MediaDuration>PT0H0M2S0N25F</mpeg7:MediaDuration>
+				</mpeg7:MediaTime>
+			</mpeg7:Video>
+		</mpeg7:MultimediaContent>
+	</mpeg7:Description>
+</mpeg7:Mpeg7>
+
+═══ PBCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<pbcoreInstantiationDocument xsi:schemaLocation="http://www.pbcore.org/PBCore/PBCoreNamespace.html https://raw.githubusercontent.com/WGBH/PBCore_2.1/master/pbcore-2.1.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.pbcore.org/PBCore/PBCoreNamespace.html">
+	<instantiationIdentifier source="File Name">hevc.mkv</instantiationIdentifier>
+	<instantiationIdentifier source="SegmentUID">5233100606242806050955395731361295</instantiationIdentifier>
+	<instantiationDate dateType="file modification">2026-01-02T03:04:05Z</instantiationDate>
+	<instantiationDigital>video/x-matroska</instantiationDigital>
+	<instantiationStandard annotation="Version 4">Matroska</instantiationStandard>
+	<instantiationLocation>hevc.mkv</instantiationLocation>
+	<instantiationMediaType>Moving Image</instantiationMediaType>
+	<instantiationFileSize unitsOfMeasure="byte">8174</instantiationFileSize>
+	<instantiationDuration>00:00:02:00</instantiationDuration>
+	<instantiationDataRate unitsOfMeasure="bit/second">32696</instantiationDataRate>
+	<instantiationTracks>1</instantiationTracks>
+	<instantiationEssenceTrack>
+		<essenceTrackType>Video</essenceTrackType>
+		<essenceTrackIdentifier source="ID" annotation="default:Yes forced:No">1</essenceTrackIdentifier>
+		<essenceTrackIdentifier source="UniqueID">1001</essenceTrackIdentifier>
+		<essenceTrackIdentifier source="StreamKindID (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackIdentifier source="StreamOrder (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackEncoding source="codecid" ref="V_MPEGH/ISO/HEVC" annotation="profile:Main@L4@Main">HEVC</essenceTrackEncoding>
+		<essenceTrackDataRate unitsOfMeasure="bit/second">32045</essenceTrackDataRate>
+		<essenceTrackFrameRate annotation="rational_frame_rate:25/1 interlacement:Progressive">25.000</essenceTrackFrameRate>
+		<essenceTrackBitDepth>8</essenceTrackBitDepth>
+		<essenceTrackFrameSize>640x360</essenceTrackFrameSize>
+		<essenceTrackAspectRatio>1.778</essenceTrackAspectRatio>
+		<essenceTrackTimeStart source="Container">00:00:00:00</essenceTrackTimeStart>
+		<essenceTrackDuration>00:00:02:00</essenceTrackDuration>
+		<essenceTrackLanguage>eng</essenceTrackLanguage>
+		<essenceTrackAnnotation annotationType="Stored_Height">368</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="FrameCount">50</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="ColorSpace">YUV</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="ChromaSubsampling">4:2:0</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="StreamSize">8011</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_description_present">Yes</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_description_present_Source">Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_range">Limited</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_range_Source">Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_primaries">BT.709</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="colour_primaries_Source">Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="transfer_characteristics">BT.709</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="transfer_characteristics_Source">Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="matrix_coefficients">BT.709</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="matrix_coefficients_Source">Stream</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="FrameCount_Source">General_Duration</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Duration_Source">General_Duration</essenceTrackAnnotation>
+	</instantiationEssenceTrack>
+	<instantiationAnnotation annotationType="FrameCount">50</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date">2026-01-02 03:04:05 UTC</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date_Local">2026-01-02 03:04:05</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Encoded_Application">make-samples 1.0</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Encoded_Application_Name">make-samples</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Encoded_Application_Version">1.0</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Encoded_Library">make-samples</instantiationAnnotation>
+</pbcoreInstantiationDocument>
+
+═══ NISO ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mix:mix xmlns:mix="http://www.loc.gov/mix/v20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/mix/v20 http://www.loc.gov/standards/mix/mix20/mix20.xsd" />
+
+═══ revtmd ═══
+files: 1
+reVTMD is disabled due to its non-free licensing.
+
+═══ Graph ═══
+files: 1
+graph {
+    color="#1565c0"
+    fontcolor="#1565c0"
+    labelloc=t
+    label=<<b>hevc.mkv</b>>
+    message [shape=plaintext, fontcolor="#1565c0", label=<<b>Graphs are currently available for AC-4, MPEG-H, Dolby ED2, IAB and ADM formats.</b>>]
+}
+

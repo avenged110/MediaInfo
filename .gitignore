@@ -1,0 +1,10 @@
+MediaInfo.xcodeproj/xcuserdata/
+MediaInfo.xcodeproj/project.xcworkspace/xcuserdata/
+/build/
+.DS_Store
+DerivedData/
+*.dmg
+
+# Made by Tests/run-tests and Core/update-core
+/Tests/.cache/
+/Core/.previous/

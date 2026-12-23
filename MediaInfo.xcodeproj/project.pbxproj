@@ -1,0 +1,670 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 90;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CED70B0930D8F6F5008A8FED /* libMediaInfoCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = CED70B0230D8F6F5008A8FED /* libMediaInfoCore.a */; };
+		CED70C0130D8F6F5008A8FED /* MediaInfoReader.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = CED70C0230D8F6F5008A8FED /* MediaInfoReader.xpc */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CED70B0B30D8F6F5008A8FED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CED70A1930D8F6F5008A8FED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CED70B0130D8F6F5008A8FED;
+			remoteInfo = MediaInfoCore;
+		};
+		CED70C0330D8F6F5008A8FED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CED70A1930D8F6F5008A8FED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CED70C0430D8F6F5008A8FED;
+			remoteInfo = MediaInfoReader;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CED70C0530D8F6F5008A8FED /* Embed XPC Services */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/XPCServices";
+			dstSubfolder = Product;
+			files = (
+				CED70C0130D8F6F5008A8FED /* MediaInfoReader.xpc in Embed XPC Services */,
+			);
+			name = "Embed XPC Services";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		CED70A2130D8F6F5008A8FED /* MediaInfo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MediaInfo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CED70B0230D8F6F5008A8FED /* libMediaInfoCore.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libMediaInfoCore.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		CED70B0530D8F6F5008A8FED /* Core.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Core.xcconfig; sourceTree = "<group>"; };
+		CED70B0F30D8F6F5008A8FED /* MediaInfo-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "MediaInfo-Info.plist"; sourceTree = "<group>"; };
+		CED70C0230D8F6F5008A8FED /* MediaInfoReader.xpc */ = {isa = PBXFileReference; explicitFileType = "wrapper.xpc-service"; includeInIndex = 0; path = MediaInfoReader.xpc; sourceTree = BUILT_PRODUCTS_DIR; };
+		CED70C0630D8F6F5008A8FED /* MediaInfoReader-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "MediaInfoReader-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CED70A2330D8F6F5008A8FED /* MediaInfo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MediaInfo;
+			sourceTree = "<group>";
+		};
+		CED70B0330D8F6F5008A8FED /* Source */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Source;
+			sourceTree = "<group>";
+		};
+		CED70B0430D8F6F5008A8FED /* Resources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		CED70C0730D8F6F5008A8FED /* Reader */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Reader;
+			sourceTree = "<group>";
+		};
+		CED70C0830D8F6F5008A8FED /* ReaderShared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ReaderShared;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CED70A1E30D8F6F5008A8FED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		CED70B0830D8F6F5008A8FED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		CED70C0930D8F6F5008A8FED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				CED70B0930D8F6F5008A8FED /* libMediaInfoCore.a in Frameworks */,
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CED70A1830D8F6F5008A8FED = {
+			isa = PBXGroup;
+			children = (
+				CED70A2330D8F6F5008A8FED /* MediaInfo */,
+				CED70B0F30D8F6F5008A8FED /* MediaInfo-Info.plist */,
+				CED70C0730D8F6F5008A8FED /* Reader */,
+				CED70C0630D8F6F5008A8FED /* MediaInfoReader-Info.plist */,
+				CED70C0830D8F6F5008A8FED /* ReaderShared */,
+				CED70B0630D8F6F5008A8FED /* Core */,
+				CED70A2230D8F6F5008A8FED /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CED70A2230D8F6F5008A8FED /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CED70A2130D8F6F5008A8FED /* MediaInfo.app */,
+				CED70C0230D8F6F5008A8FED /* MediaInfoReader.xpc */,
+				CED70B0230D8F6F5008A8FED /* libMediaInfoCore.a */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CED70B0630D8F6F5008A8FED /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				CED70B0530D8F6F5008A8FED /* Core.xcconfig */,
+				CED70B0330D8F6F5008A8FED /* Source */,
+				CED70B0430D8F6F5008A8FED /* Resources */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CED70A2030D8F6F5008A8FED /* MediaInfo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CED70A2C30D8F6F6008A8FED /* Build configuration list for PBXNativeTarget "MediaInfo" */;
+			buildPhases = (
+				CED70A1D30D8F6F5008A8FED /* Sources */,
+				CED70A1E30D8F6F5008A8FED /* Frameworks */,
+				CED70A1F30D8F6F5008A8FED /* Resources */,
+				CED70C0530D8F6F5008A8FED /* Embed XPC Services */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CED70C1030D8F6F5008A8FED /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CED70A2330D8F6F5008A8FED /* MediaInfo */,
+				CED70C0830D8F6F5008A8FED /* ReaderShared */,
+			);
+			name = MediaInfo;
+			productName = MediaInfo;
+			productReference = CED70A2130D8F6F5008A8FED /* MediaInfo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CED70B0130D8F6F5008A8FED /* MediaInfoCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CED70B0C30D8F6F5008A8FED /* Build configuration list for PBXNativeTarget "MediaInfoCore" */;
+			buildPhases = (
+				CED70B0730D8F6F5008A8FED /* Sources */,
+				CED70B0830D8F6F5008A8FED /* Frameworks */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				CED70B0330D8F6F5008A8FED /* Source */,
+			);
+			name = MediaInfoCore;
+			productName = MediaInfoCore;
+			productReference = CED70B0230D8F6F5008A8FED /* libMediaInfoCore.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		CED70C0430D8F6F5008A8FED /* MediaInfoReader */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CED70C1130D8F6F5008A8FED /* Build configuration list for PBXNativeTarget "MediaInfoReader" */;
+			buildPhases = (
+				CED70C1230D8F6F5008A8FED /* Sources */,
+				CED70C0930D8F6F5008A8FED /* Frameworks */,
+				CED70C1330D8F6F5008A8FED /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CED70B0A30D8F6F5008A8FED /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CED70B0430D8F6F5008A8FED /* Resources */,
+				CED70C0730D8F6F5008A8FED /* Reader */,
+				CED70C0830D8F6F5008A8FED /* ReaderShared */,
+			);
+			name = MediaInfoReader;
+			productName = MediaInfoReader;
+			productReference = CED70C0230D8F6F5008A8FED /* MediaInfoReader.xpc */;
+			productType = "com.apple.product-type.xpc-service";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CED70A1930D8F6F5008A8FED /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					CED70A2030D8F6F5008A8FED = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = CED70A1C30D8F6F5008A8FED /* Build configuration list for PBXProject "MediaInfo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CED70A1830D8F6F5008A8FED;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 90;
+			productRefGroup = CED70A2230D8F6F5008A8FED /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CED70A2030D8F6F5008A8FED /* MediaInfo */,
+				CED70C0430D8F6F5008A8FED /* MediaInfoReader */,
+				CED70B0130D8F6F5008A8FED /* MediaInfoCore */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CED70A1F30D8F6F5008A8FED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		CED70C1330D8F6F5008A8FED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CED70A1D30D8F6F5008A8FED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		CED70B0730D8F6F5008A8FED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		CED70C1230D8F6F5008A8FED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CED70B0A30D8F6F5008A8FED /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CED70B0130D8F6F5008A8FED /* MediaInfoCore */;
+			targetProxy = CED70B0B30D8F6F5008A8FED /* PBXContainerItemProxy */;
+		};
+		CED70C1030D8F6F5008A8FED /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CED70C0430D8F6F5008A8FED /* MediaInfoReader */;
+			targetProxy = CED70C0330D8F6F5008A8FED /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CED70A2A30D8F6F6008A8FED /* Debug configuration for PBXProject "MediaInfo" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
+				MEDIAINFO_ID = app.MediaInfo;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CED70A2B30D8F6F6008A8FED /* Release configuration for PBXProject "MediaInfo" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
+				MEDIAINFO_ID = app.MediaInfo;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		CED70A2D30D8F6F6008A8FED /* Debug configuration for PBXNativeTarget "MediaInfo" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				AUTOMATION_APPLE_EVENTS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 31;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "MediaInfo-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = MediaInfo;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 avenged110. Licensed under GPL-3.0-only.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MEDIAINFO_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = NO;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = NO;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_MEMORY_SAFETY = YES;
+				SWIFT_UPCOMING_FEATURE_EXISTENTIAL_ANY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		CED70A2E30D8F6F6008A8FED /* Release configuration for PBXNativeTarget "MediaInfo" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				AUTOMATION_APPLE_EVENTS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 31;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "MediaInfo-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = MediaInfo;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 avenged110. Licensed under GPL-3.0-only.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MEDIAINFO_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = NO;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = NO;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_MEMORY_SAFETY = YES;
+				SWIFT_UPCOMING_FEATURE_EXISTENTIAL_ANY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		CED70B0D30D8F6F5008A8FED /* Debug configuration for PBXNativeTarget "MediaInfoCore" */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CED70B0530D8F6F5008A8FED /* Core.xcconfig */;
+			buildSettings = {
+				ARCHS = arm64;
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		CED70B0E30D8F6F5008A8FED /* Release configuration for PBXNativeTarget "MediaInfoCore" */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CED70B0530D8F6F5008A8FED /* Core.xcconfig */;
+			buildSettings = {
+				ARCHS = arm64;
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		CED70C1430D8F6F5008A8FED /* Debug configuration for PBXNativeTarget "MediaInfoReader" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				AUTOMATION_APPLE_EVENTS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 31;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
+				ENABLE_USER_SELECTED_FILES = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "MediaInfoReader-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "MediaInfo Reader";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 avenged110. Licensed under GPL-3.0-only.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = (
+					"-lz",
+					"-lcompression",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MEDIAINFO_ID).reader";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = NO;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = NO;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "Reader/Reader-Bridging-Header.h";
+				SWIFT_STRICT_MEMORY_SAFETY = YES;
+				SWIFT_UPCOMING_FEATURE_EXISTENTIAL_ANY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		CED70C1530D8F6F5008A8FED /* Release configuration for PBXNativeTarget "MediaInfoReader" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				AUTOMATION_APPLE_EVENTS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 31;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
+				ENABLE_USER_SELECTED_FILES = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "MediaInfoReader-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "MediaInfo Reader";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 avenged110. Licensed under GPL-3.0-only.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = (
+					"-lz",
+					"-lcompression",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MEDIAINFO_ID).reader";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = NO;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = NO;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "Reader/Reader-Bridging-Header.h";
+				SWIFT_STRICT_MEMORY_SAFETY = YES;
+				SWIFT_UPCOMING_FEATURE_EXISTENTIAL_ANY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CED70A1C30D8F6F5008A8FED /* Build configuration list for PBXProject "MediaInfo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CED70A2A30D8F6F6008A8FED /* Debug configuration for PBXProject "MediaInfo" */,
+				CED70A2B30D8F6F6008A8FED /* Release configuration for PBXProject "MediaInfo" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		CED70A2C30D8F6F6008A8FED /* Build configuration list for PBXNativeTarget "MediaInfo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CED70A2D30D8F6F6008A8FED /* Debug configuration for PBXNativeTarget "MediaInfo" */,
+				CED70A2E30D8F6F6008A8FED /* Release configuration for PBXNativeTarget "MediaInfo" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		CED70B0C30D8F6F5008A8FED /* Build configuration list for PBXNativeTarget "MediaInfoCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CED70B0D30D8F6F5008A8FED /* Debug configuration for PBXNativeTarget "MediaInfoCore" */,
+				CED70B0E30D8F6F5008A8FED /* Release configuration for PBXNativeTarget "MediaInfoCore" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		CED70C1130D8F6F5008A8FED /* Build configuration list for PBXNativeTarget "MediaInfoReader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CED70C1430D8F6F5008A8FED /* Debug configuration for PBXNativeTarget "MediaInfoReader" */,
+				CED70C1530D8F6F5008A8FED /* Release configuration for PBXNativeTarget "MediaInfoReader" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CED70A1930D8F6F5008A8FED /* Project object */;
+}

@@ -1,0 +1,48 @@
+// MARK: - Core.xcconfig
+// Copyright © 2026 avenged110.
+// SPDX-License-Identifier: GPL-3.0-only
+//
+// How the MediaInfo core is compiled. Xcode (MediaInfoCore target), Core/update-core and the test
+// harness all read this one file, so they can never build the core differently.
+//
+// Keep every setting on one line: update-core and the harness read "NAME = value" pairs.
+
+// Same configuration as MediaArea's official macOS library, except for the first point:
+//  - No libcurl. The official library loads it at run time to open web addresses; this app has no network access.
+//  - Brotli, for compressed boxes in JPEG XL files, is decoded by macOS instead of Google's library: Core/Adapters.
+//  - Graphviz is looked up at run time, and only by the "Graph (SVG)" output.
+//  - No libmms (never existed on macOS) and no Java interface.
+CORE_DEFINES = UNICODE _UNICODE SIZE_T_IS_LONG HAVE_GMTIME_R HAVE_LOCALTIME_R MEDIAINFO_LIBCURL_NO MEDIAINFO_GRAPHVIZ_DLL_RUNTIME MEDIAINFO_LIBMMS_NO MEDIAINFO_JNI_NO MEDIAINFO_BROTLI_YES FMT_UNICODE=0
+
+// CORE_INCLUDES and HEADER_SEARCH_PATHS, taken from upstream on every import.
+#include "Includes.xcconfig"
+HEADER_SEARCH_PATHS = $(inherited) "$(SRCROOT)/Core/Adapters"
+
+CORE_CXX_STANDARD = c++20
+CORE_C_STANDARD = gnu11
+
+// Protections against damaged or hostile files. In the order of the flags:
+//  - The C++ library checks the bounds of its containers, and stops the reader if they are exceeded.
+//  - Variables without a value start as zero, not as what was in memory before.
+//  - Memory is allocated by type, so that freed memory is harder to misuse.
+CORE_PROTECTIONS = -D_LIBCPP_HARDENING_MODE=_LIBCPP_HARDENING_MODE_FAST -ftrivial-auto-var-init=zero -ftyped-memory-operations -ftyped-cxx-new-delete
+
+// ---- What Xcode uses ----
+GCC_PREPROCESSOR_DEFINITIONS = $(inherited) $(CORE_DEFINES)
+CLANG_CXX_LANGUAGE_STANDARD = $(CORE_CXX_STANDARD)
+GCC_C_LANGUAGE_STANDARD = $(CORE_C_STANDARD)
+CLANG_CXX_LIBRARY = libc++
+OTHER_CFLAGS = $(inherited) $(CORE_PROTECTIONS)
+OTHER_CPLUSPLUSFLAGS = $(OTHER_CFLAGS)
+USE_HEADERMAP = NO
+ALWAYS_SEARCH_USER_PATHS = NO
+
+// The core is upstream's code, compiled as they wrote it: its warnings are theirs to fix.
+GCC_WARN_INHIBIT_ALL_WARNINGS = YES
+CLANG_ENABLE_OBJC_ARC = NO
+CLANG_ENABLE_MODULES = NO
+
+// Always optimized, even in Debug builds of the app: an unoptimized core is many times slower, and
+// the app would then be tested against a different binary than the one that ships.
+GCC_OPTIMIZATION_LEVEL = 2
+ENABLE_NS_ASSERTIONS = NO

@@ -1,0 +1,132 @@
+files: 1
+0.0.0.0	Count		N NI	Count				360
+0.0.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.0.0.3	StreamKind		N NT	Kind of stream				General
+0.0.0.4	StreamKind/String		N NT	Kind of stream				General
+0.0.0.5	StreamKindID		N NI	Stream identifier				0
+0.0.0.21	TextCount		N NIY	Count of text streams				1
+0.0.0.34	Text_Format_List		N NT	Text formats				EIA-608
+0.0.0.35	Text_Format_WithHint_List		N NT	Text formats (with hints)				EIA-608
+0.0.0.36	Text_Codec_List		N NT	Text codecs		Deprecated		EIA-608
+0.0.0.50	CompleteName		Y YT	Complete name				captions.scc
+0.0.0.52	FileNameExtension		N NT	File name extension				captions.scc
+0.0.0.53	FileName		N NT	File name				captions
+0.0.0.54	FileExtension		N NTY	File extension				scc
+0.0.0.60	Format		N YTY	Format				SCC
+0.0.0.61	Format/String		Y NT	Format				SCC
+0.0.0.64	Format/Extensions		N NT	Format/Extensions usually used				scc sc2
+0.0.0.65	Format_Commercial		N NT	Commercial name				SCC
+0.0.0.91	FileSize	 byte	N YTY	File size	 byte			121
+0.0.0.92	FileSize/String		Y NT	File size				121 Bytes
+0.0.0.93	FileSize/String1		N NT	File size				121 Bytes
+0.0.0.94	FileSize/String2		N NT	File size				121 Bytes
+0.0.0.95	FileSize/String3		N NT	File size				121 Bytes
+0.0.0.96	FileSize/String4		N NT	File size				121.0 Bytes
+0.0.0.97	Duration	 ms	N YFY	Duration	 ms			2069
+0.0.0.98	Duration/String		Y NT	Duration				2 s 69 ms
+0.0.0.99	Duration/String1		N NT	Duration				2 s 69 ms
+0.0.0.100	Duration/String2		N NT	Duration				2 s 69 ms
+0.0.0.101	Duration/String3		N NT	Duration				00:00:02.069
+0.0.0.103	Duration/String5		N NT	Duration				00:00:02.069
+0.0.0.118	OverallBitRate_Mode		N YTY	Overall bit rate mode				CBR
+0.0.0.119	OverallBitRate_Mode/String		Y NT	Overall bit rate mode				Constant
+0.0.0.120	OverallBitRate	 bps	N YFY	Overall bit rate	 b/s			468
+0.0.0.121	OverallBitRate/String		Y NT	Overall bit rate				468 b/s
+0.0.0.144	StreamSize	 byte	N YIY	Stream size	 byte			121
+0.0.0.145	StreamSize/String		N NT	Stream size				121 Bytes (100%)
+0.0.0.146	StreamSize/String1		N NT	Stream size				121 Bytes
+0.0.0.147	StreamSize/String2		N NT	Stream size				121 Bytes
+0.0.0.148	StreamSize/String3		N NT	Stream size				121 Bytes
+0.0.0.149	StreamSize/String4		N NT	Stream size				121.0 Bytes
+0.0.0.150	StreamSize/String5		N NT	Stream size				121 Bytes (100%)
+0.0.0.151	StreamSize_Proportion		N NT	Proportion of this stream				1.00000
+0.0.0.280	File_Created_Date		N YTY	File creation date				2026-01-02 03:04:05 UTC
+0.0.0.281	File_Created_Date_Local		N YTY	File creation date (local)				2026-01-02 03:04:05
+0.0.0.282	File_Modified_Date		N NTY	File last modification date				2026-01-02 03:04:05 UTC
+0.0.0.283	File_Modified_Date_Local		N NTY	File last modification date (local)				2026-01-02 03:04:05
+0.3.0.0	Count		N NI	Count				306
+0.3.0.2	StreamCount		N NI	Count of stream of this kind				1
+0.3.0.3	StreamKind		N NT	Kind of stream				Text
+0.3.0.4	StreamKind/String		N NT	Kind of stream				Text
+0.3.0.5	StreamKindID		N NI	Stream identifier				0
+0.3.0.10	ID		N YTY	ID				CC1
+0.3.0.11	ID/String		Y NT	ID				CC1
+0.3.0.18	Format		N YTY	Format				EIA-608
+0.3.0.19	Format/String		Y NT	Format				EIA-608
+0.3.0.22	Format_Commercial		N NT	Commercial name				EIA-608
+0.3.0.44	Duration	 ms	N YFY	Duration	 ms			2069
+0.3.0.45	Duration/String		Y NT	Duration				2 s 69 ms
+0.3.0.46	Duration/String1		N NT	Duration				2 s 69 ms
+0.3.0.47	Duration/String2		N NT	Duration				2 s 69 ms
+0.3.0.48	Duration/String3		N NT	Duration				00:00:02.069
+0.3.0.49	Duration/String4		N NT	Duration				00:00:02:02
+0.3.0.50	Duration/String5		N NT	Duration				00:00:02.069 (00:00:02:02)
+0.3.0.51	Duration_Start2End	 ms	N YFY	Duration of the visible content	 ms			1634.967
+0.3.0.52	Duration_Start2End/String		Y NT	Duration of the visible content				1 s 635 ms
+0.3.0.53	Duration_Start2End/String1		N NT	Duration of the visible content				1 s 635 ms
+0.3.0.54	Duration_Start2End/String2		N NT	Duration of the visible content				1 s 635 ms
+0.3.0.55	Duration_Start2End/String3		N NT	Duration of the visible content				00:00:01.635
+0.3.0.56	Duration_Start2End/String4		N NT	Duration of the visible content				00:00:01:19
+0.3.0.57	Duration_Start2End/String5		N NT	Duration of the visible content				00:00:01.635 (00:00:01:19)
+0.3.0.58	Duration_Start_Command	 ms	N YFY	Start time (commands)	 ms			1001.000
+0.3.0.59	Duration_Start_Command/String		N NT	Start time (commands)				1 s 1 ms
+0.3.0.60	Duration_Start_Command/String1		N NT	Start time (commands)				1 s 1 ms
+0.3.0.61	Duration_Start_Command/String2		N NT	Start time (commands)				1 s 1 ms
+0.3.0.62	Duration_Start_Command/String3		N NT	Start time (commands)				00:00:01.001
+0.3.0.63	Duration_Start_Command/String4		N NT	Start time (commands)				00:00:01:00
+0.3.0.64	Duration_Start_Command/String5		N NT	Start time (commands)				00:00:01.001 (00:00:01:00)
+0.3.0.65	Duration_Start	 ms	N YFY	Start time	 ms			1368.033
+0.3.0.66	Duration_Start/String		Y NT	Start time				1 s 368 ms
+0.3.0.67	Duration_Start/String1		N NT	Start time				1 s 368 ms
+0.3.0.68	Duration_Start/String2		N NT	Start time				1 s 368 ms
+0.3.0.69	Duration_Start/String3		N NT	Start time				00:00:01.368
+0.3.0.70	Duration_Start/String4		N NT	Start time				00:00:01:11
+0.3.0.71	Duration_Start/String5		N NT	Start time				00:00:01.368 (00:00:01:11)
+0.3.0.72	Duration_End	 ms	N YFY	End time	 ms			3003.000
+0.3.0.73	Duration_End/String		Y NT	End time				3 s 3 ms
+0.3.0.74	Duration_End/String1		N NT	End time				3 s 3 ms
+0.3.0.75	Duration_End/String2		N NT	End time				3 s 3 ms
+0.3.0.76	Duration_End/String3		N NT	End time				00:00:03.003
+0.3.0.77	Duration_End/String4		N NT	End time				00:00:03:00
+0.3.0.78	Duration_End/String5		N NT	End time				00:00:03.003 (00:00:03:00)
+0.3.0.79	Duration_End_Command	 ms	N YFY	End time (commands)	 ms			3036.367
+0.3.0.80	Duration_End_Command/String		N NT	End time (commands)				3 s 36 ms
+0.3.0.81	Duration_End_Command/String1		N NT	End time (commands)				3 s 36 ms
+0.3.0.82	Duration_End_Command/String2		N NT	End time (commands)				3 s 36 ms
+0.3.0.83	Duration_End_Command/String3		N NT	End time (commands)				00:00:03.036
+0.3.0.84	Duration_End_Command/String4		N NT	End time (commands)				00:00:03:01
+0.3.0.85	Duration_End_Command/String5		N NT	End time (commands)				00:00:03.036 (00:00:03:01)
+0.3.0.122	BitRate_Mode		N YTY	Bit rate mode				CBR
+0.3.0.123	BitRate_Mode/String		Y NT	Bit rate mode				Constant
+0.3.0.146	FrameRate	 fps	N YFY	Frame rate	 fps			29.970
+0.3.0.147	FrameRate/String		Y NT	Frame rate				29.970 (30000/1001) FPS
+0.3.0.148	FrameRate_Num		N NIY	Frame rate numerator				30000
+0.3.0.149	FrameRate_Den		N NIY	Frame rate denominator				1001
+0.3.0.160	FrameCount		N NIY	Frame count				62
+0.3.0.172	Delay	 ms	N YFY	Delay	 ms			1001
+0.3.0.173	Delay/String		N NT	Delay				1 s 1 ms
+0.3.0.174	Delay/String1		N NT	Delay				1 s 1 ms
+0.3.0.175	Delay/String2		N NT	Delay				1 s 1 ms
+0.3.0.176	Delay/String3		N NT	Delay				00:00:01.001
+0.3.0.177	Delay/String4		N NT	Delay				00:00:01:00
+0.3.0.178	Delay/String5		N NT	Delay				00:00:01.001 (00:00:01:00)
+0.3.0.207	TimeCode_FirstFrame		Y YCY	Time code of first frame				00:00:01:00
+0.3.0.208	TimeCode_LastFrame		Y YCY	Time code of last frame				00:00:03:01
+0.3.0.209	TimeCode_DropFrame		N NT	TimeCode_DropFrame				No
+0.3.0.211	TimeCode_Source		Y YTY	Time code source				Container
+0.3.0.214	StreamSize	 byte	N YIY	Stream size	 byte			0
+0.3.0.215	StreamSize/String		Y NT	Stream size				0.00 Bytes (0%)
+0.3.0.216	StreamSize/String1		N NT	Stream size				0 Bytes
+0.3.0.217	StreamSize/String2		N NT	Stream size				0.0 Bytes
+0.3.0.218	StreamSize/String3		N NT	Stream size				0.00 Bytes
+0.3.0.219	StreamSize/String4		N NT	Stream size				0.000 Bytes
+0.3.0.220	StreamSize/String5		N NT	Stream size				0.00 Bytes (0%)
+0.3.0.221	StreamSize_Proportion		N NT	Proportion of this stream				0.00000
+0.3.0.289	Events_Total		Y YTY	Count of events				1
+0.3.0.297	Events_PopOn		Y YTY	Count of PopOn events				1
+0.3.0.300	Lines_Count		Y YTY	Count of lines				1
+0.3.0.301	Lines_MaxCountPerEvent		Y YTY	Maximum count of lines per event				1
+0.3.0.302	Lines_MaxCharacterCount		Y YTY	Maximum count of characters per line				5
+0.3.0.303	FirstDisplay_Delay_Frames		Y YTY	Count of frames before first event				11
+0.3.0.304	FirstDisplay_Type		Y YTY	Type of the first event				PopOn
+0.3.0.305	CaptionServiceName		N NT	Caption service name				CC1

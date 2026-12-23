@@ -1,0 +1,806 @@
+═══ Text ═══
+files: 1
+General
+Complete name                            : mp3_id3.mp3
+Format                                   : MPEG Audio
+File size                                : 40.9 KiB
+Duration                                 : 2 s 612 ms
+Overall bit rate mode                    : Constant
+Overall bit rate                         : 128 kb/s
+Title                                    : Test Title
+Album                                    : Test Album
+Track name/Position                      : 3
+Track name/Total                         : 12
+Performer                                : Test Artist
+Genre                                    : Blues
+Recorded date                            : 2026
+
+Audio
+Format                                   : MPEG Audio
+Format version                           : Version 1
+Format profile                           : Layer 3
+Format settings                          : Joint stereo / MS Stereo
+Duration                                 : 2 s 612 ms
+Bit rate mode                            : Constant
+Bit rate                                 : 128 kb/s
+Channel(s)                               : 2 channels
+Sampling rate                            : 44.1 kHz
+Frame rate                               : 38.281 FPS (1152 SPF)
+Compression mode                         : Lossy
+Stream size                              : 40.7 KiB (99%)
+
+═══ Text complete ═══
+files: 1
+General
+Count                                    : 360
+Count of stream of this kind             : 1
+Kind of stream                           : General
+Kind of stream                           : General
+Stream identifier                        : 0
+Count of audio streams                   : 1
+Audio formats                            : MPEG Audio
+Audio formats (with hints)               : MPEG Audio
+Audio codecs                             : MPEG Audio
+Total audio channels                     : 2
+Complete name                            : mp3_id3.mp3
+File name extension                      : mp3_id3.mp3
+File name                                : mp3_id3
+File extension                           : mp3
+Format                                   : MPEG Audio
+Format                                   : MPEG Audio
+Format/Extensions usually used           : m1a mpa mpa1 mp1 m2a mpa2 mp2 mp3
+Commercial name                          : MPEG Audio
+Internet media type                      : audio/mpeg
+File size                                : 41932
+File size                                : 40.9 KiB
+File size                                : 41 KiB
+File size                                : 41 KiB
+File size                                : 40.9 KiB
+File size                                : 40.95 KiB
+Duration                                 : 2612
+Duration                                 : 2 s 612 ms
+Duration                                 : 2 s 612 ms
+Duration                                 : 2 s 612 ms
+Duration                                 : 00:00:02.612
+Duration                                 : 00:00:02.612
+Overall bit rate mode                    : CBR
+Overall bit rate mode                    : Constant
+Overall bit rate                         : 128000
+Overall bit rate                         : 128 kb/s
+Stream size                              : 232
+Stream size                              : 232 Bytes (1%)
+Stream size                              : 232 Bytes
+Stream size                              : 232 Bytes
+Stream size                              : 232 Bytes
+Stream size                              : 232.0 Bytes
+Stream size                              : 232 Bytes (1%)
+Proportion of this stream                : 0.00553
+Title                                    : Test Title
+Album                                    : Test Album
+Track name                               : Test Title
+Track name/Position                      : 3
+Track name/Total                         : 12
+Performer                                : Test Artist
+Genre                                    : Blues
+Recorded date                            : 2026
+File creation date                       : 2026-01-02 03:04:05 UTC
+File creation date (local)               : 2026-01-02 03:04:05
+File last modification date              : 2026-01-02 03:04:05 UTC
+File last modification date (local)      : 2026-01-02 03:04:05
+
+Audio
+Count                                    : 285
+Count of stream of this kind             : 1
+Kind of stream                           : Audio
+Kind of stream                           : Audio
+Stream identifier                        : 0
+Format                                   : MPEG Audio
+Format                                   : MPEG Audio
+Commercial name                          : MPEG Audio
+Format version                           : Version 1
+Format profile                           : Layer 3
+Format settings                          : Joint stereo / MS Stereo
+Mode                                     : Joint stereo
+Mode extension                           : MS Stereo
+Internet media type                      : audio/mpeg
+Duration                                 : 2612
+Duration                                 : 2 s 612 ms
+Duration                                 : 2 s 612 ms
+Duration                                 : 2 s 612 ms
+Duration                                 : 00:00:02.612
+Duration                                 : 00:00:02.612
+Bit rate mode                            : CBR
+Bit rate mode                            : Constant
+Bit rate                                 : 128000
+Bit rate                                 : 128 kb/s
+Channel(s)                               : 2
+Channel(s)                               : 2 channels
+Samples per frame                        : 1152
+Sampling rate                            : 44100
+Sampling rate                            : 44.1 kHz
+Samples count                            : 115200
+Frame rate                               : 38.281
+Frame rate                               : 38.281 FPS (1152 SPF)
+Frame count                              : 100
+Compression mode                         : Lossy
+Compression mode                         : Lossy
+Stream size                              : 41700
+Stream size                              : 40.7 KiB (99%)
+Stream size                              : 41 KiB
+Stream size                              : 41 KiB
+Stream size                              : 40.7 KiB
+Stream size                              : 40.72 KiB
+Stream size                              : 40.7 KiB (99%)
+Proportion of this stream                : 0.99447
+
+═══ HTML ═══
+files: 1
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediaInfo</title>
+    <style>
+      :root { color-scheme: var(--color-scheme, light); }
+      @media (prefers-color-scheme: dark) {
+        :root { --color-scheme: dark; --border-color: blue; }
+      }
+      table { width: 100%; padding: 2px; border-spacing: 2px; border:1px solid var(--border-color, navy); margin-bottom: 18px; }
+      td.Prefix { width: 25vw; min-width: 150px; max-width: 500px; font-style: italic; }
+      h2 { margin-top: 0px; }
+      .cover-image {
+        height: 100px;
+        width: auto;
+        cursor: pointer;
+      }
+      .overlay-sheet {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+        cursor: pointer;
+      }
+      .overlay-image {
+        max-width: 90vw;
+        max-height: 90vh;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <td colspan="2"><h2>General</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Complete name :</td>
+        <td>mp3_id3.mp3</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>MPEG Audio</td>
+      </tr>
+      <tr>
+        <td class="Prefix">File size :</td>
+        <td>40.9 KiB</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>2 s 612 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate mode :</td>
+        <td>Constant</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate :</td>
+        <td>128 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Title :</td>
+        <td>Test Title</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Album :</td>
+        <td>Test Album</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Track name/Position :</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Track name/Total :</td>
+        <td>12</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Performer :</td>
+        <td>Test Artist</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Genre :</td>
+        <td>Blues</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Recorded date :</td>
+        <td>2026</td>
+      </tr>
+    </table>
+    <table>
+      <tr>
+        <td colspan="2"><h2>Audio</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>MPEG Audio</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format version :</td>
+        <td>Version 1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format profile :</td>
+        <td>Layer 3</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format settings :</td>
+        <td>Joint stereo / MS Stereo</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>2 s 612 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit rate mode :</td>
+        <td>Constant</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit rate :</td>
+        <td>128 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Channel(s) :</td>
+        <td>2 channels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Sampling rate :</td>
+        <td>44.1 kHz</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate :</td>
+        <td>38.281 FPS (1152 SPF)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Compression mode :</td>
+        <td>Lossy</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Stream size :</td>
+        <td>40.7 KiB (99%)</td>
+      </tr>
+    </table>
+    <div id="overlaySheet" class="overlay-sheet">
+      <img id="overlayImg" class="overlay-image" alt="Cover image" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+    </div>
+    <script>
+      document.addEventListener('click', function(event) {
+        const target = event.target;
+        const overlaySheet = document.getElementById('overlaySheet');
+        const overlayImg = document.getElementById('overlayImg');
+        if (target.classList.contains('cover-image')) {
+          overlayImg.src = target.src;
+          overlaySheet.style.display = 'flex';
+        }
+        else {
+          overlaySheet.style.display = 'none';
+        }
+      });
+    </script>
+  </body>
+</html>
+
+═══ Summary ═══
+files: 1
+MPEG Audio: 40.9 KiB, 2 s 612 ms128 kb/s, 44.1 kHz, 2 channels, MPEG Audio (Version 1) (Layer 3) (Joint stereo / MS Stereo)
+
+═══ XML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="mp3_id3.mp3">
+<track type="General">
+<AudioCount>1</AudioCount>
+<FileExtension>mp3</FileExtension>
+<Format>MPEG Audio</Format>
+<FileSize>41932</FileSize>
+<Duration>2.612</Duration>
+<OverallBitRate_Mode>CBR</OverallBitRate_Mode>
+<OverallBitRate>128000</OverallBitRate>
+<StreamSize>232</StreamSize>
+<Title>Test Title</Title>
+<Album>Test Album</Album>
+<Track>Test Title</Track>
+<Track_Position>3</Track_Position>
+<Track_Position_Total>12</Track_Position_Total>
+<Performer>Test Artist</Performer>
+<Genre>Blues</Genre>
+<Recorded_Date>2026</Recorded_Date>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Audio">
+<Format>MPEG Audio</Format>
+<Format_Version>1</Format_Version>
+<Format_Profile>Layer 3</Format_Profile>
+<Format_Settings_Mode>Joint stereo</Format_Settings_Mode>
+<Format_Settings_ModeExtension>MS Stereo</Format_Settings_ModeExtension>
+<Duration>2.612</Duration>
+<BitRate_Mode>CBR</BitRate_Mode>
+<BitRate>128000</BitRate>
+<Channels>2</Channels>
+<SamplesPerFrame>1152</SamplesPerFrame>
+<SamplingRate>44100</SamplingRate>
+<SamplingCount>115200</SamplingCount>
+<FrameRate>38.281</FrameRate>
+<FrameCount>100</FrameCount>
+<Compression_Mode>Lossy</Compression_Mode>
+<StreamSize>41700</StreamSize>
+</track>
+</media>
+</MediaInfo>
+
+═══ MIXML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="mp3_id3.mp3">
+<track type="General">
+<AudioCount>1</AudioCount>
+<FileExtension>mp3</FileExtension>
+<Format>MPEG Audio</Format>
+<FileSize>41932</FileSize>
+<Duration>2.612</Duration>
+<OverallBitRate_Mode>CBR</OverallBitRate_Mode>
+<OverallBitRate>128000</OverallBitRate>
+<StreamSize>232</StreamSize>
+<Title>Test Title</Title>
+<Album>Test Album</Album>
+<Track>Test Title</Track>
+<Track_Position>3</Track_Position>
+<Track_Position_Total>12</Track_Position_Total>
+<Performer>Test Artist</Performer>
+<Genre>Blues</Genre>
+<Recorded_Date>2026</Recorded_Date>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Audio">
+<Format>MPEG Audio</Format>
+<Format_Version>1</Format_Version>
+<Format_Profile>Layer 3</Format_Profile>
+<Format_Settings_Mode>Joint stereo</Format_Settings_Mode>
+<Format_Settings_ModeExtension>MS Stereo</Format_Settings_ModeExtension>
+<Duration>2.612</Duration>
+<BitRate_Mode>CBR</BitRate_Mode>
+<BitRate>128000</BitRate>
+<Channels>2</Channels>
+<SamplesPerFrame>1152</SamplesPerFrame>
+<SamplingRate>44100</SamplingRate>
+<SamplingCount>115200</SamplingCount>
+<FrameRate>38.281</FrameRate>
+<FrameCount>100</FrameCount>
+<Compression_Mode>Lossy</Compression_Mode>
+<StreamSize>41700</StreamSize>
+</track>
+</media>
+</MediaInfo>
+
+═══ JSON ═══
+files: 1
+{
+"creatingLibrary":{"name":"MediaInfoLib","version":"@VERSION","url":"https://mediaarea.net/MediaInfo"},
+"media":{"@ref":"mp3_id3.mp3","track":[{"@type":"General","AudioCount":"1",
+"FileExtension":"mp3",
+"Format":"MPEG Audio",
+"FileSize":"41932",
+"Duration":"2.612",
+"OverallBitRate_Mode":"CBR",
+"OverallBitRate":"128000",
+"StreamSize":"232",
+"Title":"Test Title",
+"Album":"Test Album",
+"Track":"Test Title",
+"Track_Position":"3",
+"Track_Position_Total":"12",
+"Performer":"Test Artist",
+"Genre":"Blues",
+"Recorded_Date":"2026",
+"File_Created_Date":"2026-01-02 03:04:05 UTC",
+"File_Created_Date_Local":"2026-01-02 03:04:05",
+"File_Modified_Date":"2026-01-02 03:04:05 UTC",
+"File_Modified_Date_Local":"2026-01-02 03:04:05"},{"@type":"Audio","Format":"MPEG Audio",
+"Format_Version":"1",
+"Format_Profile":"Layer 3",
+"Format_Settings_Mode":"Joint stereo",
+"Format_Settings_ModeExtension":"MS Stereo",
+"Duration":"2.612",
+"BitRate_Mode":"CBR",
+"BitRate":"128000",
+"Channels":"2",
+"SamplesPerFrame":"1152",
+"SamplingRate":"44100",
+"SamplingCount":"115200",
+"FrameRate":"38.281",
+"FrameCount":"100",
+"Compression_Mode":"Lossy",
+"StreamSize":"41700"}]}
+}
+
+═══ CSV ═══
+files: 1
+General
+Complete name,mp3_id3.mp3
+Format,MPEG Audio
+File size,40.9 KiB
+Duration,2 s 612 ms
+Overall bit rate mode,Constant
+Overall bit rate,128 kb/s
+Title,Test Title
+Album,Test Album
+Track name/Position,3
+Track name/Total,12
+Performer,Test Artist
+Genre,Blues
+Recorded date,2026
+
+Audio
+Format,MPEG Audio
+Format version,Version 1
+Format profile,Layer 3
+Format settings,Joint stereo / MS Stereo
+Duration,2 s 612 ms
+Bit rate mode,Constant
+Bit rate,128 kb/s
+Channel(s),2 channels
+Sampling rate,44.1 kHz
+Frame rate,38.281 FPS (1152 SPF)
+Compression mode,Lossy
+Stream size,40.7 KiB (99%)
+
+═══ EBUCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<ebucore:ebuCoreMain xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ebucore="urn:ebu:metadata-schema:ebucore" xmlns:xalan="http://xml.apache.org/xalan" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:ebu:metadata-schema:ebucore https://www.ebu.ch/metadata/schemas/EBUCore/20171009/ebucore.xsd" version="1.8" writingLibraryName="MediaInfoLib" writingLibraryVersion="@VERSION" dateLastModified="@TIME" timeLastModified="@TIME">
+	<ebucore:coreMetadata>
+		<ebucore:format>
+			<ebucore:audioFormat audioFormatName="MPEG Audio" audioFormatVersionId="1">
+				<ebucore:audioEncoding typeLabel="MPEG-1 Audio Layer III" typeLink="http://www.ebu.ch/metadata/cs/ebu_AudioCompressionCodeCS.xml#7.3" />
+				<ebucore:samplingRate>44100</ebucore:samplingRate>
+				<ebucore:bitRate>128000</ebucore:bitRate>
+				<ebucore:bitRateMode>constant</ebucore:bitRateMode>
+				<ebucore:channels>2</ebucore:channels>
+				<ebucore:technicalAttributeInteger typeLabel="StreamSize" unit="byte">41700</ebucore:technicalAttributeInteger>
+			</ebucore:audioFormat>
+			<ebucore:containerFormat containerFormatName="MPEG Audio">
+				<ebucore:containerEncoding formatLabel="MPEG Audio" />
+			</ebucore:containerFormat>
+			<ebucore:duration>
+				<ebucore:normalPlayTime>PT2.612S</ebucore:normalPlayTime>
+			</ebucore:duration>
+			<ebucore:fileSize>41932</ebucore:fileSize>
+			<ebucore:fileName>mp3_id3.mp3</ebucore:fileName>
+			<ebucore:locator>mp3_id3.mp3</ebucore:locator>
+			<ebucore:technicalAttributeInteger typeLabel="OverallBitRate" unit="bps">128000</ebucore:technicalAttributeInteger>
+		</ebucore:format>
+	</ebucore:coreMetadata>
+</ebucore:ebuCoreMain>
+
+═══ EBUCore JSON ═══
+files: 1
+{
+	"ebucore:ebuCoreMain": {
+		"@version": "1.8",
+		"@writingLibraryName": "MediaInfoLib",
+		"@writingLibraryVersion": "@VERSION",
+		"@dateLastModified": "@TIME",
+		"@timeLastModified": "@TIME",
+		"ebucore:coreMetadata": [
+			{
+				"ebucore:format": [
+					{
+						"ebucore:audioFormat": [
+							{
+								"@audioFormatName": "MPEG Audio",
+								"@audioFormatVersionId": "1",
+								"ebucore:audioEncoding": [
+									{
+										"@typeLabel": "MPEG-1 Audio Layer III",
+										"@typeLink": "http://www.ebu.ch/metadata/cs/ebu_AudioCompressionCodeCS.xml#7.3"
+									}
+								],
+								"ebucore:samplingRate": [
+									{
+										"#value": "44100"
+									}
+								],
+								"ebucore:bitRate": [
+									{
+										"#value": "128000"
+									}
+								],
+								"ebucore:bitRateMode": [
+									{
+										"#value": "constant"
+									}
+								],
+								"ebucore:channels": [
+									{
+										"#value": "2"
+									}
+								],
+								"ebucore:technicalAttributeInteger": [
+									{
+										"@typeLabel": "StreamSize",
+										"@unit": "byte",
+										"#value": "41700"
+									}
+								]
+							}
+						],
+						"ebucore:containerFormat": [
+							{
+								"@containerFormatName": "MPEG Audio",
+								"ebucore:containerEncoding": [
+									{
+										"@formatLabel": "MPEG Audio"
+									}
+								]
+							}
+						],
+						"ebucore:duration": [
+							{
+								"ebucore:normalPlayTime": [
+									{
+										"#value": "PT2.612S"
+									}
+								]
+							}
+						],
+						"ebucore:fileSize": [
+							{
+								"#value": "41932"
+							}
+						],
+						"ebucore:fileName": [
+							{
+								"#value": "mp3_id3.mp3"
+							}
+						],
+						"ebucore:locator": [
+							{
+								"#value": "mp3_id3.mp3"
+							}
+						],
+						"ebucore:technicalAttributeInteger": [
+							{
+								"@typeLabel": "OverallBitRate",
+								"@unit": "bps",
+								"#value": "128000"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}
+
+═══ FIMS ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated by MediaInfoLib - v@VERSION -->
+<!-- Based on EBUCore -->
+<!-- Preliminary version (not for production) -->
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<bms:bmContent xmlns:desc="http://description.fims.tv" xmlns:tim="http://baseTime.fims.tv"
+    xmlns:bms="http://base.fims.tv" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://base.fims.tv https://mediaarea.net/temp/baseMediaService-V1_3_0.xsd">
+	<bms:resourceID/>
+	<bms:bmContentFormats>
+		<bms:bmContentFormat>
+			<bms:resourceID/>
+			<bms:resourceCreationDate>Z</bms:resourceCreationDate>
+			<bms:bmEssenceLocators>
+				<bms:bmEssenceLocator xsi:type="bms:EssencePlaceholderLocatorType">
+					<bms:resourceID/>
+					<bms:locatorInfo>mp3_id3.mp3</bms:locatorInfo>
+				</bms:bmEssenceLocator>
+			</bms:bmEssenceLocators>
+			<bms:formatCollection>
+				<bms:audioFormat> <!-- audioFormatVersionId="Version 1" -->
+					<bms:resourceID/>
+					<bms:technicalAttribute formatLabel="integer" typeLabel="StreamSize" unit="byte">41700</bms:technicalAttribute>
+					<bms:samplingRate>44100</bms:samplingRate>
+					<bms:audioEncoding typeLabel="MPEG-1 Audio Layer III">
+						<bms:family>MPEG Audio</bms:family>
+					</bms:audioEncoding>
+					<bms:channels>2</bms:channels>
+					<bms:bitRate>128000</bms:bitRate>
+					<bms:bitRateMode>constant</bms:bitRateMode>
+				</bms:audioFormat>
+				<bms:containerFormat>
+					<bms:resourceID/>
+					<bms:containerFormat formatLabel="MPEG Audio"/>
+				</bms:containerFormat>
+			</bms:formatCollection>
+			<bms:duration>
+				<tim:normalPlayTime>PT2.612S</tim:normalPlayTime>
+			</bms:duration>
+			<bms:packageSize>41932</bms:packageSize>
+		</bms:bmContentFormat>
+	</bms:bmContentFormats>
+	<bms:descriptions>
+		<bms:description>
+			<bms:resourceID/>
+			<desc:bmContentDescription>
+			</desc:bmContentDescription>
+		</bms:description>
+	</bms:descriptions>
+</bms:bmContent>
+
+═══ MPEG-7 ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mpeg7:Mpeg7 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mpeg:mpeg7:schema:2004" xmlns:mpeg7="urn:mpeg:mpeg7:schema:2004" xsi:schemaLocation="urn:mpeg:mpeg7:schema:2004 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-7_schema_files/mpeg7-v2.xsd">
+	<mpeg7:DescriptionMetadata>
+		<mpeg7:PrivateIdentifier>mp3_id3.mp3</mpeg7:PrivateIdentifier>
+		<mpeg7:CreationTime>@TIME</mpeg7:CreationTime>
+		<mpeg7:Instrument>
+			<mpeg7:Tool>
+				<mpeg7:Name>MediaInfoLib - v@VERSION</mpeg7:Name>
+			</mpeg7:Tool>
+		</mpeg7:Instrument>
+	</mpeg7:DescriptionMetadata>
+	<mpeg7:Description xsi:type="ContentEntityType">
+		<mpeg7:MultimediaContent xsi:type="AudioType">
+			<mpeg7:Audio>
+				<mpeg7:MediaInformation>
+					<mpeg7:MediaProfile>
+						<mpeg7:MediaFormat>
+							<mpeg7:Content href="urn:mpeg:mpeg7:cs:ContentCS:2001:1">
+								<mpeg7:Name xml:lang="en">Audio</mpeg7:Name>
+							</mpeg7:Content>
+							<mpeg7:FileFormat href="urn:mpeg:mpeg7:cs:FileFormatCS:2001:4">
+								<mpeg7:Name xml:lang="en">mp3</mpeg7:Name>
+							</mpeg7:FileFormat>
+							<mpeg7:FileSize>41932</mpeg7:FileSize>
+							<mpeg7:BitRate variable="false">128000</mpeg7:BitRate>
+							<mpeg7:AudioCoding>
+								<mpeg7:Format href="urn:mpeg:mpeg7:cs:AudioCodingFormatCS:2001:3">
+									<mpeg7:Name xml:lang="en">MPEG-1 Audio</mpeg7:Name>
+									<mpeg7:Term termID="3.3">
+										<mpeg7:Name xml:lang="en">MPEG-1 Audio Layer III</mpeg7:Name>
+									</mpeg7:Term>
+								</mpeg7:Format>
+								<mpeg7:AudioChannels>2</mpeg7:AudioChannels>
+								<mpeg7:Sample rate="44100" />
+								<mpeg7:Emphasis>none</mpeg7:Emphasis>
+								<mpeg7:Presentation href="urn:mpeg:mpeg7:cs:AudioPresentationCS:2001:3">
+									<mpeg7:Name xml:lang="en">stereo</mpeg7:Name>
+								</mpeg7:Presentation>
+							</mpeg7:AudioCoding>
+						</mpeg7:MediaFormat>
+					</mpeg7:MediaProfile>
+				</mpeg7:MediaInformation>
+				<mpeg7:CreationInformation>
+					<mpeg7:Creation>
+						<mpeg7:Title type="songTitle">Test Title</mpeg7:Title>
+						<mpeg7:Title type="urn:x-mpeg7-mediainfo:cs:TitleTypeCS:2009:TRACK">3/12</mpeg7:Title>
+						<mpeg7:Title type="albumTitle">Test Album</mpeg7:Title>
+						<mpeg7:Creator>
+							<mpeg7:Role href="urn:mpeg:mpeg7:cs:RoleCS:2001:PERFORMER" />
+							<mpeg7:Agent xsi:type="PersonGroupType">
+								<mpeg7:Name>Test Artist</mpeg7:Name>
+							</mpeg7:Agent>
+						</mpeg7:Creator>
+						<mpeg7:CreationCoordinates>
+							<mpeg7:Date>
+								<!-- Recorded date -->
+								<mpeg7:TimePoint>2026</mpeg7:TimePoint>
+							</mpeg7:Date>
+						</mpeg7:CreationCoordinates>
+					</mpeg7:Creation>
+				</mpeg7:CreationInformation>
+				<mpeg7:MediaTime>
+					<mpeg7:MediaTimePoint>T00:00:00</mpeg7:MediaTimePoint>
+					<mpeg7:MediaDuration>PT0H0M2S27000N44100F</mpeg7:MediaDuration>
+				</mpeg7:MediaTime>
+			</mpeg7:Audio>
+		</mpeg7:MultimediaContent>
+	</mpeg7:Description>
+</mpeg7:Mpeg7>
+
+═══ PBCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<pbcoreInstantiationDocument xsi:schemaLocation="http://www.pbcore.org/PBCore/PBCoreNamespace.html https://raw.githubusercontent.com/WGBH/PBCore_2.1/master/pbcore-2.1.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.pbcore.org/PBCore/PBCoreNamespace.html">
+	<instantiationIdentifier source="File Name">mp3_id3.mp3</instantiationIdentifier>
+	<instantiationDate dateType="recorded">2026</instantiationDate>
+	<instantiationDate dateType="file modification">2026-01-02T03:04:05Z</instantiationDate>
+	<instantiationDigital>audio/mpeg</instantiationDigital>
+	<instantiationStandard>MPEG Audio</instantiationStandard>
+	<instantiationLocation>mp3_id3.mp3</instantiationLocation>
+	<instantiationMediaType>Sound</instantiationMediaType>
+	<instantiationFileSize unitsOfMeasure="byte">41932</instantiationFileSize>
+	<instantiationDuration>00:00:02.612</instantiationDuration>
+	<instantiationDataRate unitsOfMeasure="bit/second" annotation="CBR">128000</instantiationDataRate>
+	<instantiationTracks>1</instantiationTracks>
+	<instantiationChannelConfiguration>Track : 2 channels</instantiationChannelConfiguration>
+	<instantiationEssenceTrack>
+		<essenceTrackType>Audio</essenceTrackType>
+		<essenceTrackIdentifier source="StreamKindID (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackEncoding version="Version 1" annotation="profile:Layer 3 compression_mode:Lossy">MPEG Audio</essenceTrackEncoding>
+		<essenceTrackDataRate unitsOfMeasure="bit/second" annotation="CBR">128000</essenceTrackDataRate>
+		<essenceTrackSamplingRate unitsOfMeasure="Hz">44100</essenceTrackSamplingRate>
+		<essenceTrackDuration>00:00:02.612</essenceTrackDuration>
+		<essenceTrackAnnotation annotationType="Format_Settings_Mode">Joint stereo</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Format_Settings_ModeExtension">MS Stereo</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="SamplesPerFrame">1152</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="FrameCount">100</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="StreamSize">41700</essenceTrackAnnotation>
+	</instantiationEssenceTrack>
+	<instantiationAnnotation annotationType="Audio_Channels_Total">2</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Title">Test Title</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Album">Test Album</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Track">Test Title</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Track/Position">3</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Track/Position_Total">12</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Performer">Test Artist</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Genre">Blues</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date">2026-01-02 03:04:05 UTC</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date_Local">2026-01-02 03:04:05</instantiationAnnotation>
+</pbcoreInstantiationDocument>
+
+═══ NISO ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mix:mix xmlns:mix="http://www.loc.gov/mix/v20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/mix/v20 http://www.loc.gov/standards/mix/mix20/mix20.xsd" />
+
+═══ revtmd ═══
+files: 1
+reVTMD is disabled due to its non-free licensing.
+
+═══ Graph ═══
+files: 1
+graph {
+    color="#1565c0"
+    fontcolor="#1565c0"
+    labelloc=t
+    label=<<b>mp3_id3.mp3</b>>
+    message [shape=plaintext, fontcolor="#1565c0", label=<<b>Graphs are currently available for AC-4, MPEG-H, Dolby ED2, IAB and ADM formats.</b>>]
+}
+

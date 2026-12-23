@@ -1,0 +1,861 @@
+═══ Text ═══
+files: 1
+General
+Unique ID                                : 5233100606242806050955395731361295 (0x102030405060708090A0B0C0D0E0F)
+Complete name                            : flac.mka
+Format                                   : Matroska
+Format version                           : Version 4
+File size                                : 20.0 KiB
+Duration                                 : 1 s 0 ms
+Overall bit rate mode                    : Variable
+Overall bit rate                         : 164 kb/s
+Writing application                      : make-samples 1.0
+Writing library                          : make-samples
+
+Audio
+ID                                       : 1
+Format                                   : FLAC
+Format/Info                              : Free Lossless Audio Codec
+Codec ID                                 : A_FLAC
+Duration                                 : 1 s 0 ms
+Bit rate mode                            : Variable
+Channel(s)                               : 2 channels
+Channel layout                           : L R
+Sampling rate                            : 48.0 kHz
+Bit depth                                : 24 bits
+Compression mode                         : Lossless
+Language                                 : English
+Default                                  : Yes
+Forced                                   : No
+MD5 of the unencoded content             : 69EA98A4F58C61C359CB6D18E0E96420
+
+═══ Text complete ═══
+files: 1
+General
+Count                                    : 360
+Count of stream of this kind             : 1
+Kind of stream                           : General
+Kind of stream                           : General
+Stream identifier                        : 0
+Unique ID                                : 5233100606242806050955395731361295
+Unique ID                                : 5233100606242806050955395731361295 (0x102030405060708090A0B0C0D0E0F)
+Count of audio streams                   : 1
+Audio formats                            : FLAC
+Audio formats (with hints)               : FLAC
+Audio codecs                             : FLAC
+Audio languages                          : English
+Total audio channels                     : 2
+Complete name                            : flac.mka
+File name extension                      : flac.mka
+File name                                : flac
+File extension                           : mka
+Format                                   : Matroska
+Format                                   : Matroska
+Format/Url                               : https://matroska.org/downloads/windows.html
+Format/Extensions usually used           : mkv mk3d mka mks
+Commercial name                          : Matroska
+Format version                           : Version 4
+File size                                : 20463
+File size                                : 20.0 KiB
+File size                                : 20 KiB
+File size                                : 20 KiB
+File size                                : 20.0 KiB
+File size                                : 19.98 KiB
+Duration                                 : 1000
+Duration                                 : 1 s 0 ms
+Duration                                 : 1 s 0 ms
+Duration                                 : 1 s 0 ms
+Duration                                 : 00:00:01.000
+Duration                                 : 00:00:01.000
+Overall bit rate mode                    : VBR
+Overall bit rate mode                    : Variable
+Overall bit rate                         : 163704
+Overall bit rate                         : 164 kb/s
+Is streamable                            : Yes
+File creation date                       : 2026-01-02 03:04:05 UTC
+File creation date (local)               : 2026-01-02 03:04:05
+File last modification date              : 2026-01-02 03:04:05 UTC
+File last modification date (local)      : 2026-01-02 03:04:05
+Writing application                      : make-samples 1.0
+Writing application                      : make-samples 1.0
+Writing application name                 : make-samples
+Writing application version              : 1.0
+Writing library                          : make-samples
+Writing library                          : make-samples
+
+Audio
+Count                                    : 288
+Count of stream of this kind             : 1
+Kind of stream                           : Audio
+Kind of stream                           : Audio
+Stream identifier                        : 0
+Stream order                             : 0
+ID                                       : 1
+ID                                       : 1
+Unique ID                                : 1001
+Format                                   : FLAC
+Format                                   : FLAC
+Format/Info                              : Free Lossless Audio Codec
+Format/Url                               : https://xiph.org/flac/
+Commercial name                          : FLAC
+Internet media type                      : audio/x-flac
+Codec ID                                 : A_FLAC
+Codec ID/Url                             : https://xiph.org/flac
+Duration                                 : 1000
+Duration                                 : 1 s 0 ms
+Duration                                 : 1 s 0 ms
+Duration                                 : 1 s 0 ms
+Duration                                 : 00:00:01.000
+Duration                                 : 00:00:01.000
+Bit rate mode                            : VBR
+Bit rate mode                            : Variable
+Channel(s)                               : 2
+Channel(s)                               : 2 channels
+Channel positions                        : Front: L R
+Channel positions                        : 2/0/0
+Channel layout                           : L R
+Sampling rate                            : 48000
+Sampling rate                            : 48.0 kHz
+Samples count                            : 48000
+Bit depth                                : 24
+Bit depth                                : 24 bits
+Compression mode                         : Lossless
+Compression mode                         : Lossless
+Delay                                    : 0
+Delay                                    : 00:00:00.000
+Delay                                    : 00:00:00.000
+Delay, origin                            : Container
+Delay, origin                            : Container
+Language                                 : en
+Language                                 : English
+Language                                 : English
+Language                                 : en
+Language                                 : eng
+Language                                 : en
+Default                                  : Yes
+Default                                  : Yes
+Forced                                   : No
+Forced                                   : No
+MD5 of the unencoded content             : 69EA98A4F58C61C359CB6D18E0E96420
+Source sample count                      : General_Duration
+Duration source                          : General_Duration
+
+═══ HTML ═══
+files: 1
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediaInfo</title>
+    <style>
+      :root { color-scheme: var(--color-scheme, light); }
+      @media (prefers-color-scheme: dark) {
+        :root { --color-scheme: dark; --border-color: blue; }
+      }
+      table { width: 100%; padding: 2px; border-spacing: 2px; border:1px solid var(--border-color, navy); margin-bottom: 18px; }
+      td.Prefix { width: 25vw; min-width: 150px; max-width: 500px; font-style: italic; }
+      h2 { margin-top: 0px; }
+      .cover-image {
+        height: 100px;
+        width: auto;
+        cursor: pointer;
+      }
+      .overlay-sheet {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+        cursor: pointer;
+      }
+      .overlay-image {
+        max-width: 90vw;
+        max-height: 90vh;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <td colspan="2"><h2>General</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Unique ID :</td>
+        <td>5233100606242806050955395731361295 (0x102030405060708090A0B0C0D0E0F)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Complete name :</td>
+        <td>flac.mka</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>Matroska</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format version :</td>
+        <td>Version 4</td>
+      </tr>
+      <tr>
+        <td class="Prefix">File size :</td>
+        <td>20.0 KiB</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>1 s 0 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate mode :</td>
+        <td>Variable</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate :</td>
+        <td>164 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Writing application :</td>
+        <td>make-samples 1.0</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Writing library :</td>
+        <td>make-samples</td>
+      </tr>
+    </table>
+    <table>
+      <tr>
+        <td colspan="2"><h2>Audio</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">ID :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>FLAC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format/Info :</td>
+        <td>Free Lossless Audio Codec</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID :</td>
+        <td>A_FLAC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>1 s 0 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit rate mode :</td>
+        <td>Variable</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Channel(s) :</td>
+        <td>2 channels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Channel layout :</td>
+        <td>L R</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Sampling rate :</td>
+        <td>48.0 kHz</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit depth :</td>
+        <td>24 bits</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Compression mode :</td>
+        <td>Lossless</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Language :</td>
+        <td>English</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Default :</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Forced :</td>
+        <td>No</td>
+      </tr>
+      <tr>
+        <td class="Prefix">MD5 of the unencoded content :</td>
+        <td>69EA98A4F58C61C359CB6D18E0E96420</td>
+      </tr>
+    </table>
+    <div id="overlaySheet" class="overlay-sheet">
+      <img id="overlayImg" class="overlay-image" alt="Cover image" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+    </div>
+    <script>
+      document.addEventListener('click', function(event) {
+        const target = event.target;
+        const overlaySheet = document.getElementById('overlaySheet');
+        const overlayImg = document.getElementById('overlayImg');
+        if (target.classList.contains('cover-image')) {
+          overlayImg.src = target.src;
+          overlaySheet.style.display = 'flex';
+        }
+        else {
+          overlaySheet.style.display = 'none';
+        }
+      });
+    </script>
+  </body>
+</html>
+
+═══ Summary ═══
+files: 1
+Matroska: 20.0 KiB, 1 s 0 msEnglish, 48.0 kHz, 24 bits, 2 channels, FLAC
+
+═══ XML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="flac.mka">
+<track type="General">
+<UniqueID>5233100606242806050955395731361295</UniqueID>
+<AudioCount>1</AudioCount>
+<FileExtension>mka</FileExtension>
+<Format>Matroska</Format>
+<Format_Version>4</Format_Version>
+<FileSize>20463</FileSize>
+<Duration>1.000</Duration>
+<OverallBitRate_Mode>VBR</OverallBitRate_Mode>
+<OverallBitRate>163704</OverallBitRate>
+<IsStreamable>Yes</IsStreamable>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+<Encoded_Application>make-samples 1.0</Encoded_Application>
+<Encoded_Application_Name>make-samples</Encoded_Application_Name>
+<Encoded_Application_Version>1.0</Encoded_Application_Version>
+<Encoded_Library>make-samples</Encoded_Library>
+</track>
+<track type="Audio">
+<StreamOrder>0</StreamOrder>
+<ID>1</ID>
+<UniqueID>1001</UniqueID>
+<Format>FLAC</Format>
+<CodecID>A_FLAC</CodecID>
+<Duration>1.000</Duration>
+<BitRate_Mode>VBR</BitRate_Mode>
+<Channels>2</Channels>
+<ChannelPositions>Front: L R</ChannelPositions>
+<ChannelLayout>L R</ChannelLayout>
+<SamplingRate>48000</SamplingRate>
+<SamplingCount>48000</SamplingCount>
+<BitDepth>24</BitDepth>
+<Compression_Mode>Lossless</Compression_Mode>
+<Delay>0.000</Delay>
+<Delay_Source>Container</Delay_Source>
+<Language>en</Language>
+<Default>Yes</Default>
+<Forced>No</Forced>
+<extra>
+<MD5_Unencoded>69EA98A4F58C61C359CB6D18E0E96420</MD5_Unencoded>
+</extra>
+</track>
+</media>
+</MediaInfo>
+
+═══ MIXML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="flac.mka">
+<track type="General">
+<UniqueID>5233100606242806050955395731361295</UniqueID>
+<AudioCount>1</AudioCount>
+<FileExtension>mka</FileExtension>
+<Format>Matroska</Format>
+<Format_Version>4</Format_Version>
+<FileSize>20463</FileSize>
+<Duration>1.000</Duration>
+<OverallBitRate_Mode>VBR</OverallBitRate_Mode>
+<OverallBitRate>163704</OverallBitRate>
+<IsStreamable>Yes</IsStreamable>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+<Encoded_Application>make-samples 1.0</Encoded_Application>
+<Encoded_Application_Name>make-samples</Encoded_Application_Name>
+<Encoded_Application_Version>1.0</Encoded_Application_Version>
+<Encoded_Library>make-samples</Encoded_Library>
+</track>
+<track type="Audio">
+<StreamOrder>0</StreamOrder>
+<ID>1</ID>
+<UniqueID>1001</UniqueID>
+<Format>FLAC</Format>
+<CodecID>A_FLAC</CodecID>
+<Duration>1.000</Duration>
+<BitRate_Mode>VBR</BitRate_Mode>
+<Channels>2</Channels>
+<ChannelPositions>Front: L R</ChannelPositions>
+<ChannelLayout>L R</ChannelLayout>
+<SamplingRate>48000</SamplingRate>
+<SamplingCount>48000</SamplingCount>
+<BitDepth>24</BitDepth>
+<Compression_Mode>Lossless</Compression_Mode>
+<Delay>0.000</Delay>
+<Delay_Source>Container</Delay_Source>
+<Language>en</Language>
+<Default>Yes</Default>
+<Forced>No</Forced>
+<extra>
+<MD5_Unencoded>69EA98A4F58C61C359CB6D18E0E96420</MD5_Unencoded>
+</extra>
+</track>
+</media>
+</MediaInfo>
+
+═══ JSON ═══
+files: 1
+{
+"creatingLibrary":{"name":"MediaInfoLib","version":"@VERSION","url":"https://mediaarea.net/MediaInfo"},
+"media":{"@ref":"flac.mka","track":[{"@type":"General","UniqueID":"5233100606242806050955395731361295",
+"AudioCount":"1",
+"FileExtension":"mka",
+"Format":"Matroska",
+"Format_Version":"4",
+"FileSize":"20463",
+"Duration":"1.000",
+"OverallBitRate_Mode":"VBR",
+"OverallBitRate":"163704",
+"IsStreamable":"Yes",
+"File_Created_Date":"2026-01-02 03:04:05 UTC",
+"File_Created_Date_Local":"2026-01-02 03:04:05",
+"File_Modified_Date":"2026-01-02 03:04:05 UTC",
+"File_Modified_Date_Local":"2026-01-02 03:04:05",
+"Encoded_Application":"make-samples 1.0",
+"Encoded_Application_Name":"make-samples",
+"Encoded_Application_Version":"1.0",
+"Encoded_Library":"make-samples"},{"@type":"Audio","StreamOrder":"0",
+"ID":"1",
+"UniqueID":"1001",
+"Format":"FLAC",
+"CodecID":"A_FLAC",
+"Duration":"1.000",
+"BitRate_Mode":"VBR",
+"Channels":"2",
+"ChannelPositions":"Front: L R",
+"ChannelLayout":"L R",
+"SamplingRate":"48000",
+"SamplingCount":"48000",
+"BitDepth":"24",
+"Compression_Mode":"Lossless",
+"Delay":"0.000",
+"Delay_Source":"Container",
+"Language":"en",
+"Default":"Yes",
+"Forced":"No",
+"extra":{"MD5_Unencoded":"69EA98A4F58C61C359CB6D18E0E96420"}}]}
+}
+
+═══ CSV ═══
+files: 1
+General
+Unique ID,5233100606242806050955395731361295 (0x102030405060708090A0B0C0D0E0F)
+Complete name,flac.mka
+Format,Matroska
+Format version,Version 4
+File size,20.0 KiB
+Duration,1 s 0 ms
+Overall bit rate mode,Variable
+Overall bit rate,164 kb/s
+Writing application,make-samples 1.0
+Writing library,make-samples
+
+Audio
+ID,1
+Format,FLAC
+Format/Info,Free Lossless Audio Codec
+Codec ID,A_FLAC
+Duration,1 s 0 ms
+Bit rate mode,Variable
+Channel(s),2 channels
+Channel layout,L R
+Sampling rate,48.0 kHz
+Bit depth,24 bits
+Compression mode,Lossless
+Language,English
+Default,Yes
+Forced,No
+MD5 of the unencoded content,69EA98A4F58C61C359CB6D18E0E96420
+
+═══ EBUCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<ebucore:ebuCoreMain xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ebucore="urn:ebu:metadata-schema:ebucore" xmlns:xalan="http://xml.apache.org/xalan" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:ebu:metadata-schema:ebucore https://www.ebu.ch/metadata/schemas/EBUCore/20171009/ebucore.xsd" version="1.8" writingLibraryName="MediaInfoLib" writingLibraryVersion="@VERSION" dateLastModified="@TIME" timeLastModified="@TIME">
+	<ebucore:coreMetadata>
+		<ebucore:format>
+			<ebucore:audioFormat audioFormatName="FLAC">
+				<ebucore:audioEncoding />
+				<ebucore:codec>
+					<ebucore:codecIdentifier>
+						<dc:identifier>A_FLAC</dc:identifier>
+					</ebucore:codecIdentifier>
+				</ebucore:codec>
+				<ebucore:samplingRate>48000</ebucore:samplingRate>
+				<ebucore:sampleSize>24</ebucore:sampleSize>
+				<ebucore:bitRateMode>variable</ebucore:bitRateMode>
+				<ebucore:audioTrack trackId="1" trackLanguage="en" />
+				<ebucore:channels>2</ebucore:channels>
+				<ebucore:technicalAttributeString typeLabel="ChannelPositions">Front: L R</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="ChannelLayout">L R</ebucore:technicalAttributeString>
+			</ebucore:audioFormat>
+			<ebucore:containerFormat containerFormatName="Matroska" containerFormatVersionId="4" containerFormatId="5233100606242806050955395731361295">
+				<ebucore:containerEncoding formatLabel="Matroska" />
+				<ebucore:technicalAttributeString typeLabel="WritingApplication">make-samples 1.0</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="WritingLibrary">make-samples</ebucore:technicalAttributeString>
+			</ebucore:containerFormat>
+			<ebucore:duration>
+				<ebucore:normalPlayTime>PT1.000S</ebucore:normalPlayTime>
+			</ebucore:duration>
+			<ebucore:fileSize>20463</ebucore:fileSize>
+			<ebucore:fileName>flac.mka</ebucore:fileName>
+			<ebucore:locator>flac.mka</ebucore:locator>
+			<ebucore:technicalAttributeInteger typeLabel="OverallBitRate" unit="bps">163704</ebucore:technicalAttributeInteger>
+		</ebucore:format>
+	</ebucore:coreMetadata>
+</ebucore:ebuCoreMain>
+
+═══ EBUCore JSON ═══
+files: 1
+{
+	"ebucore:ebuCoreMain": {
+		"@version": "1.8",
+		"@writingLibraryName": "MediaInfoLib",
+		"@writingLibraryVersion": "@VERSION",
+		"@dateLastModified": "@TIME",
+		"@timeLastModified": "@TIME",
+		"ebucore:coreMetadata": [
+			{
+				"ebucore:format": [
+					{
+						"ebucore:audioFormat": [
+							{
+								"@audioFormatName": "FLAC",
+								"ebucore:audioEncoding": [
+									{
+									}
+								],
+								"ebucore:codec": [
+									{
+										"ebucore:codecIdentifier": [
+											{
+												"dc:identifier": [
+													{
+														"#value": "A_FLAC"
+													}
+												]
+											}
+										]
+									}
+								],
+								"ebucore:samplingRate": [
+									{
+										"#value": "48000"
+									}
+								],
+								"ebucore:sampleSize": [
+									{
+										"#value": "24"
+									}
+								],
+								"ebucore:bitRateMode": [
+									{
+										"#value": "variable"
+									}
+								],
+								"ebucore:audioTrack": [
+									{
+										"@trackId": "1",
+										"@trackLanguage": "en"
+									}
+								],
+								"ebucore:channels": [
+									{
+										"#value": "2"
+									}
+								],
+								"ebucore:technicalAttributeString": [
+									{
+										"@typeLabel": "ChannelPositions",
+										"#value": "Front: L R"
+									},
+									{
+										"@typeLabel": "ChannelLayout",
+										"#value": "L R"
+									}
+								]
+							}
+						],
+						"ebucore:containerFormat": [
+							{
+								"@containerFormatName": "Matroska",
+								"@containerFormatVersionId": "4",
+								"@containerFormatId": "5233100606242806050955395731361295",
+								"ebucore:containerEncoding": [
+									{
+										"@formatLabel": "Matroska"
+									}
+								],
+								"ebucore:technicalAttributeString": [
+									{
+										"@typeLabel": "WritingApplication",
+										"#value": "make-samples 1.0"
+									},
+									{
+										"@typeLabel": "WritingLibrary",
+										"#value": "make-samples"
+									}
+								]
+							}
+						],
+						"ebucore:duration": [
+							{
+								"ebucore:normalPlayTime": [
+									{
+										"#value": "PT1.000S"
+									}
+								]
+							}
+						],
+						"ebucore:fileSize": [
+							{
+								"#value": "20463"
+							}
+						],
+						"ebucore:fileName": [
+							{
+								"#value": "flac.mka"
+							}
+						],
+						"ebucore:locator": [
+							{
+								"#value": "flac.mka"
+							}
+						],
+						"ebucore:technicalAttributeInteger": [
+							{
+								"@typeLabel": "OverallBitRate",
+								"@unit": "bps",
+								"#value": "163704"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}
+
+═══ FIMS ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated by MediaInfoLib - v@VERSION -->
+<!-- Based on EBUCore -->
+<!-- Preliminary version (not for production) -->
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<bms:bmContent xmlns:desc="http://description.fims.tv" xmlns:tim="http://baseTime.fims.tv"
+    xmlns:bms="http://base.fims.tv" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://base.fims.tv https://mediaarea.net/temp/baseMediaService-V1_3_0.xsd">
+	<bms:resourceID/>
+	<bms:bmContentFormats>
+		<bms:bmContentFormat>
+			<bms:resourceID/>
+			<bms:resourceCreationDate>Z</bms:resourceCreationDate>
+			<bms:bmEssenceLocators>
+				<bms:bmEssenceLocator xsi:type="bms:EssencePlaceholderLocatorType">
+					<bms:resourceID/>
+					<bms:locatorInfo>flac.mka</bms:locatorInfo>
+				</bms:bmEssenceLocator>
+			</bms:bmEssenceLocators>
+			<bms:formatCollection>
+				<bms:audioFormat>
+					<bms:resourceID/>
+					<bms:technicalAttribute formatLabel="string" typeLabel="ChannelPositions">Front: L R</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="ChannelLayout">L R</bms:technicalAttribute>
+					<bms:samplingRate>48000</bms:samplingRate>
+					<bms:audioEncoding typeLabel="">
+						<bms:family>FLAC</bms:family>
+						<!-- <dc:identifier>A_FLAC</dc:identifier> -->
+					</bms:audioEncoding>
+					<bms:audioTrack trackLanguage="en"/> <!-- trackId="1" -->
+					<bms:channels>2</bms:channels>
+					<bms:bitRateMode>variable</bms:bitRateMode>
+					<bms:sampleSize>24</bms:sampleSize>
+				</bms:audioFormat>
+				<bms:containerFormat>
+					<bms:resourceID/>
+					<bms:technicalAttribute formatLabel="string" typeLabel="WritingApplication">make-samples 1.0</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="WritingLibrary">make-samples</bms:technicalAttribute>
+					<bms:containerFormat formatLabel="Matroska"/>
+				</bms:containerFormat>
+			</bms:formatCollection>
+			<bms:duration>
+				<tim:normalPlayTime>PT1.000S</tim:normalPlayTime>
+			</bms:duration>
+			<bms:packageSize>20463</bms:packageSize>
+		</bms:bmContentFormat>
+	</bms:bmContentFormats>
+	<bms:descriptions>
+		<bms:description>
+			<bms:resourceID/>
+			<desc:bmContentDescription>
+			</desc:bmContentDescription>
+		</bms:description>
+	</bms:descriptions>
+</bms:bmContent>
+
+═══ MPEG-7 ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mpeg7:Mpeg7 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mpeg:mpeg7:schema:2004" xmlns:mpeg7="urn:mpeg:mpeg7:schema:2004" xsi:schemaLocation="urn:mpeg:mpeg7:schema:2004 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-7_schema_files/mpeg7-v2.xsd">
+	<mpeg7:DescriptionMetadata>
+		<mpeg7:PrivateIdentifier>flac.mka</mpeg7:PrivateIdentifier>
+		<mpeg7:CreationTime>@TIME</mpeg7:CreationTime>
+		<mpeg7:Instrument>
+			<mpeg7:Tool>
+				<mpeg7:Name>MediaInfoLib - v@VERSION</mpeg7:Name>
+			</mpeg7:Tool>
+		</mpeg7:Instrument>
+	</mpeg7:DescriptionMetadata>
+	<mpeg7:Description xsi:type="ContentEntityType">
+		<mpeg7:MultimediaContent xsi:type="AudioType">
+			<mpeg7:Audio>
+				<mpeg7:MediaInformation>
+					<mpeg7:MediaProfile>
+						<mpeg7:MediaFormat>
+							<mpeg7:Content href="urn:mpeg:mpeg7:cs:ContentCS:2001:1">
+								<mpeg7:Name xml:lang="en">Audio</mpeg7:Name>
+							</mpeg7:Content>
+							<mpeg7:FileFormat href="urn:x-mpeg7-mediainfo:cs:FileFormatCS:2009:unknown">
+								<mpeg7:Name xml:lang="en">Matroska</mpeg7:Name>
+							</mpeg7:FileFormat>
+							<mpeg7:FileSize>20463</mpeg7:FileSize>
+							<mpeg7:BitRate variable="true">163704</mpeg7:BitRate>
+							<mpeg7:AudioCoding>
+								<!-- StreamID: 1 -->
+								<mpeg7:Format href="urn:x-mpeg7-mediainfo:cs:AudioCodingFormatCS:2009:52">
+									<mpeg7:Name xml:lang="en">FLAC</mpeg7:Name>
+								</mpeg7:Format>
+								<mpeg7:AudioChannels>2</mpeg7:AudioChannels>
+								<mpeg7:Sample rate="48000" bitsPer="24" />
+								<mpeg7:Presentation href="urn:mpeg:mpeg7:cs:AudioPresentationCS:2001:3">
+									<mpeg7:Name xml:lang="en">stereo</mpeg7:Name>
+								</mpeg7:Presentation>
+								<!-- Language: en -->
+							</mpeg7:AudioCoding>
+						</mpeg7:MediaFormat>
+					</mpeg7:MediaProfile>
+				</mpeg7:MediaInformation>
+				<mpeg7:CreationInformation>
+					<mpeg7:Creation>
+						<mpeg7:Title>flac.mka</mpeg7:Title>
+						<mpeg7:CreationTool>
+							<mpeg7:Tool>
+								<!-- Writing application -->
+								<mpeg7:Name>make-samples 1.0</mpeg7:Name>
+							</mpeg7:Tool>
+						</mpeg7:CreationTool>
+					</mpeg7:Creation>
+					<mpeg7:Classification>
+						<mpeg7:Language>en</mpeg7:Language>
+					</mpeg7:Classification>
+				</mpeg7:CreationInformation>
+				<mpeg7:MediaTime>
+					<mpeg7:MediaTimePoint>T00:00:00</mpeg7:MediaTimePoint>
+					<mpeg7:MediaDuration>PT0H0M1S0N48000F</mpeg7:MediaDuration>
+				</mpeg7:MediaTime>
+			</mpeg7:Audio>
+		</mpeg7:MultimediaContent>
+	</mpeg7:Description>
+</mpeg7:Mpeg7>
+
+═══ PBCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<pbcoreInstantiationDocument xsi:schemaLocation="http://www.pbcore.org/PBCore/PBCoreNamespace.html https://raw.githubusercontent.com/WGBH/PBCore_2.1/master/pbcore-2.1.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.pbcore.org/PBCore/PBCoreNamespace.html">
+	<instantiationIdentifier source="File Name">flac.mka</instantiationIdentifier>
+	<instantiationIdentifier source="SegmentUID">5233100606242806050955395731361295</instantiationIdentifier>
+	<instantiationDate dateType="file modification">2026-01-02T03:04:05Z</instantiationDate>
+	<instantiationDigital>audio/x-matroska</instantiationDigital>
+	<instantiationStandard annotation="Version 4">Matroska</instantiationStandard>
+	<instantiationLocation>flac.mka</instantiationLocation>
+	<instantiationMediaType>Sound</instantiationMediaType>
+	<instantiationFileSize unitsOfMeasure="byte">20463</instantiationFileSize>
+	<instantiationDuration>00:00:01.000</instantiationDuration>
+	<instantiationDataRate unitsOfMeasure="bit/second" annotation="VBR">163704</instantiationDataRate>
+	<instantiationTracks>1</instantiationTracks>
+	<instantiationChannelConfiguration>Track 1: 2 channels (L R)</instantiationChannelConfiguration>
+	<instantiationEssenceTrack>
+		<essenceTrackType>Audio</essenceTrackType>
+		<essenceTrackIdentifier source="ID" annotation="default:Yes forced:No">1</essenceTrackIdentifier>
+		<essenceTrackIdentifier source="UniqueID">1001</essenceTrackIdentifier>
+		<essenceTrackIdentifier source="StreamKindID (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackIdentifier source="StreamOrder (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackEncoding source="codecid" ref="A_FLAC" annotation="compression_mode:Lossless">FLAC</essenceTrackEncoding>
+		<essenceTrackSamplingRate unitsOfMeasure="Hz">48000</essenceTrackSamplingRate>
+		<essenceTrackBitDepth>24</essenceTrackBitDepth>
+		<essenceTrackTimeStart source="Container">00:00:00.000</essenceTrackTimeStart>
+		<essenceTrackDuration>00:00:01.000</essenceTrackDuration>
+		<essenceTrackLanguage>eng</essenceTrackLanguage>
+		<essenceTrackAnnotation annotationType="MD5_Unencoded">69EA98A4F58C61C359CB6D18E0E96420</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="SamplingCount_Source">General_Duration</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Duration_Source">General_Duration</essenceTrackAnnotation>
+	</instantiationEssenceTrack>
+	<instantiationAnnotation annotationType="Audio_Channels_Total">2</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date">2026-01-02 03:04:05 UTC</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date_Local">2026-01-02 03:04:05</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Encoded_Application">make-samples 1.0</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Encoded_Application_Name">make-samples</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Encoded_Application_Version">1.0</instantiationAnnotation>
+	<instantiationAnnotation annotationType="Encoded_Library">make-samples</instantiationAnnotation>
+</pbcoreInstantiationDocument>
+
+═══ NISO ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mix:mix xmlns:mix="http://www.loc.gov/mix/v20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/mix/v20 http://www.loc.gov/standards/mix/mix20/mix20.xsd" />
+
+═══ revtmd ═══
+files: 1
+reVTMD is disabled due to its non-free licensing.
+
+═══ Graph ═══
+files: 1
+graph {
+    color="#1565c0"
+    fontcolor="#1565c0"
+    labelloc=t
+    label=<<b>flac.mka</b>>
+    message [shape=plaintext, fontcolor="#1565c0", label=<<b>Graphs are currently available for AC-4, MPEG-H, Dolby ED2, IAB and ADM formats.</b>>]
+}
+

@@ -1,0 +1,978 @@
+═══ Text ═══
+files: 1
+General
+Complete name                            : he_aac.m4a
+Format                                   : MP4
+Format profile                           : Apple audio with iTunes info
+Codec ID                                 : M4A  (M4A /mp42/isom)
+File size                                : 7.74 KiB
+Duration                                 : 1 s 109 ms
+Overall bit rate mode                    : Variable
+Overall bit rate                         : 57.2 kb/s
+Encoded date                             : 2026-12-21 06:22:56 UTC
+Tagged date                              : 2026-12-21 06:22:56 UTC
+
+Audio
+ID                                       : 1
+Format                                   : AAC LC SBR
+Format/Info                              : Advanced Audio Codec Low Complexity with Spectral Band Replication
+Commercial name                          : HE-AAC
+Format settings                          : Explicit
+Codec ID                                 : mp4a-40-2
+Duration                                 : 1 s 109 ms
+Bit rate mode                            : Variable
+Bit rate                                 : 27.6 kb/s
+Nominal bit rate                         : 64.0 kb/s
+Maximum bit rate                         : 17.4 kb/s
+Channel(s)                               : 2 channels
+Channel layout                           : L R
+Sampling rate                            : 48.0 kHz
+Frame rate                               : 23.438 FPS (2048 SPF)
+Compression mode                         : Lossy
+Stream size                              : 3.74 KiB (48%)
+Language                                 : English
+Encoded date                             : 2026-12-21 06:22:56 UTC
+Tagged date                              : 2026-12-21 06:22:56 UTC
+
+═══ Text complete ═══
+files: 1
+General
+Count                                    : 360
+Count of stream of this kind             : 1
+Kind of stream                           : General
+Kind of stream                           : General
+Stream identifier                        : 0
+Count of audio streams                   : 1
+Audio formats                            : AAC LC SBR
+Audio formats (with hints)               : AAC LC SBR
+Audio codecs                             : AAC LC SBR
+Audio languages                          : English
+Total audio channels                     : 2
+Complete name                            : he_aac.m4a
+File name extension                      : he_aac.m4a
+File name                                : he_aac
+File extension                           : m4a
+Format                                   : MP4
+Format                                   : MP4
+Format/Extensions usually used           : mp4 m4v m4a m4b m4p m4r aax ismv isma ismt uvu 3gp 3gpp 3ga 3gpa 3g2 3gpp2 k3g cmfv cmfa cmft cmfm f4v f4p f4a f4b f4f
+Commercial name                          : MP4
+Format profile                           : Apple audio with iTunes info
+Internet media type                      : audio/mp4
+Codec ID                                 : M4A 
+Codec ID                                 : M4A  (M4A /mp42/isom)
+Codec ID/Url                             : http://www.apple.com/itunes/
+CodecID_Compatible                       : M4A /mp42/isom
+File size                                : 7926
+File size                                : 7.74 KiB
+File size                                : 8 KiB
+File size                                : 7.7 KiB
+File size                                : 7.74 KiB
+File size                                : 7.740 KiB
+Duration                                 : 1109
+Duration                                 : 1 s 109 ms
+Duration                                 : 1 s 109 ms
+Duration                                 : 1 s 109 ms
+Duration                                 : 00:00:01.109
+Duration                                 : 00:00:01.109
+Overall bit rate mode                    : VBR
+Overall bit rate mode                    : Variable
+Overall bit rate                         : 57176
+Overall bit rate                         : 57.2 kb/s
+Stream size                              : 4096
+Stream size                              : 4.00 KiB (52%)
+Stream size                              : 4 KiB
+Stream size                              : 4.0 KiB
+Stream size                              : 4.00 KiB
+Stream size                              : 4.000 KiB
+Stream size                              : 4.00 KiB (52%)
+Proportion of this stream                : 0.51678
+HeaderSize                               : 4088
+DataSize                                 : 3838
+FooterSize                               : 0
+Is streamable                            : Yes
+Encoded date                             : 2026-12-21 06:22:56 UTC
+Tagged date                              : 2026-12-21 06:22:56 UTC
+File creation date                       : 2026-01-02 03:04:05 UTC
+File creation date (local)               : 2026-01-02 03:04:05
+File last modification date              : 2026-01-02 03:04:05 UTC
+File last modification date (local)      : 2026-01-02 03:04:05
+
+Audio
+Count                                    : 285
+Count of stream of this kind             : 1
+Kind of stream                           : Audio
+Kind of stream                           : Audio
+Stream identifier                        : 0
+Stream order                             : 0
+ID                                       : 1
+ID                                       : 1
+Format                                   : AAC
+Format                                   : AAC LC SBR
+Format/Info                              : Advanced Audio Codec Low Complexity with Spectral Band Replication
+Commercial name                          : HE-AAC
+Commercial name                          : HE-AAC
+Format settings                          : Explicit
+Format settings, SBR                     : Yes (Explicit)
+Format settings, SBR                     : Yes (Explicit)
+Additional features                      : LC SBR
+Codec ID                                 : mp4a-40-2
+Duration                                 : 1109
+Duration                                 : 1 s 109 ms
+Duration                                 : 1 s 109 ms
+Duration                                 : 1 s 109 ms
+Duration                                 : 00:00:01.109
+Duration                                 : 00:00:01.109
+Bit rate mode                            : VBR
+Bit rate mode                            : Variable
+Bit rate                                 : 27628
+Bit rate                                 : 27.6 kb/s
+Nominal bit rate                         : 64000
+Nominal bit rate                         : 64.0 kb/s
+Maximum bit rate                         : 17440
+Maximum bit rate                         : 17.4 kb/s
+Channel(s)                               : 2
+Channel(s)                               : 2 channels
+Channel positions                        : Front: L R
+Channel positions                        : 2/0/0
+Channel layout                           : L R
+Samples per frame                        : 2048
+Sampling rate                            : 48000
+Sampling rate                            : 48.0 kHz
+Samples count                            : 53232
+Frame rate                               : 23.438
+Frame rate                               : 23.438 FPS (2048 SPF)
+Frame count                              : 26
+Compression mode                         : Lossy
+Compression mode                         : Lossy
+Stream size                              : 3830
+Stream size                              : 3.74 KiB (48%)
+Stream size                              : 4 KiB
+Stream size                              : 3.7 KiB
+Stream size                              : 3.74 KiB
+Stream size                              : 3.740 KiB
+Stream size                              : 3.74 KiB (48%)
+Proportion of this stream                : 0.48322
+Language                                 : en
+Language                                 : English
+Language                                 : English
+Language                                 : en
+Language                                 : eng
+Language                                 : en
+Encoded date                             : 2026-12-21 06:22:56 UTC
+Tagged date                              : 2026-12-21 06:22:56 UTC
+
+═══ HTML ═══
+files: 1
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediaInfo</title>
+    <style>
+      :root { color-scheme: var(--color-scheme, light); }
+      @media (prefers-color-scheme: dark) {
+        :root { --color-scheme: dark; --border-color: blue; }
+      }
+      table { width: 100%; padding: 2px; border-spacing: 2px; border:1px solid var(--border-color, navy); margin-bottom: 18px; }
+      td.Prefix { width: 25vw; min-width: 150px; max-width: 500px; font-style: italic; }
+      h2 { margin-top: 0px; }
+      .cover-image {
+        height: 100px;
+        width: auto;
+        cursor: pointer;
+      }
+      .overlay-sheet {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+        cursor: pointer;
+      }
+      .overlay-image {
+        max-width: 90vw;
+        max-height: 90vh;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <td colspan="2"><h2>General</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">Complete name :</td>
+        <td>he_aac.m4a</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>MP4</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format profile :</td>
+        <td>Apple audio with iTunes info</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID :</td>
+        <td>M4A &nbsp;(M4A /mp42/isom)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">File size :</td>
+        <td>7.74 KiB</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>1 s 109 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate mode :</td>
+        <td>Variable</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Overall bit rate :</td>
+        <td>57.2 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Encoded date :</td>
+        <td>2026-12-21 06:22:56 UTC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Tagged date :</td>
+        <td>2026-12-21 06:22:56 UTC</td>
+      </tr>
+    </table>
+    <table>
+      <tr>
+        <td colspan="2"><h2>Audio</h2></td>
+      </tr>
+      <tr>
+        <td class="Prefix">ID :</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format :</td>
+        <td>AAC LC SBR</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format/Info :</td>
+        <td>Advanced Audio Codec Low Complexity with Spectral Band Replication</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Commercial name :</td>
+        <td>HE-AAC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Format settings :</td>
+        <td>Explicit</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Codec ID :</td>
+        <td>mp4a-40-2</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Duration :</td>
+        <td>1 s 109 ms</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit rate mode :</td>
+        <td>Variable</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Bit rate :</td>
+        <td>27.6 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Nominal bit rate :</td>
+        <td>64.0 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Maximum bit rate :</td>
+        <td>17.4 kb/s</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Channel(s) :</td>
+        <td>2 channels</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Channel layout :</td>
+        <td>L R</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Sampling rate :</td>
+        <td>48.0 kHz</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Frame rate :</td>
+        <td>23.438 FPS (2048 SPF)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Compression mode :</td>
+        <td>Lossy</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Stream size :</td>
+        <td>3.74 KiB (48%)</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Language :</td>
+        <td>English</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Encoded date :</td>
+        <td>2026-12-21 06:22:56 UTC</td>
+      </tr>
+      <tr>
+        <td class="Prefix">Tagged date :</td>
+        <td>2026-12-21 06:22:56 UTC</td>
+      </tr>
+    </table>
+    <div id="overlaySheet" class="overlay-sheet">
+      <img id="overlayImg" class="overlay-image" alt="Cover image" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+    </div>
+    <script>
+      document.addEventListener('click', function(event) {
+        const target = event.target;
+        const overlaySheet = document.getElementById('overlaySheet');
+        const overlayImg = document.getElementById('overlayImg');
+        if (target.classList.contains('cover-image')) {
+          overlayImg.src = target.src;
+          overlaySheet.style.display = 'flex';
+        }
+        else {
+          overlaySheet.style.display = 'none';
+        }
+      });
+    </script>
+  </body>
+</html>
+
+═══ Summary ═══
+files: 1
+MP4 (Apple audio with iTunes info): 7.74 KiB, 1 s 109 msEnglish, 27.6 kb/s (64.0 kb/s), 48.0 kHz, 2 channels, AAC LC SBR (Explicit) (HE-AAC)
+
+═══ XML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="he_aac.m4a">
+<track type="General">
+<AudioCount>1</AudioCount>
+<FileExtension>m4a</FileExtension>
+<Format>MP4</Format>
+<Format_Profile>Apple audio with iTunes info</Format_Profile>
+<CodecID>M4A </CodecID>
+<CodecID_Compatible>M4A /mp42/isom</CodecID_Compatible>
+<FileSize>7926</FileSize>
+<Duration>1.109</Duration>
+<OverallBitRate_Mode>VBR</OverallBitRate_Mode>
+<OverallBitRate>57176</OverallBitRate>
+<StreamSize>4096</StreamSize>
+<HeaderSize>4088</HeaderSize>
+<DataSize>3838</DataSize>
+<FooterSize>0</FooterSize>
+<IsStreamable>Yes</IsStreamable>
+<Encoded_Date>2026-12-21 06:22:56 UTC</Encoded_Date>
+<Tagged_Date>2026-12-21 06:22:56 UTC</Tagged_Date>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Audio">
+<StreamOrder>0</StreamOrder>
+<ID>1</ID>
+<Format>AAC</Format>
+<Format_Commercial_IfAny>HE-AAC</Format_Commercial_IfAny>
+<Format_Settings_SBR>Yes (Explicit)</Format_Settings_SBR>
+<Format_AdditionalFeatures>LC SBR</Format_AdditionalFeatures>
+<CodecID>mp4a-40-2</CodecID>
+<Duration>1.109</Duration>
+<BitRate_Mode>VBR</BitRate_Mode>
+<BitRate>27628</BitRate>
+<BitRate_Nominal>64000</BitRate_Nominal>
+<BitRate_Maximum>17440</BitRate_Maximum>
+<Channels>2</Channels>
+<ChannelPositions>Front: L R</ChannelPositions>
+<ChannelLayout>L R</ChannelLayout>
+<SamplesPerFrame>2048</SamplesPerFrame>
+<SamplingRate>48000</SamplingRate>
+<SamplingCount>53232</SamplingCount>
+<FrameRate>23.438</FrameRate>
+<FrameCount>26</FrameCount>
+<Compression_Mode>Lossy</Compression_Mode>
+<StreamSize>3830</StreamSize>
+<Language>en</Language>
+<Encoded_Date>2026-12-21 06:22:56 UTC</Encoded_Date>
+<Tagged_Date>2026-12-21 06:22:56 UTC</Tagged_Date>
+</track>
+</media>
+</MediaInfo>
+
+═══ MIXML ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<MediaInfo
+    xmlns="https://mediaarea.net/mediainfo"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://mediaarea.net/mediainfo https://mediaarea.net/mediainfo/mediainfo_2_0.xsd"
+    version="2.0">
+<creatingLibrary version="@VERSION" url="https://mediaarea.net/MediaInfo">MediaInfoLib</creatingLibrary>
+<media ref="he_aac.m4a">
+<track type="General">
+<AudioCount>1</AudioCount>
+<FileExtension>m4a</FileExtension>
+<Format>MP4</Format>
+<Format_Profile>Apple audio with iTunes info</Format_Profile>
+<CodecID>M4A </CodecID>
+<CodecID_Compatible>M4A /mp42/isom</CodecID_Compatible>
+<FileSize>7926</FileSize>
+<Duration>1.109</Duration>
+<OverallBitRate_Mode>VBR</OverallBitRate_Mode>
+<OverallBitRate>57176</OverallBitRate>
+<StreamSize>4096</StreamSize>
+<HeaderSize>4088</HeaderSize>
+<DataSize>3838</DataSize>
+<FooterSize>0</FooterSize>
+<IsStreamable>Yes</IsStreamable>
+<Encoded_Date>2026-12-21 06:22:56 UTC</Encoded_Date>
+<Tagged_Date>2026-12-21 06:22:56 UTC</Tagged_Date>
+<File_Created_Date>2026-01-02 03:04:05 UTC</File_Created_Date>
+<File_Created_Date_Local>2026-01-02 03:04:05</File_Created_Date_Local>
+<File_Modified_Date>2026-01-02 03:04:05 UTC</File_Modified_Date>
+<File_Modified_Date_Local>2026-01-02 03:04:05</File_Modified_Date_Local>
+</track>
+<track type="Audio">
+<StreamOrder>0</StreamOrder>
+<ID>1</ID>
+<Format>AAC</Format>
+<Format_Commercial_IfAny>HE-AAC</Format_Commercial_IfAny>
+<Format_Settings_SBR>Yes (Explicit)</Format_Settings_SBR>
+<Format_AdditionalFeatures>LC SBR</Format_AdditionalFeatures>
+<CodecID>mp4a-40-2</CodecID>
+<Duration>1.109</Duration>
+<BitRate_Mode>VBR</BitRate_Mode>
+<BitRate>27628</BitRate>
+<BitRate_Nominal>64000</BitRate_Nominal>
+<BitRate_Maximum>17440</BitRate_Maximum>
+<Channels>2</Channels>
+<ChannelPositions>Front: L R</ChannelPositions>
+<ChannelLayout>L R</ChannelLayout>
+<SamplesPerFrame>2048</SamplesPerFrame>
+<SamplingRate>48000</SamplingRate>
+<SamplingCount>53232</SamplingCount>
+<FrameRate>23.438</FrameRate>
+<FrameCount>26</FrameCount>
+<Compression_Mode>Lossy</Compression_Mode>
+<StreamSize>3830</StreamSize>
+<Language>en</Language>
+<Encoded_Date>2026-12-21 06:22:56 UTC</Encoded_Date>
+<Tagged_Date>2026-12-21 06:22:56 UTC</Tagged_Date>
+</track>
+</media>
+</MediaInfo>
+
+═══ JSON ═══
+files: 1
+{
+"creatingLibrary":{"name":"MediaInfoLib","version":"@VERSION","url":"https://mediaarea.net/MediaInfo"},
+"media":{"@ref":"he_aac.m4a","track":[{"@type":"General","AudioCount":"1",
+"FileExtension":"m4a",
+"Format":"MP4",
+"Format_Profile":"Apple audio with iTunes info",
+"CodecID":"M4A ",
+"CodecID_Compatible":"M4A /mp42/isom",
+"FileSize":"7926",
+"Duration":"1.109",
+"OverallBitRate_Mode":"VBR",
+"OverallBitRate":"57176",
+"StreamSize":"4096",
+"HeaderSize":"4088",
+"DataSize":"3838",
+"FooterSize":"0",
+"IsStreamable":"Yes",
+"Encoded_Date":"2026-12-21 06:22:56 UTC",
+"Tagged_Date":"2026-12-21 06:22:56 UTC",
+"File_Created_Date":"2026-01-02 03:04:05 UTC",
+"File_Created_Date_Local":"2026-01-02 03:04:05",
+"File_Modified_Date":"2026-01-02 03:04:05 UTC",
+"File_Modified_Date_Local":"2026-01-02 03:04:05"},{"@type":"Audio","StreamOrder":"0",
+"ID":"1",
+"Format":"AAC",
+"Format_Commercial_IfAny":"HE-AAC",
+"Format_Settings_SBR":"Yes (Explicit)",
+"Format_AdditionalFeatures":"LC SBR",
+"CodecID":"mp4a-40-2",
+"Duration":"1.109",
+"BitRate_Mode":"VBR",
+"BitRate":"27628",
+"BitRate_Nominal":"64000",
+"BitRate_Maximum":"17440",
+"Channels":"2",
+"ChannelPositions":"Front: L R",
+"ChannelLayout":"L R",
+"SamplesPerFrame":"2048",
+"SamplingRate":"48000",
+"SamplingCount":"53232",
+"FrameRate":"23.438",
+"FrameCount":"26",
+"Compression_Mode":"Lossy",
+"StreamSize":"3830",
+"Language":"en",
+"Encoded_Date":"2026-12-21 06:22:56 UTC",
+"Tagged_Date":"2026-12-21 06:22:56 UTC"}]}
+}
+
+═══ CSV ═══
+files: 1
+General
+Complete name,he_aac.m4a
+Format,MP4
+Format profile,Apple audio with iTunes info
+Codec ID,M4A  (M4A /mp42/isom)
+File size,7.74 KiB
+Duration,1 s 109 ms
+Overall bit rate mode,Variable
+Overall bit rate,57.2 kb/s
+Encoded date,2026-12-21 06:22:56 UTC
+Tagged date,2026-12-21 06:22:56 UTC
+
+Audio
+ID,1
+Format,AAC LC SBR
+Format/Info,Advanced Audio Codec Low Complexity with Spectral Band Replication
+Commercial name,HE-AAC
+Format settings,Explicit
+Codec ID,mp4a-40-2
+Duration,1 s 109 ms
+Bit rate mode,Variable
+Bit rate,27.6 kb/s
+Nominal bit rate,64.0 kb/s
+Maximum bit rate,17.4 kb/s
+Channel(s),2 channels
+Channel layout,L R
+Sampling rate,48.0 kHz
+Frame rate,23.438 FPS (2048 SPF)
+Compression mode,Lossy
+Stream size,3.74 KiB (48%)
+Language,English
+Encoded date,2026-12-21 06:22:56 UTC
+Tagged date,2026-12-21 06:22:56 UTC
+
+═══ EBUCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<ebucore:ebuCoreMain xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ebucore="urn:ebu:metadata-schema:ebucore" xmlns:xalan="http://xml.apache.org/xalan" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:ebu:metadata-schema:ebucore https://www.ebu.ch/metadata/schemas/EBUCore/20171009/ebucore.xsd" version="1.8" writingLibraryName="MediaInfoLib" writingLibraryVersion="@VERSION" dateLastModified="@TIME" timeLastModified="@TIME">
+	<ebucore:coreMetadata>
+		<ebucore:format>
+			<ebucore:audioFormat audioFormatName="AAC">
+				<ebucore:audioEncoding />
+				<ebucore:codec>
+					<ebucore:codecIdentifier>
+						<dc:identifier>mp4a-40-2</dc:identifier>
+					</ebucore:codecIdentifier>
+					<ebucore:name>HE-AAC</ebucore:name>
+				</ebucore:codec>
+				<ebucore:samplingRate>48000</ebucore:samplingRate>
+				<ebucore:bitRate>27628</ebucore:bitRate>
+				<ebucore:bitRateMax>17440</ebucore:bitRateMax>
+				<ebucore:bitRateMode>variable</ebucore:bitRateMode>
+				<ebucore:audioTrack trackId="1" trackLanguage="en" />
+				<ebucore:channels>2</ebucore:channels>
+				<ebucore:technicalAttributeString typeLabel="ChannelPositions">Front: L R</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeString typeLabel="ChannelLayout">L R</ebucore:technicalAttributeString>
+				<ebucore:technicalAttributeInteger typeLabel="StreamSize" unit="byte">3830</ebucore:technicalAttributeInteger>
+			</ebucore:audioFormat>
+			<ebucore:containerFormat containerFormatName="MP4">
+				<ebucore:containerEncoding formatLabel="MP4" />
+				<ebucore:codec>
+					<ebucore:codecIdentifier>
+						<dc:identifier>M4A </dc:identifier>
+					</ebucore:codecIdentifier>
+				</ebucore:codec>
+				<ebucore:technicalAttributeString typeLabel="FormatProfile">Apple audio with iTunes info</ebucore:technicalAttributeString>
+			</ebucore:containerFormat>
+			<ebucore:duration>
+				<ebucore:normalPlayTime>PT1.109S</ebucore:normalPlayTime>
+			</ebucore:duration>
+			<ebucore:fileSize>7926</ebucore:fileSize>
+			<ebucore:fileName>he_aac.m4a</ebucore:fileName>
+			<ebucore:locator>he_aac.m4a</ebucore:locator>
+			<ebucore:technicalAttributeInteger typeLabel="OverallBitRate" unit="bps">57176</ebucore:technicalAttributeInteger>
+			<ebucore:dateCreated startDate="2026-12-21" startTime="06:22:56" />
+			<ebucore:dateModified startDate="2026-12-21" startTime="06:22:56" />
+		</ebucore:format>
+	</ebucore:coreMetadata>
+</ebucore:ebuCoreMain>
+
+═══ EBUCore JSON ═══
+files: 1
+{
+	"ebucore:ebuCoreMain": {
+		"@version": "1.8",
+		"@writingLibraryName": "MediaInfoLib",
+		"@writingLibraryVersion": "@VERSION",
+		"@dateLastModified": "@TIME",
+		"@timeLastModified": "@TIME",
+		"ebucore:coreMetadata": [
+			{
+				"ebucore:format": [
+					{
+						"ebucore:audioFormat": [
+							{
+								"@audioFormatName": "AAC",
+								"ebucore:audioEncoding": [
+									{
+									}
+								],
+								"ebucore:codec": [
+									{
+										"ebucore:codecIdentifier": [
+											{
+												"dc:identifier": [
+													{
+														"#value": "mp4a-40-2"
+													}
+												]
+											}
+										],
+										"ebucore:name": [
+											{
+												"#value": "HE-AAC"
+											}
+										]
+									}
+								],
+								"ebucore:samplingRate": [
+									{
+										"#value": "48000"
+									}
+								],
+								"ebucore:bitRate": [
+									{
+										"#value": "27628"
+									}
+								],
+								"ebucore:bitRateMax": [
+									{
+										"#value": "17440"
+									}
+								],
+								"ebucore:bitRateMode": [
+									{
+										"#value": "variable"
+									}
+								],
+								"ebucore:audioTrack": [
+									{
+										"@trackId": "1",
+										"@trackLanguage": "en"
+									}
+								],
+								"ebucore:channels": [
+									{
+										"#value": "2"
+									}
+								],
+								"ebucore:technicalAttributeString": [
+									{
+										"@typeLabel": "ChannelPositions",
+										"#value": "Front: L R"
+									},
+									{
+										"@typeLabel": "ChannelLayout",
+										"#value": "L R"
+									}
+								],
+								"ebucore:technicalAttributeInteger": [
+									{
+										"@typeLabel": "StreamSize",
+										"@unit": "byte",
+										"#value": "3830"
+									}
+								]
+							}
+						],
+						"ebucore:containerFormat": [
+							{
+								"@containerFormatName": "MP4",
+								"ebucore:containerEncoding": [
+									{
+										"@formatLabel": "MP4"
+									}
+								],
+								"ebucore:codec": [
+									{
+										"ebucore:codecIdentifier": [
+											{
+												"dc:identifier": [
+													{
+														"#value": "M4A "
+													}
+												]
+											}
+										]
+									}
+								],
+								"ebucore:technicalAttributeString": [
+									{
+										"@typeLabel": "FormatProfile",
+										"#value": "Apple audio with iTunes info"
+									}
+								]
+							}
+						],
+						"ebucore:duration": [
+							{
+								"ebucore:normalPlayTime": [
+									{
+										"#value": "PT1.109S"
+									}
+								]
+							}
+						],
+						"ebucore:fileSize": [
+							{
+								"#value": "7926"
+							}
+						],
+						"ebucore:fileName": [
+							{
+								"#value": "he_aac.m4a"
+							}
+						],
+						"ebucore:locator": [
+							{
+								"#value": "he_aac.m4a"
+							}
+						],
+						"ebucore:technicalAttributeInteger": [
+							{
+								"@typeLabel": "OverallBitRate",
+								"@unit": "bps",
+								"#value": "57176"
+							}
+						],
+						"ebucore:dateCreated": [
+							{
+								"@startDate": "2026-12-21",
+								"@startTime": "06:22:56"
+							}
+						],
+						"ebucore:dateModified": [
+							{
+								"@startDate": "2026-12-21",
+								"@startTime": "06:22:56"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}
+
+═══ FIMS ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated by MediaInfoLib - v@VERSION -->
+<!-- Based on EBUCore -->
+<!-- Preliminary version (not for production) -->
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<bms:bmContent xmlns:desc="http://description.fims.tv" xmlns:tim="http://baseTime.fims.tv"
+    xmlns:bms="http://base.fims.tv" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://base.fims.tv https://mediaarea.net/temp/baseMediaService-V1_3_0.xsd">
+	<bms:resourceID/>
+	<bms:bmContentFormats>
+		<bms:bmContentFormat>
+			<bms:resourceID/>
+			<bms:resourceModifiedDate>2026-12-21T06:22:56ZZ</bms:resourceModifiedDate>
+			<bms:bmEssenceLocators>
+				<bms:bmEssenceLocator xsi:type="bms:EssencePlaceholderLocatorType">
+					<bms:resourceID/>
+					<bms:locatorInfo>he_aac.m4a</bms:locatorInfo>
+				</bms:bmEssenceLocator>
+			</bms:bmEssenceLocators>
+			<bms:formatCollection>
+				<bms:audioFormat>
+					<bms:resourceID/>
+					<bms:technicalAttribute formatLabel="string" typeLabel="ChannelPositions">Front: L R</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="ChannelLayout">L R</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="integer" typeLabel="StreamSize" unit="byte">3830</bms:technicalAttribute>
+					<bms:samplingRate>48000</bms:samplingRate>
+					<bms:audioEncoding typeLabel="">
+						<bms:family>AAC</bms:family>
+						<!-- <dc:identifier>mp4a-40-2</dc:identifier> -->
+						<!-- <ebucore:name>HE-AAC</ebucore:name> -->
+					</bms:audioEncoding>
+					<bms:audioTrack trackLanguage="en"/> <!-- trackId="1" -->
+					<bms:channels>2</bms:channels>
+					<bms:bitRate>27628</bms:bitRate>
+					<!-- <bms:bitRateMax>17440</bms:bitRateMax> -->
+					<bms:bitRateMode>variable</bms:bitRateMode>
+				</bms:audioFormat>
+				<bms:containerFormat>
+					<bms:resourceID/>
+					<bms:technicalAttribute formatLabel="string" typeLabel="FormatProfile">Apple audio with iTunes info</bms:technicalAttribute>
+					<bms:technicalAttribute formatLabel="string" typeLabel="FormatSettings"></bms:technicalAttribute>
+					<bms:containerFormat formatLabel="MP4"/>
+				</bms:containerFormat>
+			</bms:formatCollection>
+			<bms:duration>
+				<tim:normalPlayTime>PT1.109S</tim:normalPlayTime>
+			</bms:duration>
+			<bms:packageSize>7926</bms:packageSize>
+		</bms:bmContentFormat>
+	</bms:bmContentFormats>
+	<bms:descriptions>
+		<bms:description>
+			<bms:resourceID/>
+			<desc:bmContentDescription>
+			</desc:bmContentDescription>
+		</bms:description>
+	</bms:descriptions>
+</bms:bmContent>
+
+═══ MPEG-7 ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mpeg7:Mpeg7 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mpeg:mpeg7:schema:2004" xmlns:mpeg7="urn:mpeg:mpeg7:schema:2004" xsi:schemaLocation="urn:mpeg:mpeg7:schema:2004 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-7_schema_files/mpeg7-v2.xsd">
+	<mpeg7:DescriptionMetadata>
+		<mpeg7:PrivateIdentifier>he_aac.m4a</mpeg7:PrivateIdentifier>
+		<mpeg7:CreationTime>@TIME</mpeg7:CreationTime>
+		<mpeg7:Instrument>
+			<mpeg7:Tool>
+				<mpeg7:Name>MediaInfoLib - v@VERSION</mpeg7:Name>
+			</mpeg7:Tool>
+		</mpeg7:Instrument>
+	</mpeg7:DescriptionMetadata>
+	<mpeg7:Description xsi:type="ContentEntityType">
+		<mpeg7:MultimediaContent xsi:type="AudioType">
+			<mpeg7:Audio>
+				<mpeg7:MediaInformation>
+					<mpeg7:MediaProfile>
+						<mpeg7:MediaFormat>
+							<mpeg7:Content href="urn:mpeg:mpeg7:cs:ContentCS:2001:1">
+								<mpeg7:Name xml:lang="en">Audio</mpeg7:Name>
+							</mpeg7:Content>
+							<mpeg7:FileFormat href="urn:mpeg:mpeg7:cs:FileFormatCS:2001:5">
+								<mpeg7:Name xml:lang="en">mp4</mpeg7:Name>
+								<mpeg7:Term termID="5.1">
+									<mpeg7:Name xml:lang="en">mp4 isom</mpeg7:Name>
+								</mpeg7:Term>
+							</mpeg7:FileFormat>
+							<mpeg7:FileSize>7926</mpeg7:FileSize>
+							<mpeg7:BitRate variable="true">57176</mpeg7:BitRate>
+							<mpeg7:AudioCoding>
+								<!-- StreamID: 1 -->
+								<mpeg7:Format href="urn:x-mpeg7-mediainfo:cs:AudioCodingFormatCS:2009:53">
+									<mpeg7:Name xml:lang="en">AAC</mpeg7:Name>
+								</mpeg7:Format>
+								<mpeg7:AudioChannels>2</mpeg7:AudioChannels>
+								<mpeg7:Sample rate="48000" />
+								<mpeg7:Presentation href="urn:mpeg:mpeg7:cs:AudioPresentationCS:2001:3">
+									<mpeg7:Name xml:lang="en">stereo</mpeg7:Name>
+								</mpeg7:Presentation>
+								<!-- Language: en -->
+							</mpeg7:AudioCoding>
+						</mpeg7:MediaFormat>
+					</mpeg7:MediaProfile>
+				</mpeg7:MediaInformation>
+				<mpeg7:CreationInformation>
+					<mpeg7:Creation>
+						<mpeg7:Title>he_aac.m4a</mpeg7:Title>
+						<mpeg7:CreationCoordinates>
+							<mpeg7:Date>
+								<!-- Encoded date -->
+								<mpeg7:TimePoint>2026-12-21T06:22:56+00:00</mpeg7:TimePoint>
+							</mpeg7:Date>
+						</mpeg7:CreationCoordinates>
+					</mpeg7:Creation>
+					<mpeg7:Classification>
+						<mpeg7:Language>en</mpeg7:Language>
+					</mpeg7:Classification>
+				</mpeg7:CreationInformation>
+				<mpeg7:MediaTime>
+					<mpeg7:MediaTimePoint>T00:00:00</mpeg7:MediaTimePoint>
+					<mpeg7:MediaDuration>PT0H0M1S5232N48000F</mpeg7:MediaDuration>
+				</mpeg7:MediaTime>
+			</mpeg7:Audio>
+		</mpeg7:MultimediaContent>
+	</mpeg7:Description>
+</mpeg7:Mpeg7>
+
+═══ PBCore ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<pbcoreInstantiationDocument xsi:schemaLocation="http://www.pbcore.org/PBCore/PBCoreNamespace.html https://raw.githubusercontent.com/WGBH/PBCore_2.1/master/pbcore-2.1.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.pbcore.org/PBCore/PBCoreNamespace.html">
+	<instantiationIdentifier source="File Name">he_aac.m4a</instantiationIdentifier>
+	<instantiationDate dateType="file modification">2026-01-02T03:04:05Z</instantiationDate>
+	<instantiationDate dateType="encoded">2026-12-21T06:22:56Z</instantiationDate>
+	<instantiationDate dateType="tagged">2026-12-21T06:22:56Z</instantiationDate>
+	<instantiationDigital>audio/mp4</instantiationDigital>
+	<instantiationStandard profile="Apple audio with iTunes info">MP4</instantiationStandard>
+	<instantiationLocation>he_aac.m4a</instantiationLocation>
+	<instantiationMediaType>Sound</instantiationMediaType>
+	<instantiationFileSize unitsOfMeasure="byte">7926</instantiationFileSize>
+	<instantiationDuration>00:00:01.109</instantiationDuration>
+	<instantiationDataRate unitsOfMeasure="bit/second" annotation="VBR">57176</instantiationDataRate>
+	<instantiationTracks>1</instantiationTracks>
+	<instantiationChannelConfiguration>Track 1: 2 channels (L R)</instantiationChannelConfiguration>
+	<instantiationEssenceTrack>
+		<essenceTrackType>Audio</essenceTrackType>
+		<essenceTrackIdentifier source="ID">1</essenceTrackIdentifier>
+		<essenceTrackIdentifier source="StreamKindID (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackIdentifier source="StreamOrder (MediaInfo)">0</essenceTrackIdentifier>
+		<essenceTrackEncoding source="codecid" ref="mp4a-40-2" annotation="compression_mode:Lossy">AAC</essenceTrackEncoding>
+		<essenceTrackDataRate unitsOfMeasure="bit/second" annotation="VBR">27628</essenceTrackDataRate>
+		<essenceTrackSamplingRate unitsOfMeasure="Hz">48000</essenceTrackSamplingRate>
+		<essenceTrackDuration>00:00:01.109</essenceTrackDuration>
+		<essenceTrackLanguage>eng</essenceTrackLanguage>
+		<essenceTrackAnnotation annotationType="Format_Commercial_IfAny">HE-AAC</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Format_Settings_SBR">Yes (Explicit)</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="Format_AdditionalFeatures">LC SBR</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="BitRate_Nominal">64000</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="BitRate_Maximum">17440</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="SamplesPerFrame">2048</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="FrameCount">26</essenceTrackAnnotation>
+		<essenceTrackAnnotation annotationType="StreamSize">3830</essenceTrackAnnotation>
+	</instantiationEssenceTrack>
+	<instantiationAnnotation annotationType="Audio_Channels_Total">2</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date">2026-01-02 03:04:05 UTC</instantiationAnnotation>
+	<instantiationAnnotation annotationType="File_Created_Date_Local">2026-01-02 03:04:05</instantiationAnnotation>
+</pbcoreInstantiationDocument>
+
+═══ NISO ═══
+files: 1
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated at @TIME by MediaInfoLib - v@VERSION -->
+<mix:mix xmlns:mix="http://www.loc.gov/mix/v20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/mix/v20 http://www.loc.gov/standards/mix/mix20/mix20.xsd" />
+
+═══ revtmd ═══
+files: 1
+reVTMD is disabled due to its non-free licensing.
+
+═══ Graph ═══
+files: 1
+graph {
+    color="#1565c0"
+    fontcolor="#1565c0"
+    labelloc=t
+    label=<<b>he_aac.m4a</b>>
+    message [shape=plaintext, fontcolor="#1565c0", label=<<b>Graphs are currently available for AC-4, MPEG-H, Dolby ED2, IAB and ADM formats.</b>>]
+}
+
